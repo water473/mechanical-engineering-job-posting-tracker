@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-11-28 12:36 EST** · **21** matching opportunities
+Updated **2026-11-28 18:44 EST** · **21** matching opportunities
 
 ATS in this view: Workday: 21 · Greenhouse: 0 · Lever: 0 · Ashby: 0 (counts across all pages).
 
@@ -10,8 +10,8 @@ ATS in this view: Workday: 21 · Greenhouse: 0 · Lever: 0 · Ashby: 0 (counts a
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | RTX | Workday | [F135 EDSI SRI/IEG Summer Intern 2027 - Onsite](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/F135-EDSI-SRI-IEG-Summer-Intern_01888022>) | US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC | Summer / internship | 2026-11-23 | 2026-11-28 | 2026-11-28 |
 | Stryker | Workday | [Intern, Mechanical Engineering](<https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Portage-Michigan/Intern--Mechanical-Engineering_R572896>) | Michigan, MI | Term unknown / internship | — | 2026-11-27 | 2026-11-27 |
-| Flowserve | Workday | [Engineering Co-op](<https://flowserve.wd1.myworkdayjobs.com/en-US/applied/job/Corpus-Christi-Texas-US/Engineering-Co-op_R-21449>) | Corpus Christi, TX | Term unknown / co-op | — | 2026-11-27 | 2026-11-27 |
-| Trane Technologies | Workday | [Manufacturing Engineering Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529>) | Grand Rapids MI 5784 Kraft Av | Term unknown / internship | — | 2026-11-27 | 2026-11-27 |
+| Flowserve | Workday | [Engineering Co-op](<https://flowserve.wd1.myworkdayjobs.com/en-US/applied/job/Corpus-Christi-Texas-US/Engineering-Co-op_R-21449>) | Corpus Christi, TX | Term unknown / co-op | — | 2026-11-27 | 2026-11-28 |
+| Trane Technologies | Workday | [Manufacturing Engineering Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529>) | Grand Rapids MI 5784 Kraft Av | Term unknown / internship | — | 2026-11-27 | 2026-11-28 |
 | Bloom Energy | Workday | [Electrical Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Newark-Delaware/Electrical-Engineering-Intern_JR-25416>) | Plant 6 - BMCD | Term unknown / internship | — | 2026-11-26 | 2026-11-28 |
 | Bloom Energy | Workday | [Equipment Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/Equipment-Engineering-Intern_JR-25645-1>) | BMCC - 44408 Pacific Commons | Term unknown / internship | — | 2026-11-26 | 2026-11-28 |
 | Bloom Energy | Workday | [Manufacturing Engineer Interns – Tool Installation & Equipment Ramp](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25381>) | BMCC - 44408 Pacific Commons | Term unknown / internship | — | 2026-11-26 | 2026-11-28 |
@@ -25,7 +25,7 @@ ATS in this view: Workday: 21 · Greenhouse: 0 · Lever: 0 · Ashby: 0 (counts a
 | GE Vernova | Workday | [GE Vernova Manufacturing Systems & SAP Integration Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Manufacturing-Systems---SAP-Integration-Internship---Summer-2027_R5059709-2>) | Charleroi USA | Summer 2027 / internship | — | 2026-11-24 | 2026-11-28 |
 | GE Vernova | Workday | [GE Vernova MES Implementation & Manufacturing Data Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-MES-Implementation---Manufacturing-Data-Internship---Summer-2027_R5059700-2>) | Charleroi USA | Summer 2027 / internship | — | 2026-11-24 | 2026-11-28 |
 | GE Vernova | Workday | [GE Vernova Robotics & Manufacturing Automation Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Robotics---Manufacturing-Automation-Internship---Summer-2027_R5059698-2>) | Charleroi USA | Summer 2027 / internship | — | 2026-11-24 | 2026-11-28 |
-| Trane Technologies | Workday | [Intern-Technician](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Grand-Rapids-Michigan/Intern-Technician_JR-20444-1>) | Grand Rapids MI 5030 Corpora | Term unknown / internship | — | 2026-11-24 | 2026-11-27 |
+| Trane Technologies | Workday | [Intern-Technician](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Grand-Rapids-Michigan/Intern-Technician_JR-20444-1>) | Grand Rapids MI 5030 Corpora | Term unknown / internship | — | 2026-11-24 | 2026-11-28 |
 | BorgWarner | Workday | [Quality Student](<https://borgwarner.wd5.myworkdayjobs.com/en-US/BorgWarner_Careers/job/Bellwood---Illinois---USA/Quality-Student_R2026-4668>) | Bellwood - Illinois - USA | Term unknown / internship | — | 2026-11-24 | 2026-11-28 |
 | General Motors | Workday | [2027 Summer Intern – Global Product Development](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Global-Product-Development_JR-202624624>) | GM Global Technical Center - Cole Engineering Center Tower; Pontiac, MI; +1 more | Summer 2027 / internship | — | 2026-11-23 | 2026-11-28 |
 | Johnson Controls | Workday | [Mechanical Engineering Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Intern-Ugrad-Tech-US-CA_WD30286070>) | JCI Advanced Dev & Eng Center | Summer 2027 / internship | — | 2026-11-23 | 2026-11-28 |
