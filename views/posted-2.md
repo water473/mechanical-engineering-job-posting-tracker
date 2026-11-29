@@ -2,9 +2,9 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-11-28 18:44 EST** · **330** matching opportunities
+Updated **2026-11-29 02:36 EST** · **328** matching opportunities
 
-ATS in this view: Workday: 194 · Greenhouse: 90 · Lever: 32 · Ashby: 14 (counts across all pages).
+ATS in this view: Workday: 192 · Greenhouse: 90 · Lever: 32 · Ashby: 14 (counts across all pages).
 
 Known employer dates first; unknown dates are grouped last.
 
@@ -13,8 +13,6 @@ Known employer dates first; unknown dates are grouped last.
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| GE Vernova | Workday | [GE Vernova Commercial Internship – US – Summer 2027-1](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Atlanta/GE-Vernova-Commercial-Internship---US---Summer-2027-1_R5050686-2>) | Atlanta | Summer 2027 / internship | — | 2026-10-08 | 2026-11-28 |
-| GE Vernova | Workday | [GE Vernova Electrical Intern - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Salem-VA-USA/GE-Vernova-Electrical-Intern---Summer-2027_R5051964-2>) | Salem VA USA | Summer 2027 / internship | — | 2026-10-08 | 2026-11-28 |
 | GE Vernova | Workday | [GE Vernova Engineering Automation Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-2>) | Charleroi USA | Summer 2027 / internship | — | 2026-11-24 | 2026-11-28 |
 | GE Vernova | Workday | [GE Vernova Hermes_MES_Implementation Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Hermes-MES-Implementation-Internship---Summer-2027_R5059703-2>) | Charleroi USA | Summer 2027 / internship | — | 2026-11-24 | 2026-11-28 |
 | GE Vernova | Workday | [GE Vernova Manufacturing Quality & Digital Work Instructions Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Manufacturing-Quality---Digital-Work-Instructions-Internship---Summer-2027_R5059702-2>) | Charleroi USA | Summer 2027 / internship | — | 2026-11-24 | 2026-11-28 |

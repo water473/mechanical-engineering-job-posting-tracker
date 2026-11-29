@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-11-28 18:44 EST** · **623** matching opportunities
+Updated **2026-11-29 02:36 EST** · **623** matching opportunities
 
 ATS in this view: Workday: 467 · Greenhouse: 106 · Lever: 29 · Ashby: 21 (counts across all pages).
 
@@ -152,7 +152,7 @@ ATS in this view: Workday: 467 · Greenhouse: 106 · Lever: 29 · Ashby: 21 (cou
 | RTX | Workday | [Electrical Engineering Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Electrical-Engineering-Intern--Summer-2027-_01883292>) | US-CA-EL SEGUNDO-E01 ~ 2000 E El Segundo Blvd ~ BLDG E01 | Summer 2027 / internship | 2026-10-28 | 2026-10-28 | 2026-11-22 |
 | RTX | Workday | [Hardware Electrical Engineering Co-Op (Spring 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN01--10--50-Moulton-St--MOULTON-B2/Hardware-Electrical-Engineering-Co-Op--Spring-2027-_01883598>) | US-MA-CAMBRIDGE-BBN01 ~ 10 & 50 Moulton St ~ MOULTON B2 | Spring 2027 / internship, co-op | 2026-10-28 | 2026-10-28 | 2026-11-28 |
 | RTX | Workday | [Hardware Electrical Engineering Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN01--10--50-Moulton-St--MOULTON-B2/Hardware-Electrical-Engineering-Intern--Summer-2027-_01883831>) | US-MA-CAMBRIDGE-BBN01 ~ 10 & 50 Moulton St ~ MOULTON B2 | Summer 2027 / internship | 2026-10-28 | 2026-10-28 | 2026-11-11 |
-| Boston Dynamics | Workday | [Atlas VLA Research Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317>) | Waltham Office (POST) | Term unknown / internship | — | 2026-10-28 | 2026-11-27 |
+| Boston Dynamics | Workday | [Atlas VLA Research Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317>) | Waltham Office (POST) | Term unknown / internship | — | 2026-10-28 | 2026-11-29 |
 | RTX | Workday | [Systems Engineering Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/Systems-Engineering-Intern--Summer-2027-_01885052>) | US-CO-AURORA-S75 ~ 16800 E Centretech Pkwy ~ BLDG S75 | Summer 2027 / internship | 2026-10-31 | 2026-10-28 | 2026-10-30 |
 | Northrop Grumman | Workday | [2027 Aerospace Engineering Internship - Linthicum MD](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Aerospace-Engineering-Internship---Linthicum-MD_R10256786>) | MDLI02 | Summer 2027 / internship | — | 2026-10-28 | 2026-11-01 |
 | Carrier | Workday | [Project Engineering Intern - Summer](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAV20-ALC---Virginia-4948-Dominion-Boulevard-Glen-Allen-VA-23060-USA/Project-Engineering-Intern---Summer_30220971>) | CAV20: ALC - Virginia, VA | Summer / internship | — | 2026-10-27 | 2026-11-28 |
