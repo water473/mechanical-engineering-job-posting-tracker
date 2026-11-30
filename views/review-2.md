@@ -2,13 +2,13 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-11-29 12:55 EST** · **623** matching opportunities
+Updated **2026-11-29 19:23 EST** · **623** matching opportunities
 
 ATS in this view: Workday: 467 · Greenhouse: 106 · Lever: 29 · Ashby: 21 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Lucid Motors | Greenhouse | [Working Student Sales, Munich (m/f/d)](<https://lucidmotors.com/careers/search/5264368007?gh_jid=5264368007>) | Munich, BY | Term unknown / internship | 2026-10-20 | 2026-10-20 | 2026-11-28 |
+| Lucid Motors | Greenhouse | [Working Student Sales, Munich (m/f/d)](<https://lucidmotors.com/careers/search/5264368007?gh_jid=5264368007>) | Munich, BY | Term unknown / internship | 2026-10-20 | 2026-10-20 | 2026-11-29 |
 | Trane Technologies | Workday | [2027 Technical Sales Intern - Equipment](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15271-1>) | Birmingham AL 1030 London Dr | Summer / internship | — | 2026-10-20 | 2026-11-28 |
 | RTX | Workday | [Electrical Design Engineer Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-WINDSOR-LOCKS-B1--1-Hamilton-Rd--BLDG-1/Electrical-Design-Engineer-Intern--Summer-2027-_01877254>) | US-CT-WINDSOR LOCKS-B1 ~ 1 Hamilton Rd ~ BLDG 1 | Summer 2027 / internship | 2026-10-19 | 2026-10-20 | 2026-10-21 |
 | RTX | Workday | [Electrical Design Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-WINDSOR-LOCKS-B1--1-Hamilton-Rd--BLDG-1/Electrical-Design-Intern--Summer-2027-_01876761>) | US-CT-WINDSOR LOCKS-B1 ~ 1 Hamilton Rd ~ BLDG 1 | Summer 2027 / internship | 2026-10-19 | 2026-10-20 | 2026-10-21 |
@@ -25,7 +25,7 @@ ATS in this view: Workday: 467 · Greenhouse: 106 · Lever: 29 · Ashby: 21 (cou
 | RTX | Workday | [Electrical Engineering Intern (Summer 2027)(Onsite)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/Electrical-Engineering-Intern--Summer-2027--Onsite-_01882705>) | US-MA-MARLBOROUGH-MA1 ~ 1001 Boston Post Rd ~ BLDG 1 | Summer 2027 / internship | 2026-10-23 | 2026-10-16 | 2026-10-28 |
 | RTX | Workday | [Metrology Engineering Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-123--350-Collins-Rd-NE--BLDG-123/Metrology-Engineering-Intern--Summer-2027-_01882625>) | US-IA-CEDAR RAPIDS-123 ~ 350 Collins Rd NE ~ BLDG 123 | Summer 2027 / internship | 2026-10-15 | 2026-10-16 | 2026-10-20 |
 | RTX | Workday | [TCMA Systems Engineering Intern - Summer 2027-Onsite](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AL-HUNTSVILLE-382--420-Jan-Davis-Dr--DAVIS-382/TCMA-Systems-Engineering-Intern---Summer-2027-Onsite_01867372>) | US-AL-HUNTSVILLE-382 ~ 420 Jan Davis Dr ~ DAVIS 382 | Summer 2027 / internship | 2026-10-15 | 2026-10-16 | 2026-10-20 |
-| Commonwealth Fusion Systems | Lever | [Intern - Controls Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/e3408817-347e-45bc-8627-305b75b6b978>) | Milpitas, CA | Summer 2027 / internship | — | 2026-10-15 | 2026-11-28 |
+| Commonwealth Fusion Systems | Lever | [Intern - Controls Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/e3408817-347e-45bc-8627-305b75b6b978>) | Milpitas, CA | Summer 2027 / internship | — | 2026-10-15 | 2026-11-29 |
 | Commonwealth Fusion Systems | Lever | [Intern - Nuclear Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/1be023ee-0351-4d09-acca-f56180d06463>) | Devens, MA | Summer 2027 / internship | — | 2026-10-15 | 2026-11-17 |
 | General Motors | Workday | [2027 Summer Intern, AI Research, Embodied AI (Masters)](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI--Masters-_JR-202622535>) | GM Automation - Sunnyvale - GM Automation - Sunnyvale | Summer 2027 / internship | — | 2026-10-15 | 2026-11-29 |
 | General Motors | Workday | [2027 Summer Intern, AI/ML Engineer, Mapping (Masters)](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-ML-Engineer--Mapping--Masters-_JR-202622539>) | GM Global Technical Center - Sloan Engineering Center | Summer 2027 / internship | — | 2026-10-15 | 2026-11-29 |
