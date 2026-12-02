@@ -2,12 +2,15 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-01 00:50 EST** · **625** matching opportunities
+Updated **2026-12-01 21:49 EST** · **628** matching opportunities
 
-ATS in this view: Workday: 468 · Greenhouse: 107 · Lever: 29 · Ashby: 21 (counts across all pages).
+ATS in this view: Workday: 472 · Greenhouse: 108 · Lever: 27 · Ashby: 21 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Trane Technologies | Workday | [2027 Energy Engineering Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/King-Of-Prussia-Pennsylvania/XMLNAME-2027-Energy-Engineering-Intern_JR-15160-1>) | King of Prussia PA Horizon Dr | Summer / internship | — | 2026-10-08 | 2026-10-22 |
+| Trane Technologies | Workday | [2027 Energy Engineering Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Ashland-Virginia/XMLNAME-2027-Energy-Engineering-Intern_JR-15159-1>) | Ashland VA 10387 Lakeridge | Summer / internship | — | 2026-10-08 | 2026-11-28 |
+| Trane Technologies | Workday | [2027 Energy Engineering Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Chesapeake-Virginia/XMLNAME-2027-Energy-Engineering-Intern_JR-15161-1>) | Chesapeake VA 1100 Cavalier B | Summer / internship | — | 2026-10-08 | 2026-11-28 |
 | Trane Technologies | Workday | [2027 Technical Sales Intern - Controls](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Arden-Hills-Minnesota/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15331-1>) | Arden Hills MN 1285 Grey Fox | Summer / internship | — | 2026-10-08 | 2026-11-15 |
 | Trane Technologies | Workday | [2027 Technical Sales Intern - Controls](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Cedar-Rapids-Iowa/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15190-1>) | Cedar Rapids IA 650 Capital | Summer / internship | — | 2026-10-08 | 2026-11-10 |
 | Trane Technologies | Workday | [2027 Technical Sales Intern - Controls](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/West-Columbia-SC--111-Lott-Ct/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15261-1>) | West Columbia SC 111 Lott Ct | Summer / internship | — | 2026-10-08 | 2026-11-28 |
@@ -205,9 +208,6 @@ ATS in this view: Workday: 468 · Greenhouse: 107 · Lever: 29 · Ashby: 21 (cou
 | GE Vernova | Workday | [GE Vernova Controls Product Management Intern - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Greenville/GE-Vernova-Controls-Product-Management-Intern---Summer-2027_R5050803>) | Greenville | Summer 2027 / internship | — | 2026-10-08 | 2026-10-30 |
 | GE Vernova | Workday | [GE Vernova Gas Power Controls Product Management Intern - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Longmont/GE-Vernova-Gas-Power-Controls-Product-Management-Intern---Summer-2027_R5050339-2>) | Longmont | Summer 2027 / internship | — | 2026-10-08 | 2026-10-08 |
 | GE Vernova | Workday | [GE Vernova Gas Power Engineering - Fall 2027 Intern](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Greenville/GE-Vernova-Gas-Power-Engineering---Fall-2027-Intern_R5052774-2>) | Greenville | Fall 2027 / internship | — | 2026-10-08 | 2026-11-29 |
-| GE Vernova | Workday | [GE Vernova Gas Power Engineering Intern-1](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Houston/GE-Vernova-Gas-Power-Engineering-Intern-1_R5051845-2>) | Houston; Greenville | Term unknown / internship | — | 2026-10-08 | 2026-10-08 |
-| GE Vernova | Workday | [GE Vernova Gas Power Engineering Internship - Spring 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Greenville/GE-Vernova-Gas-Power-Engineering-Internship---Spring-2027_R5052776-2>) | Greenville | Spring 2027 / internship | — | 2026-10-08 | 2026-11-02 |
-| GE Vernova | Workday | [GE Vernova Gas Power Engineering Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Greenville/GE-Vernova-Gas-Power-Engineering-Internship---Summer-2027_R5051434-2>) | Greenville | Summer 2027 / internship | — | 2026-10-08 | 2026-11-07 |
 
 Pages: [1](review.md) · [2](review-2.md) · 3 · [4](review-4.md)
 
