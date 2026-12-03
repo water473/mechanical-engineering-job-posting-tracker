@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-01 21:49 EST** · **29** matching opportunities
+Updated **2026-12-02 21:31 EST** · **29** matching opportunities
 
 ATS in this view: Workday: 29 · Greenhouse: 0 · Lever: 0 · Ashby: 0 (counts across all pages).
 

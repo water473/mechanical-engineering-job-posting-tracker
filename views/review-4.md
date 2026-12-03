@@ -2,12 +2,14 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-01 21:49 EST** · **628** matching opportunities
+Updated **2026-12-02 21:31 EST** · **630** matching opportunities
 
-ATS in this view: Workday: 472 · Greenhouse: 108 · Lever: 27 · Ashby: 21 (counts across all pages).
+ATS in this view: Workday: 474 · Greenhouse: 108 · Lever: 27 · Ashby: 21 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| GE Vernova | Workday | [GE Vernova Gas Power Controls Product Management Intern - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Longmont/GE-Vernova-Gas-Power-Controls-Product-Management-Intern---Summer-2027_R5050339-2>) | Longmont | Summer 2027 / internship | — | 2026-10-08 | 2026-10-08 |
+| GE Vernova | Workday | [GE Vernova Gas Power Engineering - Fall 2027 Intern](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Greenville/GE-Vernova-Gas-Power-Engineering---Fall-2027-Intern_R5052774-2>) | Greenville | Fall 2027 / internship | — | 2026-10-08 | 2026-12-02 |
 | GE Vernova | Workday | [GE Vernova Gas Power Engineering Intern-1](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Houston/GE-Vernova-Gas-Power-Engineering-Intern-1_R5051845-2>) | Houston; Greenville | Term unknown / internship | — | 2026-10-08 | 2026-10-08 |
 | GE Vernova | Workday | [GE Vernova Gas Power Engineering Internship - Spring 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Greenville/GE-Vernova-Gas-Power-Engineering-Internship---Spring-2027_R5052776-2>) | Greenville | Spring 2027 / internship | — | 2026-10-08 | 2026-11-02 |
 | GE Vernova | Workday | [GE Vernova Gas Power Engineering Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Greenville/GE-Vernova-Gas-Power-Engineering-Internship---Summer-2027_R5051434-2>) | Greenville | Summer 2027 / internship | — | 2026-10-08 | 2026-11-07 |
@@ -20,8 +22,8 @@ ATS in this view: Workday: 472 · Greenhouse: 108 · Lever: 27 · Ashby: 21 (cou
 | GE Vernova | Workday | [Intern – Hot Gas Path Value Engineering & Project Management](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Greenville/Intern---Hot-Gas-Path-Value-Engineering---Project-Management_R5050963-2>) | Greenville | Term unknown / internship | — | 2026-10-08 | 2026-10-08 |
 | GE Vernova | Workday | [Value Engineering Combustion - Intern](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Greenville/Value-Engineering-Combustion---Intern_R5051001-2>) | Greenville | Term unknown / internship | — | 2026-10-08 | 2026-10-08 |
 | GE Vernova | Workday | [Wind Engineering Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Greenville/Wind-Engineering-Internship---Summer-2027_R5045680-2>) | Greenville | Summer 2027 / internship | — | 2026-10-08 | 2026-11-08 |
-| Hermeus | Lever | [Avionics Electrical Engineering Intern - Summer 2027](<https://jobs.lever.co/hermeus/b7babdb5-64ee-49ad-a193-918d6a31c462>) | Atlanta, GA | Summer 2027 / internship | — | 2026-10-08 | 2026-12-01 |
-| Hermeus | Lever | [Test and Operations Engineering Intern - Spring/Summer 2027](<https://jobs.lever.co/hermeus/d40446ee-40a9-4bb0-a3a8-a4a189b74630>) | Los Angeles, CA; Atlanta, GA | Spring 2027; Summer 2027 / internship | — | 2026-10-08 | 2026-12-01 |
+| Hermeus | Lever | [Avionics Electrical Engineering Intern - Summer 2027](<https://jobs.lever.co/hermeus/b7babdb5-64ee-49ad-a193-918d6a31c462>) | Atlanta, GA | Summer 2027 / internship | — | 2026-10-08 | 2026-12-02 |
+| Hermeus | Lever | [Test and Operations Engineering Intern - Spring/Summer 2027](<https://jobs.lever.co/hermeus/d40446ee-40a9-4bb0-a3a8-a4a189b74630>) | Los Angeles, CA; Atlanta, GA | Spring 2027; Summer 2027 / internship | — | 2026-10-08 | 2026-12-02 |
 | Johnson Controls | Workday | [Controls Applications Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Glendale-Wisconsin-United-States-of-America/Controls-Applications-Intern_WD30279184>) | USA WI Florist Ave | Summer / internship | — | 2026-10-08 | 2026-10-08 |
 | Northrop Grumman | Workday | [2027 Cutting Edge Optronics Engineering Internship - Saint Charles MO](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Missouri-Saint-Charles/XMLNAME-2027-Cutting-Edge-Optronics-Engineering-Internship---Saint-Charles-MO_R10255053>) | MOSC01 | Summer 2026 / internship | — | 2026-10-08 | 2026-10-11 |
 | Northrop Grumman | Workday | [2027 Electrical Engineer Intern -McClellan CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-McClellan/XMLNAME-2027-Electrical-Engineer-Intern--McClellan-CA_R10255116>) | CAMC06 | Summer 2027 / internship | — | 2026-10-08 | 2026-10-10 |
@@ -31,11 +33,11 @@ ATS in this view: Workday: 472 · Greenhouse: 108 · Lever: 27 · Ashby: 21 (cou
 | Northrop Grumman | Workday | [2027 Engineering Intern - Melbourne (FL) (Evergreen)](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Engineering-Intern---Melbourne--FL---Evergreen-_R10253720-1>) | FLME229 | Summer 2027 / internship | — | 2026-10-08 | 2026-11-09 |
 | Northrop Grumman | Workday | [2027 Technical Writer Intern - Cape Canaveral FL](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Cape-Canaveral/XMLNAME-2027-Technical-Writer-Intern---Cape-Canaveral-FL_R10251219>) | FLCC01GC | Summer 2027 / internship | — | 2026-10-08 | 2026-10-19 |
 | Northrop Grumman | Workday | [2027-Systems Engineer Intern - McClellan CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-McClellan/XMLNAME-2027-Systems-Engineer-Intern---McClellan-CA_R10255163>) | CAMC06 | Summer 2027 / internship | — | 2026-10-08 | 2026-10-12 |
-| Toyota Research Institute | Lever | [Human Interactive Driving Research Intern, World Models](<https://jobs.lever.co/tri/63d61db3-ac43-4c0d-8b9b-5006e3b92149>) | Los Altos, CA | Term unknown / internship | — | 2026-10-08 | 2026-12-01 |
-| Toyota Research Institute | Lever | [Human-Centered AI Research Intern, Causal Reasoning Models (Winter 2027)](<https://jobs.lever.co/tri/6433edb6-76be-409f-9a73-9b9d9c207f9f>) | Los Altos, CA | Winter 2027 / internship | — | 2026-10-08 | 2026-12-01 |
+| Toyota Research Institute | Lever | [Human Interactive Driving Research Intern, World Models](<https://jobs.lever.co/tri/63d61db3-ac43-4c0d-8b9b-5006e3b92149>) | Los Altos, CA | Term unknown / internship | — | 2026-10-08 | 2026-12-02 |
+| Toyota Research Institute | Lever | [Human-Centered AI Research Intern, Causal Reasoning Models (Winter 2027)](<https://jobs.lever.co/tri/6433edb6-76be-409f-9a73-9b9d9c207f9f>) | Los Altos, CA | Winter 2027 / internship | — | 2026-10-08 | 2026-12-02 |
 | Zoox | Lever | [Contract Student Worker - Autonomy Safety Data Engineer](<https://jobs.lever.co/zoox/dafe2927-74bf-4bef-8df0-cb0874595819>) | Foster City, CA; Boston, MA; +1 more | Term unknown / internship | — | 2026-10-08 | 2026-10-20 |
 | Zoox | Lever | [Contract Student Worker - Digital Engineer](<https://jobs.lever.co/zoox/cfb9dff3-844f-443e-9be8-46133eb9e656>) | Foster City, CA | Term unknown / internship | — | 2026-10-08 | 2026-11-09 |
-| Zoox | Lever | [Contract Student Worker Automation & Behavioral Science Engineer](<https://jobs.lever.co/zoox/ba1f2937-abf0-4bde-86e9-e302202a6b0e>) | Foster City, CA | Term unknown / internship | — | 2026-10-08 | 2026-12-01 |
+| Zoox | Lever | [Contract Student Worker Automation & Behavioral Science Engineer](<https://jobs.lever.co/zoox/ba1f2937-abf0-4bde-86e9-e302202a6b0e>) | Foster City, CA | Term unknown / internship | — | 2026-10-08 | 2026-12-02 |
 
 Pages: [1](review.md) · [2](review-2.md) · [3](review-3.md) · 4
 
