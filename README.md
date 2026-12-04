@@ -2,21 +2,21 @@
 
 U.S. opportunities for undergraduate mechanical engineering students, collected from employer career boards.
 
-Updated **2026-12-04 09:57 EST** · **290** verified opportunities · **45/50** sources complete on their last check
+Updated **2026-12-04 17:33 EST** · **289** verified opportunities · **25/50** sources complete on their last check
 
 [Browse filters](views/index.md) · [All opportunities](views/all.md) · [Newest postings](views/posted.md) · [New this week](views/new.md) · [Source coverage](views/coverage.md)
 
 | ATS | Verified opportunities | Shown in README |
 | --- | --- | --- |
 | [Workday](views/platform-workday.md) | 165 | 141 |
-| [Greenhouse](views/platform-greenhouse.md) | 80 | 34 |
+| [Greenhouse](views/platform-greenhouse.md) | 79 | 34 |
 | [Lever](views/platform-lever.md) | 30 | 19 |
 | [Ashby](views/platform-ashby.md) | 15 | 6 |
-| **Total** | **290** | **200** |
+| **Total** | **289** | **200** |
 
 Select an ATS above to browse all its verified opportunities. ATS = applicant tracking system. Counts cover the full list.
 
-Showing 200 of 290, newest discoveries first. Listings in this view were verified within 48 hours.
+Showing 200 of 289, newest discoveries first. Listings in this view were verified within 48 hours.
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
