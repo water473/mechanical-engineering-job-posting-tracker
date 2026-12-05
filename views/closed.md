@@ -2,15 +2,17 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-05 02:57 EST** · **590** matching opportunities
+Updated **2026-12-05 13:05 EST** · **594** matching opportunities
 
-ATS in this view: Workday: 523 · Greenhouse: 49 · Lever: 13 · Ashby: 5 (counts across all pages).
+ATS in this view: Workday: 527 · Greenhouse: 49 · Lever: 13 · Ashby: 5 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Stryker | Workday | [Intern, Mechanical Engineering](<https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Portage-Michigan/Intern--Mechanical-Engineering_R572896>) | Michigan, MI | Term unknown / internship | — | 2026-11-27 | 2026-11-29 |
 | Northrop Grumman | Workday | [2027 Electromechanical Engineer Intern - Manhattan Beach CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Electromechanical-Engineer-Intern---Manhattan-Beach-CA_R10262100>) | CAMBR6 | Summer 2027 / internship | — | 2026-11-26 | 2026-12-01 |
 | Northrop Grumman | Workday | [2027 Guidance Navigation and Controls Intern - Chandler AZ](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Guidance-Navigation-and-Controls-Intern---Chandler-AZ_R10262021>) | AZCH02 | Summer 2027 / internship | — | 2026-11-26 | 2026-11-26 |
 | Northrop Grumman | Workday | [2027 Industrial Engineering Internship - Baltimore MD](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Industrial-Engineering-Internship---Baltimore-MD_R10262103>) | MDLI03 | Summer 2027 / internship | — | 2026-11-26 | 2026-11-26 |
+| Trane Technologies | Workday | [Intern-Technician](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Grand-Rapids-Michigan/Intern-Technician_JR-20444-1>) | Grand Rapids MI 5030 Corpora | Term unknown / internship | — | 2026-11-24 | 2026-12-02 |
 | BorgWarner | Workday | [Quality Student](<https://borgwarner.wd5.myworkdayjobs.com/en-US/BorgWarner_Careers/job/Bellwood---Illinois---USA/Quality-Student_R2026-4668>) | Bellwood - Illinois - USA | Term unknown / internship | — | 2026-11-24 | 2026-12-01 |
 | Northrop Grumman | Workday | [2027 Intern Test & Evaluation Oklahoma City (Part-Time)](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Oklahoma-Oklahoma-City/XMLNAME-2027-Intern-Test---Evaluation-Oklahoma-City--Part-Time-_R10261915>) | OKOC01 | Term unknown / internship | — | 2026-11-24 | 2026-11-26 |
 | RTX | Workday | [Mechanical Engineering Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-461--3200-E-Renner-Rd--RENNER-BLDG-461/Mechanical-Engineering-Intern--Summer-2027-_01888682>) | US-TX-RICHARDSON-461 ~ 3200 E Renner Rd ~ RENNER BLDG 461 | Summer 2027 / internship | 2026-11-23 | 2026-11-23 | 2026-11-23 |
@@ -206,8 +208,6 @@ ATS in this view: Workday: 523 · Greenhouse: 49 · Lever: 13 · Ashby: 5 (count
 | RTX | Workday | [Mechanical Engineering Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-FL-LARGO-382SS--7887-Bryan-Dairy-Rd--BLDG-100/Mechanical-Engineering-Intern--Summer-2027-_01882896>) | US-FL-LARGO-382SS ~ 7887 Bryan Dairy Rd. ~ BLDG 100 | Summer 2027 / internship | 2026-10-20 | 2026-10-21 | 2026-10-23 |
 | Northrop Grumman | Workday | [2027 Mission Assurance / Quality Assurance Intern - Roy UT](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Mission-Assurance---Quality-Assurance-Intern---Roy-UT_R10257016>) | UTRO01 | Summer 2027 / internship | — | 2026-10-21 | 2026-10-23 |
 | Carrier | Workday | [Design Engineering Intern - Summer](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAI19-UTEC-Huntington-111-East-Wayne-Street-Fort-Wayne-IN-46802-USA/Design-Engineering-Intern---Summer_30220221-2>) | CAI19: UTEC-Huntington, IN | Summer / internship | — | 2026-10-21 | 2026-11-15 |
-| Carrier | Workday | [Systems Engineering Intern - Summer](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAI23-Carrier-Indianapolis-7310-West-Morris-Street-Indianapolis-IN-46231-USA/Systems-Engineering-Intern---Summer_30220210>) | CAI23: Carrier-Indianapolis, IN | Summer / internship | — | 2026-10-21 | 2026-11-29 |
-| RTX | Workday | [Electrical Test Engineering Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-FL-LARGO-382SS--7887-Bryan-Dairy-Rd--BLDG-100/Electrical-Test-Engineering-Intern--Summer-2027-_01881562>) | US-FL-LARGO-382SS ~ 7887 Bryan Dairy Rd. ~ BLDG 100 | Summer 2027 / internship | 2026-10-20 | 2026-10-20 | 2026-10-22 |
 
 Pages: 1 · [2](closed-2.md) · [3](closed-3.md)
 

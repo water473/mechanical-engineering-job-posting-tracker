@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-05 02:57 EST** · **638** matching opportunities
+Updated **2026-12-05 13:05 EST** · **638** matching opportunities
 
 ATS in this view: Workday: 480 · Greenhouse: 108 · Lever: 29 · Ashby: 21 (counts across all pages).
 
@@ -15,7 +15,7 @@ ATS in this view: Workday: 480 · Greenhouse: 108 · Lever: 29 · Ashby: 21 (cou
 | Stryker | Workday | [Summer 2027 Internship - Quality Assurance Engineer - Washington -](<https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Redmond-Washington/Summer-2027-Internship---Quality-Assurance-Engineer---Washington--_R572877>) | Washington, WA | Summer 2027 / internship | — | 2026-10-08 | 2026-11-15 |
 | Stryker | Workday | [Summer 2027 Internship - Sales Systems Engineer - Michigan](<https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Portage-Michigan/Summer-2027-Internship---Sales-Systems-Engineer---Michigan_R572850>) | Michigan, MI | Summer 2027 / internship | — | 2026-10-08 | 2026-11-15 |
 | Stryker | Workday | [Summer 2027 Internship Human Factors Engineering - Washington](<https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Redmond-Washington/Human-Factors-Engineering-Intern_R572819>) | Washington, WA | Summer 2027 / internship | — | 2026-10-08 | 2026-11-15 |
-| Stryker | Workday | [Summer 2027 Internship R&D engineer - Columbia City, IN](<https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Columbia-City-Indiana/Summer-2027-Internship-R-D-engineer---Columbia-City--IN_R572950>) | Indiana, IN | Summer 2027 / internship | — | 2026-10-08 | 2026-12-04 |
+| Stryker | Workday | [Summer 2027 Internship R&D engineer - Columbia City, IN](<https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Columbia-City-Indiana/Summer-2027-Internship-R-D-engineer---Columbia-City--IN_R572950>) | Indiana, IN | Summer 2027 / internship | — | 2026-10-08 | 2026-12-05 |
 | Trane Technologies | Workday | [2027 Energy Engineering Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Nashville-Tennessee/XMLNAME-2027-Energy-Engineering-Intern_JR-15288-1>) | Nashville TN Grassmere Ste 10 | Summer / internship | — | 2026-10-08 | 2026-11-20 |
 | Trane Technologies | Workday | [2027 Energy Engineering Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Charlotte-North-Carolina/XMLNAME-2027-Energy-Engineering-Intern_JR-15290-1>) | Charlotte NC South Tryon St | Summer / internship | — | 2026-10-08 | 2026-10-19 |
 | Trane Technologies | Workday | [2027 Energy Engineering Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/King-Of-Prussia-Pennsylvania/XMLNAME-2027-Energy-Engineering-Intern_JR-15160-1>) | King of Prussia PA Horizon Dr | Summer / internship | — | 2026-10-08 | 2026-10-22 |
