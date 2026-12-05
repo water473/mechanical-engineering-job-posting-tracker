@@ -6,33 +6,32 @@ These are preset views. Combine arbitrary filters with the local CLI. Unknown fi
 
 | ATS | Verified opportunities |
 | --- | --- |
-| [Workday](platform-workday.md) | 165 |
+| [Workday](platform-workday.md) | 160 |
 | [Greenhouse](platform-greenhouse.md) | 79 |
 | [Lever](platform-lever.md) | 30 |
 | [Ashby](platform-ashby.md) | 15 |
-| **Total** | **289** |
+| **Total** | **284** |
 
 ATS = applicant tracking system. Select a platform above to browse its verified opportunities. Counts cover the full list.
 
-- [All verified opportunities](all.md) — 289
-- [Newest employer posting dates](posted.md) — 289
+- [All verified opportunities](all.md) — 284
+- [Newest employer posting dates](posted.md) — 284
 - [Discovered in the last seven days](new.md) — 24
-- [ATS: Workday](platform-workday.md) — 165
+- [ATS: Workday](platform-workday.md) — 160
 - [ATS: Greenhouse](platform-greenhouse.md) — 79
 - [ATS: Lever](platform-lever.md) — 30
 - [ATS: Ashby](platform-ashby.md) — 15
-- [Internship](internship.md) — 237
-- [Co-Op](co-op.md) — 79
-- [Design / Product](specialty-design-product.md) — 269
-- [Manufacturing / Process](specialty-manufacturing-process.md) — 200
-- [Test / Validation](specialty-test-validation.md) — 85
-- [Thermal / Fluids](specialty-thermal-fluids.md) — 50
-- [Structures / Materials](specialty-structures-materials.md) — 173
-- [Robotics / Mechatronics](specialty-robotics-mechatronics.md) — 85
-- [Quality / Reliability](specialty-quality-reliability.md) — 100
-- [Hvac / Building](specialty-hvac-building.md) — 1
+- [Internship](internship.md) — 234
+- [Co-Op](co-op.md) — 77
+- [Design / Product](specialty-design-product.md) — 264
+- [Manufacturing / Process](specialty-manufacturing-process.md) — 197
+- [Test / Validation](specialty-test-validation.md) — 84
+- [Thermal / Fluids](specialty-thermal-fluids.md) — 49
+- [Structures / Materials](specialty-structures-materials.md) — 171
+- [Robotics / Mechatronics](specialty-robotics-mechatronics.md) — 83
+- [Quality / Reliability](specialty-quality-reliability.md) — 99
 - [Northeast](region-northeast.md) — 76
-- [Midwest](region-midwest.md) — 51
+- [Midwest](region-midwest.md) — 50
 - [South](region-south.md) — 52
 - [West](region-west.md) — 70
 - [State: AZ](state-az.md) — 3
@@ -65,15 +64,15 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [State: UT](state-ut.md) — 2
 - [State: VA](state-va.md) — 4
 - [State: WA](state-wa.md) — 4
-- [State: WI](state-wi.md) — 5
+- [State: WI](state-wi.md) — 4
 - [Fall 2027](term-fall-2027.md) — 19
 - [Spring 2027](term-spring-2027.md) — 42
 - [Summer 2027](term-summer-2027.md) — 111
 - [Winter 2027](term-winter-2027.md) — 8
-- [Degree: bachelors](degree-bachelors.md) — 224
+- [Degree: bachelors](degree-bachelors.md) — 223
 - [Degree: masters](degree-masters.md) — 101
 - [Degree: phd](degree-phd.md) — 57
-- [Degree: unspecified](degree-unspecified.md) — 68
+- [Degree: unspecified](degree-unspecified.md) — 64
 - [Anduril](employer-anduril.md) — 20
 - [Aptiv](employer-aptiv.md) — 4
 - [Base Power](employer-base-power.md) — 9
@@ -97,7 +96,7 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Oshkosh Corporation](employer-oshkosh.md) — 28
 - [Polaris](employer-polaris.md) — 1
 - [Rocket Lab](employer-rocket-lab.md) — 20
-- [Rockwell Automation](employer-rockwell-automation.md) — 6
+- [Rockwell Automation](employer-rockwell-automation.md) — 4
 - [RTX](employer-rtx.md) — 32
 - [SharkNinja](employer-sharkninja.md) — 26
 - [Skydio](employer-skydio.md) — 6
@@ -105,24 +104,24 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Stanley Black & Decker](employer-stanley-black-decker.md) — 4
 - [Stryker](employer-stryker.md) — 1
 - [Toyota Research Institute](employer-toyota-research-institute.md) — 6
-- [Trane Technologies](employer-trane-technologies.md) — 16
+- [Trane Technologies](employer-trane-technologies.md) — 13
 - [Varda Space Industries](employer-varda-space.md) — 7
 - [Xylem](employer-xylem.md) — 1
 - [Zoox](employer-zoox.md) — 4
 - [Aerospace & defense](industry-aerospace-defense.md) — 97
 - [Automotive & mobility](industry-automotive-mobility.md) — 24
 - [Energy & storage](industry-energy-storage.md) — 42
-- [Industrial & HVAC](industry-industrial-hvac.md) — 72
+- [Industrial & HVAC](industry-industrial-hvac.md) — 67
 - [Medical devices](industry-medical-devices.md) — 11
 - [Robotics, consumer & manufacturing](industry-robotics-consumer-manufacturing.md) — 43
 - [Explicitly stated housing](housing.md) — 15
 - [Explicitly stated relocation](relocation.md) — 21
 - [Explicitly stated sponsorship](sponsorship.md) — 6
 - [Published compensation](pay.md) — 120
-- [Onsite](workplace-onsite.md) — 52
-- [Hybrid](workplace-hybrid.md) — 17
+- [Onsite](workplace-onsite.md) — 51
+- [Hybrid](workplace-hybrid.md) — 16
 - [Graduate-only opportunities](graduate.md) — 20
 - [Early interest and talent pools](early-interest.md) — 0
-- [Unverified and suspected closed](unverified.md) — 38
-- [Closed opportunities](closed.md) — 588
-- [Candidates requiring review](review.md) — 635
+- [Unverified and suspected closed](unverified.md) — 41
+- [Closed opportunities](closed.md) — 590
+- [Candidates requiring review](review.md) — 638
