@@ -2,12 +2,14 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-05 13:05 EST** · **64** matching opportunities
+Updated **2026-12-05 19:11 EST** · **68** matching opportunities
 
-ATS in this view: Workday: 42 · Greenhouse: 13 · Lever: 2 · Ashby: 7 (counts across all pages).
+ATS in this view: Workday: 46 · Greenhouse: 13 · Lever: 2 · Ashby: 7 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Johnson Controls | Workday | [Controls Tech Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Charlotte-North-Carolina-United-States-of-America/Controls-Tech-Intern_WD30285952-1>) | USA NC Charlotte Southern | Summer 2027 / internship | — | 2026-12-05 | 2026-12-05 |
+| Johnson Controls | Workday | [Digital Engineering Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512>) | JCI Advanced Dev & Eng Center | Summer / internship | — | 2026-12-05 | 2026-12-05 |
 | Boston Dynamics | Workday | [Actuation Mechanical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Co-Op_R3452>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-04 | 2026-12-05 |
 | Boston Dynamics | Workday | [Actuation Mechanical Engineer Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Intern_R3446>) | Waltham Office (POST) | Term unknown / internship | — | 2026-12-04 | 2026-12-05 |
 | Boston Dynamics | Workday | [Manipulation Mechanical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Manipulation-Mechanical-Engineer-Co-Op_R3412>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-04 | 2026-12-05 |
@@ -72,5 +74,7 @@ ATS in this view: Workday: 42 · Greenhouse: 13 · Lever: 2 · Ashby: 7 (counts 
 | Base Power | Ashby | [Material Planning Intern](<https://jobs.ashbyhq.com/base-power/8546526d-e545-48b4-8537-0bc85e986f93>) | Austin, TX | Term unknown / internship | 2026-09-14 † | 2026-10-08 | 2026-12-05 |
 | Skydio | Ashby | [Product Design Engineer Intern](<https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f>) | San Mateo, CA | Term unknown / internship | 2026-09-04 † | 2026-10-08 | 2026-12-05 |
 | Hermeus | Lever | [Mission Systems Engineering Intern - Spring/Summer 2027](<https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d>) | Atlanta, GA; Los Angeles, CA | Spring 2027; Summer 2027 / internship | — | 2026-10-08 | 2026-12-05 |
+| Johnson Controls | Workday | [Manufacturing Engineering Co-Op](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Burlington-Massachusetts-United-States-of-America/Manufacturing-Engineering-Co-Op_EB00075406>) | USA MA Burlington | Term unknown / co-op | — | 2026-10-08 | 2026-12-05 |
+| Johnson Controls | Workday | [Mechanical Engineering Co-Op](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Burlington-Massachusetts-United-States-of-America/Mechanical-Engineering-Co-Op_EB00075405>) | USA MA Burlington | Term unknown / co-op | — | 2026-10-08 | 2026-12-05 |
 
 Posted = employer date; † = latest publication, potentially a repost. Found = first discovery. Checked = last successful verification. Dates shown in Eastern Time where timestamps are available.
