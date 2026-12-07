@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-06 12:57 EST** · **53** matching opportunities
+Updated **2026-12-06 19:19 EST** · **53** matching opportunities
 
 ATS in this view: Workday: 8 · Greenhouse: 32 · Lever: 13 · Ashby: 0 (counts across all pages).
 
@@ -55,7 +55,7 @@ ATS in this view: Workday: 8 · Greenhouse: 32 · Lever: 13 · Ashby: 0 (counts 
 | SharkNinja | Greenhouse | [Mechanical Engineering Co-op Spring Opportunities (Jan-Jun 2027)](<https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713783006>) | Needham, MA | Spring / co-op | 2026-09-17 | 2026-10-08 | 2026-12-06 |
 | SharkNinja | Greenhouse | [Mechanical Engineering Intern Summer Opportunities (May-Aug 2027)](<https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713812006>) | Needham, MA | Summer / internship | 2026-09-17 | 2026-10-08 | 2026-12-06 |
 | SharkNinja | Greenhouse | [Engineering & Technology Intern Summer Opportunities (May-Aug 2027)](<https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713857006>) | Needham, MA | Summer / internship | 2026-09-17 | 2026-10-08 | 2026-12-06 |
-| SharkNinja | Greenhouse | [Product Development, Design & Consumer Insights Intern Summer Opportunities (May-Aug 2027)](<https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713878006>) | Needham, MA | Summer / internship | 2026-09-17 | 2026-10-08 | 2026-12-05 |
+| SharkNinja | Greenhouse | [Product Development, Design & Consumer Insights Intern Summer Opportunities (May-Aug 2027)](<https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713878006>) | Needham, MA | Summer / internship | 2026-09-17 | 2026-10-08 | 2026-12-06 |
 | SharkNinja | Greenhouse | [Product Design Engineering Intern Summer Opportunities (May-Aug 2027)](<https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713810006>) | Needham, MA | Summer / internship | 2026-09-17 | 2026-10-08 | 2026-12-06 |
 | Anduril | Greenhouse | [Winter 2027 Systems Engineer Co-op](<https://boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007>) | Quincy, MA | Winter 2027 / co-op | 2026-09-15 | 2026-10-08 | 2026-12-06 |
 | Anduril | Greenhouse | [Winter 2027 Manufacturing Engineer Co-op](<https://boards.greenhouse.io/andurilindustries/jobs/5236589007?gh_jid=5236589007>) | Ashville, OH; Lexington, MA; +2 more | Winter 2027 / internship, co-op | 2026-09-15 | 2026-10-08 | 2026-12-06 |
