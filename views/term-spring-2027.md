@@ -2,13 +2,12 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-06 19:19 EST** · **37** matching opportunities
+Updated **2026-12-07 08:40 EST** · **36** matching opportunities
 
-ATS in this view: Workday: 1 · Greenhouse: 25 · Lever: 11 · Ashby: 0 (counts across all pages).
+ATS in this view: Workday: 0 · Greenhouse: 25 · Lever: 11 · Ashby: 0 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Northrop Grumman | Workday | [2027 Spring Mechanical Design Engineer Co-op - Sunnyvale CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Spring-Mechanical-Design-Engineer-Co-op---Sunnyvale-CA_R10262255-1>) | CASU21 | Spring 2027 / internship, co-op | — | 2026-12-04 | 2026-12-05 |
 | Commonwealth Fusion Systems | Lever | [Intern - Electrical Engineer - Spring 2027](<https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747>) | Devens, MA | Spring 2027 / internship | — | 2026-11-20 | 2026-12-06 |
 | Commonwealth Fusion Systems | Lever | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](<https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0>) | Devens, MA | Spring 2027 / internship | — | 2026-11-20 | 2026-12-06 |
 | SharkNinja | Greenhouse | [Spring 2027: Cost Engineering Co-op (January to June)](<https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730253006>) | Needham, MA | Spring 2027 / co-op | 2026-11-19 | 2026-11-19 | 2026-12-06 |
