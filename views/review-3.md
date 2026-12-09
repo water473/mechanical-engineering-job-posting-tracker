@@ -2,12 +2,15 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-09 00:52 EST** · **647** matching opportunities
+Updated **2026-12-09 16:13 EST** · **650** matching opportunities
 
-ATS in this view: Workday: 487 · Greenhouse: 109 · Lever: 30 · Ashby: 21 (counts across all pages).
+ATS in this view: Workday: 489 · Greenhouse: 110 · Lever: 30 · Ashby: 21 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Oshkosh Corporation | Workday | [Engineer Intern - Quality (Summer 2027)](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Appleton-Wisconsin-United-States/Engineer-Intern---Quality--Summer-2027-_R49743>) | US-WI-Appleton-41 Assembly | Summer 2027 / internship | — | 2026-10-08 | 2026-11-23 |
+| Oshkosh Corporation | Workday | [Engineer Intern - Systems (Year Round)](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Clearwater-Florida-United-States/Engineer-Intern---Systems--Year-Round-_R49936>) | US-FL-Clearwater | Term unknown / internship | — | 2026-10-08 | 2026-10-13 |
+| Oshkosh Corporation | Workday | [Welding Engineering/Robotics Programming Intern](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Greencastle-Pennsylvania-United-States/Robotics-Programming-Engineer-Intern_R49597>) | US-PA-Greencastle-1080 Hykes Road | Term unknown / internship | — | 2026-10-08 | 2026-11-01 |
 | Polaris | Workday | [Engineering Intern - Summer 2027](<https://polaris.wd5.myworkdayjobs.com/en-US/PolarisJobs/job/Wyoming-MN-USA/Engineering-Intern---Summer-2027_R30718>) | Wyoming; Medina, MN; +3 more | Summer 2027 / internship | — | 2026-10-08 | 2026-11-30 |
 | Polaris | Workday | [Technical Apparel/Gear Internship \| Summer 2027 \| Klim & 509](<https://polaris.wd5.myworkdayjobs.com/en-US/PolarisJobs/job/Rigby-ID-USA/Technical-Apparel-Gear-Internship---Summer-2027---Klim---509_R31300-1>) | Rigby | Summer 2027 / internship | — | 2026-10-08 | 2026-11-15 |
 | Rockwell Automation | Workday | [Intern, Customer Response Engineering](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Intern--Customer-Response-Engineering_R26-7270-1>) | United States of America Mayfield Heights | Term unknown / internship | — | 2026-10-08 | 2026-12-07 |
@@ -87,7 +90,7 @@ ATS in this view: Workday: 487 · Greenhouse: 109 · Lever: 30 · Ashby: 21 (cou
 | Trane Technologies | Workday | [2027 Technical Sales Intern - Equipment](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Oklahoma-City-Oklahoma/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-11838>) | Oklahoma City OK 305 Hudiburg | Summer / internship | — | 2026-10-08 | 2026-11-10 |
 | Trane Technologies | Workday | [2027 Technical Sales Intern - Equipment](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Madison-Wisconsin/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15338-2>) | Madison WI 5302 Voges Road | Summer / internship | — | 2026-10-08 | 2026-10-19 |
 | Trane Technologies | Workday | [2027 Technical Sales Intern - Equipment](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Savannah-Georgia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15282-2>) | Savannah GA 3609 Ogeechee | Summer / internship | — | 2026-10-08 | 2026-11-12 |
-| Trane Technologies | Workday | [2027 Technical Sales Intern - Equipment](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Willowbrook-Illinois/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15340-1>) | Willowbrook IL S Madison St | Summer / internship | — | 2026-10-08 | 2026-12-08 |
+| Trane Technologies | Workday | [2027 Technical Sales Intern - Equipment](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Willowbrook-Illinois/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15340-1>) | Willowbrook IL S Madison St | Summer / internship | — | 2026-10-08 | 2026-12-09 |
 | Trane Technologies | Workday | [2027 Technical Sales Intern - Services](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Ridgeland-Mississippi/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15313-1>) | Ridgeland MS 851 Wilson Dr | Summer / internship | — | 2026-10-08 | 2026-11-10 |
 | Trane Technologies | Workday | [2027 Technical Sales Intern - Services](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Pensacola-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15305-1>) | Pensacola FL 580 Burgess Rd | Summer / internship | — | 2026-10-08 | 2026-12-09 |
 | Trane Technologies | Workday | [2027 Technical Sales Intern - Services](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Jacksonville-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15046-1>) | Jacksonville FL 8332 Cypress | Summer / internship | — | 2026-10-08 | 2026-12-09 |
@@ -205,9 +208,6 @@ ATS in this view: Workday: 487 · Greenhouse: 109 · Lever: 30 · Ashby: 21 (cou
 | Astranis | Greenhouse | [CAD Engineer Associate (Spring 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704756006>) | San Francisco | Spring 2027 / internship | 2026-08-26 | 2026-10-08 | 2026-12-09 |
 | Base Power | Ashby | [Hardware Technical Program Management Intern](<https://jobs.ashbyhq.com/base-power/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2>) | Austin, TX | Term unknown / internship | 2026-08-25 † | 2026-10-08 | 2026-12-09 |
 | Astranis | Greenhouse | [Mechanical Engineer Intern (Spring 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704602006>) | San Francisco | Spring 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-12-09 |
-| Astranis | Greenhouse | [Mechanical Engineer Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704601006>) | San Francisco | Summer 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-11-18 |
-| Astranis | Greenhouse | [Mechanical Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704600006>) | San Francisco | Winter 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-11-18 |
-| Astranis | Greenhouse | [CAD Engineer Intern (Spring 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704740006>) | San Francisco | Spring 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-12-09 |
 
 Pages: [1](review.md) · [2](review-2.md) · 3 · [4](review-4.md)
 

@@ -2,20 +2,17 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-09 00:52 EST** · **85** matching opportunities
+Updated **2026-12-09 16:13 EST** · **82** matching opportunities
 
-ATS in this view: Workday: 25 · Greenhouse: 49 · Lever: 11 · Ashby: 0 (counts across all pages).
+ATS in this view: Workday: 22 · Greenhouse: 49 · Lever: 11 · Ashby: 0 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Varda Space Industries | Greenhouse | [Structures Engineering Internship - Spring 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/8227114003>) | El Segundo, CA | Spring 2027 / internship | 2026-12-08 | 2026-12-09 | 2026-12-09 |
 | Varda Space Industries | Greenhouse | [Supply Chain Internship - Summer 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/8222826003>) | El Segundo, CA | Summer 2027 / internship | 2026-12-07 | 2026-12-07 | 2026-12-09 |
-| Northrop Grumman | Workday | [2027 Test Engineer Intern - Rolling Meadows IL](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Test-Engineer-Intern---Rolling-Meadows-IL_R10262872>) | ILRM03 | Summer 2027 / internship | — | 2026-12-05 | 2026-12-07 |
 | RTX | Workday | [Mechanical Engineering Intern (Summer 2027) (Onsite)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/Mechanical-Engineering-Intern--Summer-2027---Onsite-_01892807>) | US-MA-MARLBOROUGH-MA1 ~ 1001 Boston Post Rd ~ BLDG 1 | Summer 2027 / internship | 2026-12-03 | 2026-12-04 | 2026-12-08 |
 | RTX | Workday | [Mechanical Engineering Intern (Summer 2027) (Onsite)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS3--1847-W-Main-Rd--NIMITZ-WEST-BLDG/Mechanical-Engineering-Intern--Summer-2027---Onsite-_01892549>) | US-RI-PORTSMOUTH-PS3 ~ 1847 W Main Rd ~ NIMITZ WEST BLDG | Summer 2027 / internship | 2026-12-02 | 2026-12-04 | 2026-12-08 |
 | RTX | Workday | [Manufacturing Electrical Engineering Co-Op (Spring/Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-109--400-Collins-Rd-NE--BLDG-109/Manufacturing-Electrical-Engineering-Co-Op--Spring-Summer-2027-_01871448>) | US-IA-CEDAR RAPIDS-109 ~ 400 Collins Rd NE ~ BLDG 109 | Spring 2027; Summer 2027 / co-op | 2026-12-01 | 2026-12-04 | 2026-12-08 |
-| Northrop Grumman | Workday | [2027 Process Engineering Intern - San Diego CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Process-Engineering-Intern---San-Diego-CA_R10262873>) | CASD08 | Summer 2027 / internship | — | 2026-12-02 | 2026-12-07 |
-| Northrop Grumman | Workday | [2027 Test Engineer Intern - Sykesville MD](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Sykesville/XMLNAME-2027-Test-Engineer-Intern---Sykesville-MD_R10262868>) | MDSY01 | Summer 2027 / internship | — | 2026-12-02 | 2026-12-07 |
 | Anduril | Greenhouse | [2027 Optical Engineer Intern](<https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007>) | Boulder, CO; Waltham, MA | Summer 2027 / internship | 2026-12-01 | 2026-12-01 | 2026-12-09 |
 | RTX | Workday | [Systems Engineering Co-op - Open Systems Solutions - Summer/Fall 2027 - Onsite](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Systems-Engineering-Co-op----Open-Systems-Solutions---Summer-Fall-2027---Onsite_01887902>) | US-IA-CEDAR RAPIDS-121 ~ 350 Collins Rd NE ~ BLDG 121 | Summer 2027; Fall 2027 / internship, co-op | 2026-11-17 | 2026-11-20 | 2026-12-08 |
 | RTX | Workday | [Systems Engineering Co-op - Open Systems Solutions- Summer/Fall 2027 - Onsite](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-104--400-Collins-Rd-NE--BLDG-104/Systems-Engineering-Co-op---Open-Systems-Solutions--Summer-Fall-2027---Onsite_01887901>) | US-IA-CEDAR RAPIDS-104 ~ 400 Collins Rd NE ~ BLDG 104; US-IN-FT WAYNE-150A ~ 1010 Production Rd ~ BLDG 150A | Summer 2027; Fall 2027 / internship, co-op | 2026-11-17 | 2026-11-20 | 2026-12-08 |

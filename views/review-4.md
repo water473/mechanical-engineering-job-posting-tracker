@@ -2,12 +2,15 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-09 00:52 EST** · **647** matching opportunities
+Updated **2026-12-09 16:13 EST** · **650** matching opportunities
 
-ATS in this view: Workday: 487 · Greenhouse: 109 · Lever: 30 · Ashby: 21 (counts across all pages).
+ATS in this view: Workday: 489 · Greenhouse: 110 · Lever: 30 · Ashby: 21 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Astranis | Greenhouse | [Mechanical Engineer Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704601006>) | San Francisco | Summer 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-11-18 |
+| Astranis | Greenhouse | [Mechanical Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704600006>) | San Francisco | Winter 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-11-18 |
+| Astranis | Greenhouse | [CAD Engineer Intern (Spring 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704740006>) | San Francisco | Spring 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-12-09 |
 | Astranis | Greenhouse | [CAD Engineer Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704742006>) | San Francisco | Summer 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-11-02 |
 | Astranis | Greenhouse | [CAD Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704748006>) | San Francisco | Winter 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-12-09 |
 | Varda Space Industries | Greenhouse | [Guidance, Navigation & Controls (GNC) Internship - Spring 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/7824781003>) | El Segundo, CA | Spring 2027 / internship | 2026-08-07 | 2026-10-08 | 2026-12-01 |
