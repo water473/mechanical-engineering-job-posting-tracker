@@ -2,12 +2,13 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-11 00:56 EST** · **629** matching opportunities
+Updated **2026-12-11 18:39 EST** · **629** matching opportunities
 
 ATS in this view: Workday: 557 · Greenhouse: 54 · Lever: 13 · Ashby: 5 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Boston Dynamics | Workday | [Actuation Mechanical Engineer Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Intern_R3446>) | Waltham Office (POST) | Term unknown / internship | — | 2026-12-04 | 2026-12-08 |
 | GE Vernova | Workday | [GE Vernova Nuclear - Manufacturing Intern (Summer 2027)](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Wilmington-NC-USA/GE-Vernova-Nuclear---Manufacturing-Intern--Summer-2027-_R5060062-2>) | Wilmington NC USA | Summer 2027 / internship | — | 2026-12-02 | 2026-12-04 |
 | Northrop Grumman | Workday | [2027 Industrial Safety Engineering Intern (Spring) - Magna UT](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Utah-Magna/XMLNAME-2027-Industrial-Safety-Engineering-Intern--Spring----Magna-UT_R10262501>) | UTMA02 | Winter 2027; Spring 2027 / internship | — | 2026-12-01 | 2026-12-01 |
 | Northrop Grumman | Workday | [2027 Manufacturing Engineer Intern- Goleta CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Goleta/XMLNAME-2027-Manufacturing-Engineer-Intern--Goleta-CA_R10262414>) | CAGO02 | Summer 2027 / internship | — | 2026-12-01 | 2026-12-02 |
@@ -65,7 +66,6 @@ ATS in this view: Workday: 557 · Greenhouse: 54 · Lever: 13 · Ashby: 5 (count
 | RTX | Workday | [Operations Engineering Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-NM-FARMINGTON-426S--10059-Hwy-371-S--SOUTH-BLDG/Operations-Engineering-Intern--Summer-2027-_01878570>) | US-NM-FARMINGTON-426S ~ 10059 Hwy 371 S ~ SOUTH BLDG | Summer 2027 / internship | 2026-11-11 | 2026-11-11 | 2026-11-15 |
 | RTX | Workday | [SAP ERP Transformation, Plan to Sustain (Aftermarket) Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-GA-REMOTE/SAP-ERP-Transformation--Plan-to-Sustain--Aftermarket--Intern--Summer-2027-_01885502>) | US-GA-REMOTE | Summer 2027 / internship | 2026-11-11 | 2026-11-11 | 2026-11-15 |
 | RTX | Workday | [Structural Engineering Intern (Summer 2027)(Onsite)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ENG--400-Main-St--BLDG-ENG/Structural-Engineering-Intern--Summer-2027--Onsite-_01887158>) | US-CT-EAST HARTFORD-ENG ~ 400 Main St ~ BLDG ENG | Summer 2027 / internship | 2026-11-11 | 2026-11-11 | 2026-11-13 |
-| Northrop Grumman | Workday | [2027 Industrial Engineering Intern - Elkridge MD](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Elkridge/XMLNAME-2027-Industrial-Engineering-Intern---Elkridge-MD_R10260314>) | MDEL01 | Summer 2027 / internship | — | 2026-11-11 | 2026-11-14 |
 | Northrop Grumman | Workday | [2027 Manufacturing Engineering Intern - Charlottesville VA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Manufacturing-Engineering-Intern---Charlottesville-VA_R10260251>) | VACV01 | Summer 2027 / internship | — | 2026-11-11 | 2026-11-14 |
 | Northrop Grumman | Workday | [2027 Manufacturing Engineering Intern - Charlottesville VA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Manufacturing-Engineering-Intern---Charlottesville-VA_R10260260>) | VACV01 | Summer 2027 / internship | — | 2026-11-11 | 2026-11-14 |
 | Northrop Grumman | Workday | [2027 Manufacturing Engineering Intern - Charlottesville VA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Manufacturing-Engineering-Intern---Charlottesville-VA_R10260268-1>) | VACV01 | Summer 2027 / internship | — | 2026-11-11 | 2026-11-14 |
