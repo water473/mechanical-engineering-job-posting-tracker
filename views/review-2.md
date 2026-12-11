@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-10 04:45 EST** · **650** matching opportunities
+Updated **2026-12-11 00:56 EST** · **650** matching opportunities
 
 ATS in this view: Workday: 489 · Greenhouse: 110 · Lever: 30 · Ashby: 21 (counts across all pages).
 
@@ -24,8 +24,8 @@ ATS in this view: Workday: 489 · Greenhouse: 110 · Lever: 30 · Ashby: 21 (cou
 | RTX | Workday | [2027 Summer Intern - Systems Engineering - Onsite](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E04--2006-E-El-Segundo-Blvd--BLDG-E04/XMLNAME-2027-Summer-Intern---Systems-Engineering---Onsite_01881121>) | US-CA-EL SEGUNDO-E04 ~ 2006 E El Segundo Blvd ~ BLDG E04 | Summer 2027 / internship | 2026-10-20 | 2026-10-21 | 2026-10-28 |
 | RTX | Workday | [Co-op: Systems Engineering Co-op (Summer-Fall 2027) - Onsite](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Co-op--Systems-Engineering-Co-op--Summer-Fall-2027----Onsite_01873973>) | US-IA-CEDAR RAPIDS-105 ~ 400 Collins Rd NE ~ BLDG 105 | Summer 2027; Fall 2027 / internship, co-op | 2026-10-20 | 2026-10-21 | 2026-12-04 |
 | Carrier | Workday | [Electrical Engineering Intern - Summer](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAI19-UTEC-Huntington-111-East-Wayne-Street-Fort-Wayne-IN-46802-USA/Electrical-Engineering-Intern---Summer_30220218>) | CAI19: UTEC-Huntington, IN | Summer / internship | — | 2026-10-21 | 2026-12-10 |
+| Skydio | Ashby | [Wireless Hardware Engineer Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea>) | San Mateo, CA | Summer 2027 / internship | 2026-12-10 † | 2026-10-20 | 2026-12-11 |
 | RTX | Workday | [Electrical Components Engineer Intern (Summer 2027)(Onsite)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSON-M10--3360-E-Hemisphere-Loop--BLDG-M10/Electrical-Components-Engineer-Intern--Summer-2027--Onsite-_01879761>) | US-AZ-TUCSON-M10 ~ 3360 E Hemisphere Loop ~ BLDG M10 | Summer 2027 / internship | 2026-11-05 | 2026-10-20 | 2026-11-11 |
-| Skydio | Ashby | [Wireless Hardware Engineer Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea>) | San Mateo, CA | Summer 2027 / internship | 2026-10-20 † | 2026-10-20 | 2026-12-10 |
 | RTX | Workday | [Electrical Engineering Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E04--2006-E-El-Segundo-Blvd--BLDG-E04/Electrical-Engineering-Intern--Summer-2027-_01883021>) | US-CA-EL SEGUNDO-E04 ~ 2006 E El Segundo Blvd ~ BLDG E04 | Summer 2027 / internship | 2026-10-20 | 2026-10-20 | 2026-10-22 |
 | Northrop Grumman | Workday | [2027 Systems Engineer Intern - Woodland Hills CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Woodland-Hills/XMLNAME-2027-Systems-Engineer-Intern---Woodland-Hills-CA_R10249319-1>) | CAWH37 | Summer 2027 / internship | — | 2026-10-20 | 2026-11-03 |
 | General Motors | Workday | [2027 Summer Intern - GM OneOps Deploy Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---GM-OneOps-Deploy-Engineer_JR-202621896>) | GM Global Technical Center - Cole Engineering Center Tower | Summer 2027 / internship | — | 2026-10-20 | 2026-11-29 |
