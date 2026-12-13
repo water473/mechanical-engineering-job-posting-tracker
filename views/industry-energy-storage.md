@@ -2,17 +2,26 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-13 00:59 EST** · **20** matching opportunities
+Updated **2026-12-13 16:49 EST** · **29** matching opportunities
 
-ATS in this view: Workday: 0 · Greenhouse: 0 · Lever: 8 · Ashby: 12 (counts across all pages).
+ATS in this view: Workday: 9 · Greenhouse: 0 · Lever: 8 · Ashby: 12 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Base Power | Ashby | [Electrical Engineering Intern](<https://jobs.ashbyhq.com/base-power/5b89ac7c-732a-460a-bf28-ed729ee057af>) | San Carlos, CA | Term unknown / internship | 2026-12-11 † | 2026-12-11 | 2026-12-13 |
 | Base Power | Ashby | [Hardware Engineering Intern](<https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4>) | San Carlos, CA | Term unknown / internship | 2026-12-11 † | 2026-12-11 | 2026-12-13 |
-| Base Power | Ashby | [Supplier Industrialization Engineering Intern](<https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9>) | Austin, TX | Term unknown / internship | 2026-12-08 † | 2026-12-08 | 2026-12-12 |
+| Bloom Energy | Workday | [Manufacturing Engineer Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Manufacturing-Engineer-Intern_JR-25647>) | Office - 4353 North 1st Street | Term unknown / internship | — | 2026-12-09 | 2026-12-13 |
+| Bloom Energy | Workday | [Mechanical Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-09 | 2026-12-13 |
+| Base Power | Ashby | [Supplier Industrialization Engineering Intern](<https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9>) | Austin, TX | Term unknown / internship | 2026-12-08 † | 2026-12-08 | 2026-12-13 |
+| Bloom Energy | Workday | [Structural Analysis (FEA) Intern, Modeling](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Structural-Analysis--FEA--Intern--Modeling_JR-25463>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-06 | 2026-12-13 |
+| Bloom Energy | Workday | [Electrical Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Newark-Delaware/Electrical-Engineering-Intern_JR-25416>) | Plant 6 - BMCD | Term unknown / internship | — | 2026-11-26 | 2026-12-13 |
+| Bloom Energy | Workday | [Equipment Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/Equipment-Engineering-Intern_JR-25645-1>) | BMCC - 44408 Pacific Commons | Term unknown / internship | — | 2026-11-26 | 2026-12-13 |
+| Bloom Energy | Workday | [Manufacturing Engineer Interns – Tool Installation & Equipment Ramp](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25381>) | BMCC - 44408 Pacific Commons | Term unknown / internship | — | 2026-11-26 | 2026-12-13 |
+| Bloom Energy | Workday | [Manufacturing Engineer Interns – Tool Installation & Equipment Ramp](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25379>) | BMCC - 44408 Pacific Commons | Term unknown / internship | — | 2026-11-26 | 2026-12-13 |
+| Bloom Energy | Workday | [Manufacturing Engineer Interns – Tool Installation & Equipment Ramp](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25382>) | BMCC - 44408 Pacific Commons | Term unknown / internship | — | 2026-11-26 | 2026-12-13 |
 | Commonwealth Fusion Systems | Lever | [Intern - Electrical Engineer - Spring 2027](<https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747>) | Devens, MA | Spring 2027 / internship | — | 2026-11-20 | 2026-12-13 |
 | Commonwealth Fusion Systems | Lever | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](<https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0>) | Devens, MA | Spring 2027 / internship | — | 2026-11-20 | 2026-12-13 |
+| Bloom Energy | Workday | [Automation Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/Automation-Engineering-Intern_JR-25265>) | Christy - 44370 Christy Street | Summer / internship | — | 2026-11-14 | 2026-12-13 |
 | Commonwealth Fusion Systems | Lever | [Intern - R&D Multiphysics Simulation Intern - Spring or Summer 2027](<https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568>) | Somerville, MA | Spring; Summer 2027 / internship | — | 2026-11-03 | 2026-12-13 |
 | Base Power | Ashby | [Manufacturing Test Engineering Intern](<https://jobs.ashbyhq.com/base-power/0594dd17-1291-4802-90fb-14e0d775d2d6>) | Austin, TX | Term unknown / internship | 2026-10-30 † | 2026-10-30 | 2026-12-13 |
 | Commonwealth Fusion Systems | Lever | [Intern - Structural Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3>) | Devens, MA | Summer 2027 / internship | — | 2026-10-30 | 2026-12-13 |
