@@ -2,14 +2,14 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-13 16:49 EST** · **4** matching opportunities
+Updated **2026-12-14 09:21 EST** · **4** matching opportunities
 
 ATS in this view: Workday: 3 · Greenhouse: 1 · Lever: 0 · Ashby: 0 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Xylem | Workday | [Manufacturing Engineering Intern](<https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Cheektowaga-New-York/Manufacturing-Engineering-Intern_R51809>) | Cheektowaga; Buffalo, NY | Summer / internship | — | 2026-12-04 | 2026-12-11 |
-| SharkNinja | Greenhouse | [Spring 2027: Industrial Design Co-op (January through June)](<https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006>) | New York, NY | Spring 2027 / co-op | 2026-10-27 | 2026-10-27 | 2026-12-13 |
+| Xylem | Workday | [Manufacturing Engineering Intern](<https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Cheektowaga-New-York/Manufacturing-Engineering-Intern_R51809>) | Cheektowaga; Buffalo, NY | Summer / internship | — | 2026-12-04 | 2026-12-14 |
+| SharkNinja | Greenhouse | [Spring 2027: Industrial Design Co-op (January through June)](<https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006>) | New York, NY | Spring 2027 / co-op | 2026-10-27 | 2026-10-27 | 2026-12-14 |
 | General Motors | Workday | [2027 Co-op – Manufacturing Industrial Engineering](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Flint-Michigan-United-States-of-America/XMLNAME-2027-Co-op---Manufacturing-Industrial-Engineering_JR-202619464>) | Van Slyke Complex ASSY, STPG, GPS - Flint Engine GPS; Rochester, NY | Term unknown / co-op | — | 2026-10-08 | 2026-12-13 |
 | General Motors | Workday | [2027 Co-op – Mechanical Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Buffalo-New-York-United-States-of-America/XMLNAME-2027-Co-op---Mechanical-Engineer_JR-202619290>) | Tonawanda 1&5 GPS - Tonawanda 1 GPS; Rochester, NY | Term unknown / co-op | — | 2026-10-08 | 2026-12-13 |
 
