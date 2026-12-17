@@ -2,20 +2,20 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-17 08:18 EST** · **59** matching opportunities
+Updated **2026-12-17 14:46 EST** · **59** matching opportunities
 
 ATS in this view: Workday: 12 · Greenhouse: 21 · Lever: 25 · Ashby: 1 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Skydio | Ashby | [Camera Systems Engineering Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52>) | San Mateo, CA | Summer 2027 / internship | 2026-12-14 † | 2026-12-15 | 2026-12-16 |
+| Skydio | Ashby | [Camera Systems Engineering Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52>) | San Mateo, CA | Summer 2027 / internship | 2026-12-14 † | 2026-12-15 | 2026-12-17 |
 | General Motors | Workday | [2027 Summer Intern - Research and Development - Connected Experience and Agentic Systems Research](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575>) | GM Global Technical Center - RAB - Research Administration Building | Summer 2027 / internship | — | 2026-12-13 | 2026-12-16 |
-| Hermeus | Lever | [Avionics Manufacturing Engineering Intern - Spring 2027](<https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246>) | Atlanta, GA | Spring 2027 / internship | — | 2026-12-11 | 2026-12-16 |
-| Bloom Energy | Workday | [Controls Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25650>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-06 | 2026-12-16 |
-| Bloom Energy | Workday | [Fuel Cell Stack Reliability Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Fuel-Cell-Stack-Reliability-Intern_JR-25611>) | Office - 4353 North 1st Street | Term unknown / internship | — | 2026-12-06 | 2026-12-16 |
-| Bloom Energy | Workday | [Structural Analysis (FEA) Intern, Modeling](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Structural-Analysis--FEA--Intern--Modeling_JR-25463>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-06 | 2026-12-16 |
+| Hermeus | Lever | [Avionics Manufacturing Engineering Intern - Spring 2027](<https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246>) | Atlanta, GA | Spring 2027 / internship | — | 2026-12-11 | 2026-12-17 |
+| Bloom Energy | Workday | [Controls Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25650>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-06 | 2026-12-17 |
+| Bloom Energy | Workday | [Fuel Cell Stack Reliability Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Fuel-Cell-Stack-Reliability-Intern_JR-25611>) | Office - 4353 North 1st Street | Term unknown / internship | — | 2026-12-06 | 2026-12-17 |
+| Bloom Energy | Workday | [Structural Analysis (FEA) Intern, Modeling](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Structural-Analysis--FEA--Intern--Modeling_JR-25463>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-06 | 2026-12-17 |
 | General Motors | Workday | [2027 Summer Intern - AI Acceleration Engineering](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048>) | GM Global Technical Center - Estes Engineering Center | Summer 2027 / internship | — | 2026-12-05 | 2026-12-16 |
-| Oshkosh Corporation | Workday | [Autonomy Intern - Summer 2027](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/New-Hudson-Michigan-United-States/Autonomy-Intern---Summer-2027_R50320>) | US-MI-New Hudson-Grand River | Summer 2027 / internship | — | 2026-12-04 | 2026-12-16 |
+| Oshkosh Corporation | Workday | [Autonomy Intern - Summer 2027](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/New-Hudson-Michigan-United-States/Autonomy-Intern---Summer-2027_R50320>) | US-MI-New Hudson-Grand River | Summer 2027 / internship | — | 2026-12-04 | 2026-12-17 |
 | Toyota Research Institute | Lever | [Robotics Intern, Tactile Sensing](<https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149>) | Cambridge, MA | Term unknown / internship | — | 2026-12-03 | 2026-12-17 |
 | GE Vernova | Workday | [GE Vernova Advanced Research Fellow Intern - Materials Coating & Modeling - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Materials-Coating---Modeling---Summer-2027_R5059861-2>) | Niskayuna | Summer 2027 / internship | — | 2026-12-02 | 2026-12-16 |
 | Lucid Motors | Greenhouse | [Intern, IT Infrastructure, Summer 2027](<https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007>) | Newark, CA | Summer 2027 / internship | 2026-12-01 | 2026-12-01 | 2026-12-17 |
@@ -60,9 +60,9 @@ ATS in this view: Workday: 12 · Greenhouse: 21 · Lever: 25 · Ashby: 1 (counts
 | Rocket Lab | Greenhouse | [Additive Manufacturing Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7984600003>) | Long Beach, CA | Summer 2027 / internship | 2026-09-09 | 2026-10-08 | 2026-12-16 |
 | Hermeus | Lever | [Loads & Dynamics Engineering Intern - Summer 2027](<https://jobs.lever.co/hermeus/29c10a11-aa02-4d64-83d0-00001cbd3ac0>) | Los Angeles, CA | Summer 2027 / internship | — | 2026-10-08 | 2026-12-17 |
 | Hermeus | Lever | [Manufacturing Engineering Intern - Spring/Summer 2027](<https://jobs.lever.co/hermeus/1bdf3754-5649-4a50-913e-b05140cb004f>) | Atlanta, GA | Spring 2027; Summer 2027 / internship | — | 2026-10-08 | 2026-12-17 |
-| Hermeus | Lever | [Manufacturing Engineering Intern - Summer/Fall 2027](<https://jobs.lever.co/hermeus/5f6a6e79-9836-4c33-b40b-a2bb6c27bd06>) | Los Angeles, CA | Summer 2027; Fall 2027 / internship | — | 2026-10-08 | 2026-12-16 |
+| Hermeus | Lever | [Manufacturing Engineering Intern - Summer/Fall 2027](<https://jobs.lever.co/hermeus/5f6a6e79-9836-4c33-b40b-a2bb6c27bd06>) | Los Angeles, CA | Summer 2027; Fall 2027 / internship | — | 2026-10-08 | 2026-12-17 |
 | Hermeus | Lever | [Mechanical Engineering Intern - Fall 2027](<https://jobs.lever.co/hermeus/1bc5c858-1b04-4093-80a0-2ba3491afc60>) | Los Angeles, CA | Fall 2027 / internship | — | 2026-10-08 | 2026-12-17 |
-| Hermeus | Lever | [Propulsion Engineering Intern - Fall 2027](<https://jobs.lever.co/hermeus/943f51e4-5b26-432c-ae85-de5f43cadb86>) | Los Angeles, CA | Fall 2027 / internship | — | 2026-10-08 | 2026-12-16 |
+| Hermeus | Lever | [Propulsion Engineering Intern - Fall 2027](<https://jobs.lever.co/hermeus/943f51e4-5b26-432c-ae85-de5f43cadb86>) | Los Angeles, CA | Fall 2027 / internship | — | 2026-10-08 | 2026-12-17 |
 | Hermeus | Lever | [Propulsion Test Engineering Intern - Summer/Fall 2027](<https://jobs.lever.co/hermeus/d2651ecb-9aab-4d84-8e69-cbcf7cece28d>) | Jacksonville, FL | Summer 2027; Fall 2027 / internship | — | 2026-10-08 | 2026-12-17 |
 | Hermeus | Lever | [Structures Engineering Intern - Spring/Summer/Fall 2027](<https://jobs.lever.co/hermeus/6b65768c-a8b2-4c77-8d5f-f407e32bb878>) | Los Angeles, CA | Spring 2027; Summer 2027; Fall 2027 / internship | — | 2026-10-08 | 2026-12-17 |
 | Hermeus | Lever | [Structures/Mechanical Engineering Intern - Spring/Fall 2027](<https://jobs.lever.co/hermeus/60b5d40a-1065-4bd2-8c72-6b2fb69d4761>) | Atlanta, GA | Spring 2027; Fall 2027 / internship | — | 2026-10-08 | 2026-12-17 |

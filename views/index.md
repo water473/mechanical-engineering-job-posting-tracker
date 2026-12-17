@@ -6,30 +6,30 @@ These are preset views. Combine arbitrary filters with the local CLI. Unknown fi
 
 | ATS | Verified opportunities |
 | --- | --- |
-| [Workday](platform-workday.md) | 151 |
+| [Workday](platform-workday.md) | 152 |
 | [Greenhouse](platform-greenhouse.md) | 72 |
 | [Lever](platform-lever.md) | 29 |
 | [Ashby](platform-ashby.md) | 19 |
-| **Total** | **271** |
+| **Total** | **272** |
 
 ATS = applicant tracking system. Select a platform above to browse its verified opportunities. Counts cover the full list.
 
-- [All verified opportunities](all.md) — 271
-- [Newest employer posting dates](posted.md) — 271
-- [Discovered in the last seven days](new.md) — 27
-- [ATS: Workday](platform-workday.md) — 151
+- [All verified opportunities](all.md) — 272
+- [Newest employer posting dates](posted.md) — 272
+- [Discovered in the last seven days](new.md) — 28
+- [ATS: Workday](platform-workday.md) — 152
 - [ATS: Greenhouse](platform-greenhouse.md) — 72
 - [ATS: Lever](platform-lever.md) — 29
 - [ATS: Ashby](platform-ashby.md) — 19
-- [Internship](internship.md) — 234
+- [Internship](internship.md) — 235
 - [Co-Op](co-op.md) — 59
-- [Design / Product](specialty-design-product.md) — 251
+- [Design / Product](specialty-design-product.md) — 252
 - [Manufacturing / Process](specialty-manufacturing-process.md) — 194
-- [Test / Validation](specialty-test-validation.md) — 70
+- [Test / Validation](specialty-test-validation.md) — 71
 - [Thermal / Fluids](specialty-thermal-fluids.md) — 48
-- [Structures / Materials](specialty-structures-materials.md) — 160
-- [Robotics / Mechatronics](specialty-robotics-mechatronics.md) — 82
-- [Quality / Reliability](specialty-quality-reliability.md) — 90
+- [Structures / Materials](specialty-structures-materials.md) — 161
+- [Robotics / Mechatronics](specialty-robotics-mechatronics.md) — 83
+- [Quality / Reliability](specialty-quality-reliability.md) — 91
 - [Hvac / Building](specialty-hvac-building.md) — 8
 - [Northeast](region-northeast.md) — 59
 - [Midwest](region-midwest.md) — 42
@@ -67,8 +67,8 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Spring 2027](term-spring-2027.md) — 32
 - [Summer 2027](term-summer-2027.md) — 106
 - [Winter 2027](term-winter-2027.md) — 6
-- [Degree: bachelors](degree-bachelors.md) — 213
-- [Degree: masters](degree-masters.md) — 101
+- [Degree: bachelors](degree-bachelors.md) — 214
+- [Degree: masters](degree-masters.md) — 102
 - [Degree: phd](degree-phd.md) — 59
 - [Degree: unspecified](degree-unspecified.md) — 57
 - [Anduril](employer-anduril.md) — 18
@@ -77,7 +77,7 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [BD](employer-bd.md) — 2
 - [Bloom Energy](employer-bloom-energy.md) — 12
 - [BorgWarner](employer-borgwarner.md) — 8
-- [Boston Dynamics](employer-boston-dynamics.md) — 10
+- [Boston Dynamics](employer-boston-dynamics.md) — 11
 - [Carrier](employer-carrier.md) — 5
 - [Caterpillar](employer-caterpillar.md) — 1
 - [Commonwealth Fusion Systems](employer-commonwealth-fusion-systems.md) — 7
@@ -110,7 +110,7 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Energy & storage](industry-energy-storage.md) — 45
 - [Industrial & HVAC](industry-industrial-hvac.md) — 67
 - [Medical devices](industry-medical-devices.md) — 4
-- [Robotics, consumer & manufacturing](industry-robotics-consumer-manufacturing.md) — 42
+- [Robotics, consumer & manufacturing](industry-robotics-consumer-manufacturing.md) — 43
 - [Explicitly stated housing](housing.md) — 10
 - [Explicitly stated relocation](relocation.md) — 22
 - [Explicitly stated sponsorship](sponsorship.md) — 6
@@ -119,6 +119,6 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Hybrid](workplace-hybrid.md) — 19
 - [Graduate-only opportunities](graduate.md) — 21
 - [Early interest and talent pools](early-interest.md) — 0
-- [Unverified and suspected closed](unverified.md) — 9
-- [Closed opportunities](closed.md) — 695
-- [Candidates requiring review](review.md) — 671
+- [Unverified and suspected closed](unverified.md) — 6
+- [Closed opportunities](closed.md) — 698
+- [Candidates requiring review](review.md) — 672

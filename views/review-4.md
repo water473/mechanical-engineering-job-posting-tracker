@@ -2,12 +2,13 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-17 08:18 EST** · **671** matching opportunities
+Updated **2026-12-17 14:46 EST** · **672** matching opportunities
 
-ATS in this view: Workday: 505 · Greenhouse: 112 · Lever: 31 · Ashby: 23 (counts across all pages).
+ATS in this view: Workday: 505 · Greenhouse: 113 · Lever: 31 · Ashby: 23 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Astranis | Greenhouse | [Network Planning Sales Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704276006>) | San Francisco, CA | Winter 2027 / internship | 2026-09-18 | 2026-10-08 | 2026-12-17 |
 | Base Power | Ashby | [Hardware Sourcing Intern](<https://jobs.ashbyhq.com/base-power/7ba325d9-4256-4567-83a4-8dd9c72a0d10>) | Austin, TX | Term unknown / internship | 2026-09-18 † | 2026-10-08 | 2026-12-17 |
 | Rocket Lab | Greenhouse | [R&D Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7996576003>) | Albuquerque, NM | Summer 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-12-16 |
 | Rocket Lab | Greenhouse | [R&D Engineering Intern Spring 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7996578003>) | Albuquerque, NM | Spring 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-11-22 |
@@ -24,16 +25,16 @@ ATS in this view: Workday: 505 · Greenhouse: 112 · Lever: 31 · Ashby: 23 (cou
 | Rocket Lab | Greenhouse | [HITL Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7990268003>) | Long Beach, CA | Summer 2027 / internship | 2026-09-09 | 2026-10-08 | 2026-11-29 |
 | Skydio | Ashby | [Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027](<https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9>) | San Mateo, CA | Term unknown / internship | 2026-09-03 † | 2026-10-08 | 2026-12-17 |
 | Hadrian | Ashby | [Robotics Engineer Intern](<https://jobs.ashbyhq.com/hadrian-automation/02e33109-08c5-4db7-8881-67294c172584>) | Los Angeles, CA; San Francisco Bay Area, CA | Term unknown / internship | 2026-09-02 † | 2026-10-08 | 2026-12-17 |
-| Astranis | Greenhouse | [CAD Engineer Associate (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704767006>) | San Francisco | Winter 2027 / internship | 2026-08-26 | 2026-10-08 | 2026-12-16 |
+| Astranis | Greenhouse | [CAD Engineer Associate (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704767006>) | San Francisco | Winter 2027 / internship | 2026-08-26 | 2026-10-08 | 2026-12-17 |
 | Astranis | Greenhouse | [CAD Engineer Associate (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704755006>) | San Francisco | Summer 2027 / internship | 2026-08-26 | 2026-10-08 | 2026-11-02 |
-| Astranis | Greenhouse | [CAD Engineer Associate (Spring 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704756006>) | San Francisco | Spring 2027 / internship | 2026-08-26 | 2026-10-08 | 2026-12-16 |
+| Astranis | Greenhouse | [CAD Engineer Associate (Spring 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704756006>) | San Francisco | Spring 2027 / internship | 2026-08-26 | 2026-10-08 | 2026-12-17 |
 | Base Power | Ashby | [Hardware Technical Program Management Intern](<https://jobs.ashbyhq.com/base-power/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2>) | Austin, TX | Term unknown / internship | 2026-08-25 † | 2026-10-08 | 2026-12-17 |
-| Astranis | Greenhouse | [Mechanical Engineer Intern (Spring 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704602006>) | San Francisco | Spring 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-12-16 |
+| Astranis | Greenhouse | [Mechanical Engineer Intern (Spring 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704602006>) | San Francisco | Spring 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-12-17 |
 | Astranis | Greenhouse | [Mechanical Engineer Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704601006>) | San Francisco | Summer 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-11-18 |
 | Astranis | Greenhouse | [Mechanical Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704600006>) | San Francisco | Winter 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-11-18 |
-| Astranis | Greenhouse | [CAD Engineer Intern (Spring 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704740006>) | San Francisco | Spring 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-12-16 |
+| Astranis | Greenhouse | [CAD Engineer Intern (Spring 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704740006>) | San Francisco | Spring 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-12-17 |
 | Astranis | Greenhouse | [CAD Engineer Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704742006>) | San Francisco | Summer 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-11-02 |
-| Astranis | Greenhouse | [CAD Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704748006>) | San Francisco | Winter 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-12-16 |
+| Astranis | Greenhouse | [CAD Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704748006>) | San Francisco | Winter 2027 / internship | 2026-08-14 | 2026-10-08 | 2026-12-17 |
 | Varda Space Industries | Greenhouse | [Guidance, Navigation & Controls (GNC) Internship - Spring 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/7824781003>) | El Segundo, CA | Spring 2027 / internship | 2026-08-07 | 2026-10-08 | 2026-12-01 |
 | Varda Space Industries | Greenhouse | [Biologics Formulation Research Internship - Spring 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/7824834003>) | El Segundo, CA | Spring 2027 / internship | 2026-08-07 | 2026-10-08 | 2026-12-01 |
 | Varda Space Industries | Greenhouse | [Avionics Engineering Internship - Spring 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/7824780003>) | El Segundo, CA | Spring 2027 / internship | 2026-08-07 | 2026-10-08 | 2026-10-23 |
@@ -74,7 +75,7 @@ ATS in this view: Workday: 505 · Greenhouse: 112 · Lever: 31 · Ashby: 23 (cou
 | Northrop Grumman | Workday | [2027 Engineering Intern - Melbourne (FL) (Evergreen)](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Engineering-Intern---Melbourne--FL---Evergreen-_R10253720-1>) | FLME229 | Summer 2027 / internship | — | 2026-10-08 | 2026-11-09 |
 | Northrop Grumman | Workday | [2027 Technical Writer Intern - Cape Canaveral FL](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Cape-Canaveral/XMLNAME-2027-Technical-Writer-Intern---Cape-Canaveral-FL_R10251219>) | FLCC01GC | Summer 2027 / internship | — | 2026-10-08 | 2026-10-19 |
 | Northrop Grumman | Workday | [2027-Systems Engineer Intern - McClellan CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-McClellan/XMLNAME-2027-Systems-Engineer-Intern---McClellan-CA_R10255163>) | CAMC06 | Summer 2027 / internship | — | 2026-10-08 | 2026-10-12 |
-| Toyota Research Institute | Lever | [Human Interactive Driving Research Intern, World Models](<https://jobs.lever.co/tri/63d61db3-ac43-4c0d-8b9b-5006e3b92149>) | Los Altos, CA | Term unknown / internship | — | 2026-10-08 | 2026-12-16 |
+| Toyota Research Institute | Lever | [Human Interactive Driving Research Intern, World Models](<https://jobs.lever.co/tri/63d61db3-ac43-4c0d-8b9b-5006e3b92149>) | Los Altos, CA | Term unknown / internship | — | 2026-10-08 | 2026-12-17 |
 | Toyota Research Institute | Lever | [Human-Centered AI Research Intern, Causal Reasoning Models (Winter 2027)](<https://jobs.lever.co/tri/6433edb6-76be-409f-9a73-9b9d9c207f9f>) | Los Altos, CA | Winter 2027 / internship | — | 2026-10-08 | 2026-12-17 |
 | Zoox | Lever | [Contract Student Worker - Autonomy Safety Data Engineer](<https://jobs.lever.co/zoox/dafe2927-74bf-4bef-8df0-cb0874595819>) | Foster City, CA; Boston, MA; +1 more | Term unknown / internship | — | 2026-10-08 | 2026-10-20 |
 | Zoox | Lever | [Contract Student Worker - Digital Engineer](<https://jobs.lever.co/zoox/cfb9dff3-844f-443e-9be8-46133eb9e656>) | Foster City, CA | Term unknown / internship | — | 2026-10-08 | 2026-11-09 |
