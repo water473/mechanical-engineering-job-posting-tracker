@@ -2,12 +2,15 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-16 12:20 EST** · **668** matching opportunities
+Updated **2026-12-16 19:14 EST** · **671** matching opportunities
 
-ATS in this view: Workday: 502 · Greenhouse: 112 · Lever: 31 · Ashby: 23 (counts across all pages).
+ATS in this view: Workday: 505 · Greenhouse: 112 · Lever: 31 · Ashby: 23 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Base Power | Ashby | [Hardware Sourcing Intern](<https://jobs.ashbyhq.com/base-power/7ba325d9-4256-4567-83a4-8dd9c72a0d10>) | Austin, TX | Term unknown / internship | 2026-09-18 † | 2026-10-08 | 2026-12-16 |
+| Rocket Lab | Greenhouse | [R&D Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7996576003>) | Albuquerque, NM | Summer 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-12-16 |
+| Rocket Lab | Greenhouse | [R&D Engineering Intern Spring 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7996578003>) | Albuquerque, NM | Spring 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-11-22 |
 | Rocket Lab | Greenhouse | [Optical Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7992102003>) | Tucson, AZ | Summer 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-11-16 |
 | Rocket Lab | Greenhouse | [Electrical Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7998598003>) | Pasadena, CA | Summer 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-12-16 |
 | Skydio | Ashby | [Electrical Engineer Intern - Winter 2027](<https://jobs.ashbyhq.com/skydio/9ac944bc-89da-44bb-bf9c-3b9922e7cbee>) | San Mateo, CA | Winter 2027 / internship | 2026-09-17 † | 2026-10-08 | 2026-10-15 |
@@ -64,7 +67,7 @@ ATS in this view: Workday: 502 · Greenhouse: 112 · Lever: 31 · Ashby: 23 (cou
 | Hermeus | Lever | [Test and Operations Engineering Intern - Spring/Summer 2027](<https://jobs.lever.co/hermeus/d40446ee-40a9-4bb0-a3a8-a4a189b74630>) | Los Angeles, CA; Atlanta, GA | Spring 2027; Summer 2027 / internship | — | 2026-10-08 | 2026-12-16 |
 | Johnson Controls | Workday | [Controls Applications Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Glendale-Wisconsin-United-States-of-America/Controls-Applications-Intern_WD30279184>) | USA WI Florist Ave | Summer / internship | — | 2026-10-08 | 2026-10-08 |
 | Northrop Grumman | Workday | [2027 Cutting Edge Optronics Engineering Internship - Saint Charles MO](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Missouri-Saint-Charles/XMLNAME-2027-Cutting-Edge-Optronics-Engineering-Internship---Saint-Charles-MO_R10255053>) | MOSC01 | Summer 2026 / internship | — | 2026-10-08 | 2026-10-11 |
-| Northrop Grumman | Workday | [2027 Electrical Engineer Intern -McClellan CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-McClellan/XMLNAME-2027-Electrical-Engineer-Intern--McClellan-CA_R10255116>) | CAMC06 | Summer 2027 / internship | — | 2026-10-08 | 2026-12-15 |
+| Northrop Grumman | Workday | [2027 Electrical Engineer Intern -McClellan CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-McClellan/XMLNAME-2027-Electrical-Engineer-Intern--McClellan-CA_R10255116>) | CAMC06 | Summer 2027 / internship | — | 2026-10-08 | 2026-12-16 |
 | Northrop Grumman | Workday | [2027 Electrical/Systems Engineer Intern - Baltimore MD](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Electrical-Systems-Engineer-Intern---Baltimore-MD_R10255010>) | MDLI15 | Summer 2027 / internship | — | 2026-10-08 | 2026-10-10 |
 | Northrop Grumman | Workday | [2027 Engineering Intern - Hollywood (MD) (Evergreen)](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Hollywood/XMLNAME-2027-Engineering-Intern---Hollywood--MD---Evergreen-_R10253725>) | MDHO02 | Summer 2027 / internship | — | 2026-10-08 | 2026-11-15 |
 | Northrop Grumman | Workday | [2027 Engineering Intern - Manhattan Beach (CA) (Evergreen)](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Engineering-Intern---Manhattan-Beach--CA---Evergreen-_R10253708>) | CAMBHMT3 | Summer 2027 / internship | — | 2026-10-08 | 2026-11-02 |

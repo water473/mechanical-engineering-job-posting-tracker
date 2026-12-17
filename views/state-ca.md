@@ -2,15 +2,14 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-16 12:20 EST** · **62** matching opportunities
+Updated **2026-12-16 19:14 EST** · **60** matching opportunities
 
-ATS in this view: Workday: 1 · Greenhouse: 39 · Lever: 13 · Ashby: 9 (counts across all pages).
+ATS in this view: Workday: 0 · Greenhouse: 38 · Lever: 13 · Ashby: 9 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Skydio | Ashby | [Camera Systems Engineering Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52>) | San Mateo, CA | Summer 2027 / internship | 2026-12-14 † | 2026-12-15 | 2026-12-16 |
 | Figure AI | Greenhouse | [Systems Integration Engineer Intern \[Winter 2027\]](<https://job-boards.greenhouse.io/figureai/jobs/4736285006>) | San Jose, CA | Winter 2027 / internship | 2026-12-14 | 2026-12-15 | 2026-12-16 |
-| RTX | Workday | [Mechanical Engineering Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-CARLSBAD-582--2752-Loker-Ave-W--LOKER/Mechanical-Engineering-Intern--Summer-2027-_01894191>) | US-CA-CARLSBAD-582 ~ 2752 Loker Ave W ~ LOKER | Summer 2027 / internship | 2026-12-10 | 2026-12-15 | 2026-12-15 |
 | Base Power | Ashby | [Electrical Engineering Intern](<https://jobs.ashbyhq.com/base-power/5b89ac7c-732a-460a-bf28-ed729ee057af>) | San Carlos, CA | Term unknown / internship | 2026-12-11 † | 2026-12-11 | 2026-12-16 |
 | Base Power | Ashby | [Hardware Engineering Intern](<https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4>) | San Carlos, CA | Term unknown / internship | 2026-12-11 † | 2026-12-11 | 2026-12-16 |
 | SpaceX | Greenhouse | [Summer 2027 Internship/Co-op](<https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002>) | Bastrop, TX; Bloomfield, CT; +11 more | Summer 2027 / internship, co-op | 2026-12-10 | 2026-12-11 | 2026-12-16 |
@@ -61,7 +60,6 @@ ATS in this view: Workday: 1 · Greenhouse: 39 · Lever: 13 · Ashby: 9 (counts 
 | SpaceX | Greenhouse | [Spring 2027 Engineering Internship/Co-op](<https://boards.greenhouse.io/spacex/jobs/8616338002?gh_jid=8616338002>) | Bastrop, TX; Bloomfield, CT; +10 more | Spring 2027 / internship, co-op | 2026-08-03 | 2026-10-08 | 2026-12-16 |
 | Anduril | Greenhouse | [2027 Manufacturing Engineer Intern](<https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007>) | Atlanta, GA; Boston, MA; +6 more | Summer 2027 / internship | 2026-06-11 | 2026-10-08 | 2026-12-16 |
 | Anduril | Greenhouse | [2027 Mechanical Engineer Intern](<https://boards.greenhouse.io/andurilindustries/jobs/5153187007?gh_jid=5153187007>) | Atlanta, GA; Boston, MA; +7 more | Summer 2027 / internship | 2026-06-11 | 2026-10-08 | 2026-12-16 |
-| Figure AI | Greenhouse | [Validation Engineering Intern \[Winter 2027\]](<https://job-boards.greenhouse.io/figureai/jobs/4606072006>) | San Jose, CA | Winter 2027 / internship | 2025-10-01 | 2026-10-08 | 2026-12-16 |
 | Figure AI | Greenhouse | [Mechanical Engineer Intern \[Winter 2027\]](<https://job-boards.greenhouse.io/figureai/jobs/4303098006>) | San Jose, CA | Winter 2027 / internship | 2023-11-09 | 2026-10-08 | 2026-12-16 |
 | Hermeus | Lever | [Loads & Dynamics Engineering Intern - Summer 2027](<https://jobs.lever.co/hermeus/29c10a11-aa02-4d64-83d0-00001cbd3ac0>) | Los Angeles, CA | Summer 2027 / internship | — | 2026-10-08 | 2026-12-16 |
 | Hermeus | Lever | [Manufacturing Engineering Intern - Summer/Fall 2027](<https://jobs.lever.co/hermeus/5f6a6e79-9836-4c33-b40b-a2bb6c27bd06>) | Los Angeles, CA | Summer 2027; Fall 2027 / internship | — | 2026-10-08 | 2026-12-16 |

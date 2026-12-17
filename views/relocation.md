@@ -2,14 +2,14 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-16 12:20 EST** · **19** matching opportunities
+Updated **2026-12-16 19:14 EST** · **19** matching opportunities
 
 ATS in this view: Workday: 17 · Greenhouse: 0 · Lever: 2 · Ashby: 0 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Oshkosh Corporation | Workday | [Mechanical Engineer Intern](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Oshkosh-Wisconsin-United-States/Mechanical-Engineer-Intern_R52016-1>) | US-WI-Oshkosh-South Plant | Term unknown / internship | — | 2026-12-16 | 2026-12-16 |
-| Northrop Grumman | Workday | [2027 Guidance Navigation Control Engineer Intern - Gilbert AZ](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Arizona-Gilbert/XMLNAME-2027-Guidance-Navigation-Control-Engineer-Intern---Gilbert-AZ_R10264104>) | AZGI04 | Summer 2027 / internship | — | 2026-12-15 | 2026-12-15 |
+| Northrop Grumman | Workday | [2027 Guidance Navigation Control Engineer Intern - Gilbert AZ](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Arizona-Gilbert/XMLNAME-2027-Guidance-Navigation-Control-Engineer-Intern---Gilbert-AZ_R10264104>) | AZGI04 | Summer 2027 / internship | — | 2026-12-15 | 2026-12-16 |
 | GE Vernova | Workday | [GE Vernova Gas Power Greenville Manufacturing Summer 2027 Internship](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Greenville/GE-Vernova-Gas-Power-Greenville-Manufacturing-Summer-2027-Internship_R5061397-2>) | Greenville | Summer 2027 / internship | — | 2026-12-14 | 2026-12-16 |
 | GE Vernova | Workday | [GE Vernova Materials Lean Internship – Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Schenectady/GE-Vernova-Materials-Lean-Internship---Summer-2027_R5059628-1>) | Schenectady | Summer 2027 / internship | — | 2026-12-08 | 2026-12-16 |
 | GE Vernova | Workday | [GE Vernova Engineering Automation Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-2>) | Charleroi USA | Summer 2027 / internship | — | 2026-11-24 | 2026-12-16 |

@@ -2,12 +2,15 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-16 12:20 EST** · **668** matching opportunities
+Updated **2026-12-16 19:14 EST** · **671** matching opportunities
 
-ATS in this view: Workday: 502 · Greenhouse: 112 · Lever: 31 · Ashby: 23 (counts across all pages).
+ATS in this view: Workday: 505 · Greenhouse: 112 · Lever: 31 · Ashby: 23 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| General Motors | Workday | [2027 Summer Intern, Global Customer Research Intern (Master/MBA Degree)](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--Global-Customer-Research-Intern--Master-MBA-Degree-_JR-202619679>) | GM Global Technical Center - Cole Engineering Center Podium | Summer 2027 / internship | — | 2026-10-08 | 2026-11-04 |
+| General Motors | Workday | [2027 Summer Intern, Systems Engineer, ASD](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Milford-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--Systems-Engineer--ASD_JR-202621989>) | Milford Proving Ground - Bldg 104 - Vehicle Integration; Warren, MI | Summer 2027 / internship | — | 2026-10-08 | 2026-11-29 |
+| General Motors | Workday | [Summer 2027 Intern - Computational Design Intern](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Summer-2027-Intern---Computational-Design-Intern_JR-202621454>) | GM Global Technical Center - Design Ctr | Summer 2027 / internship | — | 2026-10-08 | 2026-11-29 |
 | General Motors | Workday | [Summer 2027 Intern - Industrial Design](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Summer-2027-Intern---Industrial-Design_JR-202621626>) | GM Global Technical Center - Design Ctr | Summer 2027 / internship | — | 2026-10-08 | 2026-11-28 |
 | General Motors | Workday | [Summer 2027 Intern - Project Management (Creative Design)](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Pasadena-California-United-States-of-America/Summer-2027-Intern---Project-Management--Creative-Design-_JR-202621826>) | Pasadena Design Studio - Pasadena Design Studio - Bldg. 3 | Summer 2027 / internship | — | 2026-10-08 | 2026-10-11 |
 | Insulet | Workday | [Co-op, DevOps Engineer: January - June 2027 (Hybrid)](<https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/Acton-Massachusetts/Co-op--DevOps-Engineer--January---June-2027--Hybrid-_REQ-2026-18027>) | US - Massachusetts (Acton - Office) | Term unknown / co-op | — | 2026-10-08 | 2026-12-16 |
@@ -205,9 +208,6 @@ ATS in this view: Workday: 502 · Greenhouse: 112 · Lever: 31 · Ashby: 23 (cou
 | Astranis | Greenhouse | [Propulsion Manufacturing Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705648006>) | San Francisco | Summer 2027 / internship | 2026-09-18 | 2026-10-08 | 2026-12-16 |
 | Astranis | Greenhouse | [Propulsion Manufacturing Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705649006>) | San Francisco | Winter 2027 / internship | 2026-09-18 | 2026-10-08 | 2026-12-16 |
 | Astranis | Greenhouse | [Network Planning Sales Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704276006>) | San Francisco, CA | Winter 2027 / internship | 2026-09-18 | 2026-10-08 | 2026-12-16 |
-| Base Power | Ashby | [Hardware Sourcing Intern](<https://jobs.ashbyhq.com/base-power/7ba325d9-4256-4567-83a4-8dd9c72a0d10>) | Austin, TX | Term unknown / internship | 2026-09-18 † | 2026-10-08 | 2026-12-16 |
-| Rocket Lab | Greenhouse | [R&D Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7996576003>) | Albuquerque, NM | Summer 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-12-16 |
-| Rocket Lab | Greenhouse | [R&D Engineering Intern Spring 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7996578003>) | Albuquerque, NM | Spring 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-11-22 |
 
 Pages: [1](review.md) · [2](review-2.md) · 3 · [4](review-4.md)
 
