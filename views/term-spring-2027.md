@@ -2,12 +2,14 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-17 01:07 EST** · **30** matching opportunities
+Updated **2026-12-17 08:18 EST** · **32** matching opportunities
 
-ATS in this view: Workday: 2 · Greenhouse: 19 · Lever: 9 · Ashby: 0 (counts across all pages).
+ATS in this view: Workday: 4 · Greenhouse: 19 · Lever: 9 · Ashby: 0 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| GE Vernova | Workday | [GE Vernova Steam Service Engineering Co-op - Spring 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061946-2>) | Richmond USA | Spring 2027 / co-op | — | 2026-12-17 | 2026-12-17 |
+| GE Vernova | Workday | [GE Vernova Steam Service Engineering Co-op - Spring 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061867>) | Richmond USA | Spring 2027 / co-op | — | 2026-12-17 | 2026-12-17 |
 | Hermeus | Lever | [Avionics Manufacturing Engineering Intern - Spring 2027](<https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246>) | Atlanta, GA | Spring 2027 / internship | — | 2026-12-11 | 2026-12-16 |
 | Varda Space Industries | Greenhouse | [Structures Engineering Internship - Spring 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/8227114003?gh_jid=8227114003>) | El Segundo, CA | Spring 2027 / internship | 2026-12-08 | 2026-12-09 | 2026-12-16 |
 | Commonwealth Fusion Systems | Lever | [Intern - Electrical Engineer - Spring 2027](<https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747>) | Devens, MA | Spring 2027 / internship | — | 2026-11-20 | 2026-12-17 |

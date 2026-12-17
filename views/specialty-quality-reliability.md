@@ -2,12 +2,14 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-17 01:07 EST** · **88** matching opportunities
+Updated **2026-12-17 08:18 EST** · **90** matching opportunities
 
-ATS in this view: Workday: 59 · Greenhouse: 19 · Lever: 5 · Ashby: 5 (counts across all pages).
+ATS in this view: Workday: 61 · Greenhouse: 19 · Lever: 5 · Ashby: 5 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| GE Vernova | Workday | [GE Vernova Steam Service Engineering Co-op - Spring 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061946-2>) | Richmond USA | Spring 2027 / co-op | — | 2026-12-17 | 2026-12-17 |
+| GE Vernova | Workday | [GE Vernova Steam Service Engineering Co-op - Spring 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061867>) | Richmond USA | Spring 2027 / co-op | — | 2026-12-17 | 2026-12-17 |
 | Oshkosh Corporation | Workday | [Mechanical Engineer Intern](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Oshkosh-Wisconsin-United-States/Mechanical-Engineer-Intern_R52016-1>) | US-WI-Oshkosh-South Plant | Term unknown / internship | — | 2026-12-16 | 2026-12-16 |
 | Rockwell Automation | Workday | [Student Employee: Manufacturing Engineering](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Student-Employee--Manufacturing-Engineering_R26-9447-1>) | United States of America East Setauket | Term unknown / internship | — | 2026-12-16 | 2026-12-16 |
 | Figure AI | Greenhouse | [Systems Integration Engineer Intern \[Winter 2027\]](<https://job-boards.greenhouse.io/figureai/jobs/4736285006>) | San Jose, CA | Winter 2027 / internship | 2026-12-14 | 2026-12-15 | 2026-12-16 |

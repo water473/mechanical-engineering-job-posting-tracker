@@ -2,9 +2,9 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-17 01:07 EST** · **265** matching opportunities
+Updated **2026-12-17 08:18 EST** · **271** matching opportunities
 
-ATS in this view: Workday: 145 · Greenhouse: 72 · Lever: 29 · Ashby: 19 (counts across all pages).
+ATS in this view: Workday: 151 · Greenhouse: 72 · Lever: 29 · Ashby: 19 (counts across all pages).
 
 Known employer dates first; unknown dates are grouped last.
 
@@ -183,12 +183,15 @@ Known employer dates first; unknown dates are grouped last.
 | GE Vernova | Workday | [GE Vernova Engineering Automation Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-2>) | Charleroi USA | Summer 2027 / internship | — | 2026-11-24 | 2026-12-16 |
 | GE Vernova | Workday | [GE Vernova Gas Power Greenville Manufacturing Summer 2027 Internship](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Greenville/GE-Vernova-Gas-Power-Greenville-Manufacturing-Summer-2027-Internship_R5061397-2>) | Greenville | Summer 2027 / internship | — | 2026-12-14 | 2026-12-16 |
 | GE Vernova | Workday | [GE Vernova Hermes_MES_Implementation Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Hermes-MES-Implementation-Internship---Summer-2027_R5059703-2>) | Charleroi USA | Summer 2027 / internship | — | 2026-11-24 | 2026-12-16 |
+| GE Vernova | Workday | [GE Vernova Manufacturing Engineer Intern - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Clearwater/GE-Vernova-Manufacturing-Engineer-Intern---Summer-2027_R5059246-2>) | Clearwater | Summer 2027 / internship | — | 2026-11-20 | 2026-12-17 |
 | GE Vernova | Workday | [GE Vernova Manufacturing Quality & Digital Work Instructions Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Manufacturing-Quality---Digital-Work-Instructions-Internship---Summer-2027_R5059702-2>) | Charleroi USA | Summer 2027 / internship | — | 2026-11-24 | 2026-12-16 |
 | GE Vernova | Workday | [GE Vernova Manufacturing Systems & SAP Integration Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Manufacturing-Systems---SAP-Integration-Internship---Summer-2027_R5059709-2>) | Charleroi USA | Summer 2027 / internship | — | 2026-11-24 | 2026-12-16 |
 | GE Vernova | Workday | [GE Vernova Materials Lean Internship – Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Schenectady/GE-Vernova-Materials-Lean-Internship---Summer-2027_R5059628-1>) | Schenectady | Summer 2027 / internship | — | 2026-12-08 | 2026-12-16 |
 | GE Vernova | Workday | [GE Vernova Materials Management Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Greenville/GE-Vernova-Materials-Management-Internship---Summer-2027_R5058568-2>) | Greenville | Summer 2027 / internship | — | 2026-11-13 | 2026-12-16 |
 | GE Vernova | Workday | [GE Vernova MES Implementation & Manufacturing Data Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-MES-Implementation---Manufacturing-Data-Internship---Summer-2027_R5059700-2>) | Charleroi USA | Summer 2027 / internship | — | 2026-11-24 | 2026-12-16 |
 | GE Vernova | Workday | [GE Vernova Robotics & Manufacturing Automation Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Robotics---Manufacturing-Automation-Internship---Summer-2027_R5059698-2>) | Charleroi USA | Summer 2027 / internship | — | 2026-11-24 | 2026-12-16 |
+| GE Vernova | Workday | [GE Vernova Steam Service Engineering Co-op - Spring 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061946-2>) | Richmond USA | Spring 2027 / co-op | — | 2026-12-17 | 2026-12-17 |
+| GE Vernova | Workday | [GE Vernova Steam Service Engineering Co-op - Spring 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061867>) | Richmond USA | Spring 2027 / co-op | — | 2026-12-17 | 2026-12-17 |
 | GE Vernova | Workday | [GE Vernova Technical Field Advisor Intern - 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Remote/GE-Vernova-Technical-Field-Advisor-Intern---2027_R5058143-3>) | Remote | Spring; Summer; Winter / internship | — | 2026-11-11 | 2026-12-16 |
 | General Motors | Workday | [2027 Co-Op Student – Manufacturing Quality Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Rochester-New-York-United-States-of-America/XMLNAME-2027-Co-Op-Student---Manufacturing-Quality-Engineer_JR-202619309>) | Rochester COMP - Rochester COMP | Term unknown / co-op | — | 2026-10-08 | 2026-12-16 |
 | General Motors | Workday | [2027 Co-Op – Manufacturing Controls Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Buffalo-New-York-United-States-of-America/XMLNAME-2027-Co-Op---Manufacturing-Controls-Engineer_JR-202618863>) | Tonawanda 1&5 GPS - Tonawanda 1 GPS | Term unknown / internship, co-op | — | 2026-10-08 | 2026-12-16 |
@@ -212,9 +215,6 @@ Known employer dates first; unknown dates are grouped last.
 | Hermeus | Lever | [Structures/Mechanical Engineering Intern - Spring/Fall 2027](<https://jobs.lever.co/hermeus/60b5d40a-1065-4bd2-8c72-6b2fb69d4761>) | Atlanta, GA | Spring 2027; Fall 2027 / internship | — | 2026-10-08 | 2026-12-17 |
 | Hermeus | Lever | [Subsystem Test Engineering Intern - Spring/Summer 2027](<https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c>) | Atlanta, GA; Los Angeles, CA | Spring 2027; Summer 2027 / internship | — | 2026-10-08 | 2026-12-17 |
 | Insulet | Workday | [Co-op - Supplier Quality Engineering: January - June 2027 (Onsite)](<https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/Acton-Massachusetts/Co-op---Supplier-Quality-Engineering--January---June-2027--Onsite-_REQ-2026-18127>) | US - Massachusetts (Acton - Office) | Term unknown / co-op | — | 2026-10-22 | 2026-12-16 |
-| Insulet | Workday | [Co-op, Supplier Development Engineering - Mechanical: January-June 2027 (Onsite)](<https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/Acton-Massachusetts/Co-op--Supplier-Development-Engineering---Mechanical--January-June-2027--Onsite-_REQ-2026-18209>) | US - Massachusetts (Acton - Office) | Term unknown / co-op | — | 2026-10-08 | 2026-12-16 |
-| Johnson Controls | Workday | [Air Cooled Chiller Engineering Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Air-Cooled-Chiller-Engineering-Intern_WD30287314>) | PA New Freedom | Summer 2027 / internship | — | 2026-12-16 | 2026-12-16 |
-| Johnson Controls | Workday | [BEST Sales Intern - HVAC](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Irving-Texas-United-States-of-America/BEST-Sales-Intern---HVAC_WD30285251>) | Dallas TX Branch | Summer / internship | — | 2026-11-19 | 2026-12-16 |
 
 Pages: 1 · [2](posted-2.md)
 
