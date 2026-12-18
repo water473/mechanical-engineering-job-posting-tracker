@@ -2,9 +2,9 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-18 04:45 EST** · **54** matching opportunities
+Updated **2026-12-18 12:44 EST** · **51** matching opportunities
 
-ATS in this view: Workday: 20 · Greenhouse: 0 · Lever: 19 · Ashby: 15 (counts across all pages).
+ATS in this view: Workday: 17 · Greenhouse: 0 · Lever: 19 · Ashby: 15 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,6 @@ ATS in this view: Workday: 20 · Greenhouse: 0 · Lever: 19 · Ashby: 15 (counts
 | Base Power | Ashby | [Hardware Engineering Intern](<https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4>) | San Carlos, CA | Term unknown / internship | 2026-12-11 † | 2026-12-11 | 2026-12-18 |
 | Hermeus | Lever | [Avionics Manufacturing Engineering Intern - Spring 2027](<https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246>) | Atlanta, GA | Spring 2027 / internship | — | 2026-12-11 | 2026-12-17 |
 | Base Power | Ashby | [Supplier Industrialization Engineering Intern](<https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9>) | Austin, TX | Term unknown / internship | 2026-12-08 † | 2026-12-08 | 2026-12-17 |
-| Xylem | Workday | [Manufacturing Engineering Intern](<https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Cheektowaga-New-York/Manufacturing-Engineering-Intern_R51809>) | Cheektowaga; Buffalo, NY | Summer / internship | — | 2026-12-04 | 2026-12-16 |
 | Rockwell Automation | Workday | [Intern, Mechanical Design Engineer](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671-1>) | United States of America East Setauket | Term unknown / internship | — | 2026-11-30 | 2026-12-18 |
 | Commonwealth Fusion Systems | Lever | [Intern - Electrical Engineer - Spring 2027](<https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747>) | Devens, MA | Spring 2027 / internship | — | 2026-11-20 | 2026-12-18 |
 | Commonwealth Fusion Systems | Lever | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](<https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0>) | Devens, MA | Spring 2027 / internship | — | 2026-11-20 | 2026-12-18 |
@@ -32,7 +31,6 @@ ATS in this view: Workday: 20 · Greenhouse: 0 · Lever: 19 · Ashby: 15 (counts
 | Skydio | Ashby | [Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)](<https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb>) | San Mateo, CA | Term unknown / internship | 2026-12-01 † | 2026-10-26 | 2026-12-18 |
 | Skydio | Ashby | [Manufacturing Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c>) | Hayward, CA | Summer 2027 / internship | 2026-10-26 † | 2026-10-26 | 2026-12-18 |
 | Commonwealth Fusion Systems | Lever | [Intern - Cryogenics Engineer - Spring 2027](<https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f>) | Devens, MA | Spring 2027 / internship | — | 2026-10-26 | 2026-12-18 |
-| Insulet | Workday | [Co-op - Supplier Quality Engineering: January - June 2027 (Onsite)](<https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/Acton-Massachusetts/Co-op---Supplier-Quality-Engineering--January---June-2027--Onsite-_REQ-2026-18127>) | US - Massachusetts (Acton - Office) | Term unknown / co-op | — | 2026-10-22 | 2026-12-16 |
 | Rockwell Automation | Workday | [Development Technician Student Intern](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Development-Technician-Student-Intern_R26-8420>) | United States of America Milwaukee (South 2nd Street) | Term unknown / internship | — | 2026-10-20 | 2026-12-18 |
 | Carrier | Workday | [Quality Engineering Intern - Summer](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAN01-Carrier-Syracuse-6304-Carrier-Parkway-East-Syracuse-NY-13057-USA/Quality-Engineering-Intern---Summer_30220256-1>) | CAN01: Carrier-Syracuse, NY | Summer / internship | — | 2026-10-19 | 2026-12-17 |
 | Skydio | Ashby | [Process Engineering Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b>) | Hayward, CA | Summer 2027 / internship | 2026-10-14 † | 2026-10-14 | 2026-12-18 |
@@ -42,7 +40,6 @@ ATS in this view: Workday: 20 · Greenhouse: 0 · Lever: 19 · Ashby: 15 (counts
 | General Motors | Workday | [2027 Co-Op – Manufacturing Controls Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Buffalo-New-York-United-States-of-America/XMLNAME-2027-Co-Op---Manufacturing-Controls-Engineer_JR-202618863>) | Tonawanda 1&5 GPS - Tonawanda 1 GPS | Term unknown / internship, co-op | — | 2026-10-08 | 2026-12-16 |
 | General Motors | Workday | [2027 Co-op – Manufacturing Industrial Engineering](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Flint-Michigan-United-States-of-America/XMLNAME-2027-Co-op---Manufacturing-Industrial-Engineering_JR-202619464>) | Van Slyke Complex ASSY, STPG, GPS - Flint Engine GPS; Rochester, NY | Term unknown / co-op | — | 2026-10-08 | 2026-12-16 |
 | General Motors | Workday | [2027 Co-op – Mechanical Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Buffalo-New-York-United-States-of-America/XMLNAME-2027-Co-op---Mechanical-Engineer_JR-202619290>) | Tonawanda 1&5 GPS - Tonawanda 1 GPS; Rochester, NY | Term unknown / co-op | — | 2026-10-08 | 2026-12-16 |
-| Insulet | Workday | [Co-op, Supplier Development Engineering - Mechanical: January-June 2027 (Onsite)](<https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/Acton-Massachusetts/Co-op--Supplier-Development-Engineering---Mechanical--January-June-2027--Onsite-_REQ-2026-18209>) | US - Massachusetts (Acton - Office) | Term unknown / co-op | — | 2026-10-08 | 2026-12-16 |
 | Base Power | Ashby | [Hardware Reliability & Test Engineering Intern](<https://jobs.ashbyhq.com/base-power/fbb553e1-5fb8-49a1-b5a5-9c7dde6b4406>) | Austin, TX | Term unknown / internship | 2026-09-30 † | 2026-10-08 | 2026-12-18 |
 | Base Power | Ashby | [Electrical Engineering Intern](<https://jobs.ashbyhq.com/base-power/7284737d-7e04-43e0-af1f-858103f64e97>) | Austin, TX | Term unknown / internship | 2026-09-30 † | 2026-10-08 | 2026-12-18 |
 | Base Power | Ashby | [Mechanical Engineering Intern](<https://jobs.ashbyhq.com/base-power/717274d7-09dc-4176-b307-07301074b87f>) | Austin, TX | Term unknown / internship | 2026-09-30 † | 2026-10-08 | 2026-12-18 |

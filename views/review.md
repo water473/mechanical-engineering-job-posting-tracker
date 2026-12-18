@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-18 04:45 EST** · **675** matching opportunities
+Updated **2026-12-18 12:44 EST** · **675** matching opportunities
 
 ATS in this view: Workday: 508 · Greenhouse: 113 · Lever: 31 · Ashby: 23 (counts across all pages).
 
@@ -16,7 +16,7 @@ ATS in this view: Workday: 508 · Greenhouse: 113 · Lever: 31 · Ashby: 23 (cou
 | RTX | Workday | [IMAT Systems Engineering Co-op (Summer/Fall 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/IMAT-Systems-Engineering-Co-op--Summer-Fall-2027-_01895078>) | US-IA-CEDAR RAPIDS-105 ~ 400 Collins Rd NE ~ BLDG 105 | Summer 2027; Fall 2027 / co-op | 2026-12-16 | 2026-12-16 | 2026-12-16 |
 | RTX | Workday | [Systems Engineering Internship](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineering-Internship_01895101>) | US-IA-CEDAR RAPIDS-130 ~ 5350 C Ave NE ~ BLDG 130 | Term unknown / internship | 2026-12-16 | 2026-12-16 | 2026-12-16 |
 | RTX | Workday | [Electrical Engineering Intern (Summer 2027)(Onsite)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-G--400-Main-St--BLDG-G/Electrical-Engineering-Intern--Summer-2027--Onsite-_01890554>) | US-CT-EAST HARTFORD-G ~ 400 Main St ~ BLDG G | Summer 2027 / internship | 2026-12-15 | 2026-12-16 | 2026-12-16 |
-| BorgWarner | Workday | [Engineering Intern - Powdered Metal Manfacturing](<https://borgwarner.wd5.myworkdayjobs.com/en-US/BorgWarner_Careers/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874>) | Livonia - Michigan - USA | Term unknown / internship | — | 2026-12-16 | 2026-12-16 |
+| BorgWarner | Workday | [Engineering Intern - Powdered Metal Manfacturing](<https://borgwarner.wd5.myworkdayjobs.com/en-US/BorgWarner_Careers/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874>) | Livonia - Michigan - USA | Term unknown / internship | — | 2026-12-16 | 2026-12-18 |
 | Lucid Motors | Greenhouse | [Intern, IT Applications Engineering, Summer 2027](<https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007>) | Newark, CA | Summer 2027 / internship | 2026-12-15 | 2026-12-16 | 2026-12-18 |
 | Skydio | Ashby | [Image Quality Intern](<https://jobs.ashbyhq.com/skydio/273efaaf-3425-460b-b5ec-8b8739d9a06a>) | FI Tampere | Term unknown / internship | 2026-12-14 † | 2026-12-15 | 2026-12-17 |
 | Skydio | Ashby | [Computational Photography Intern](<https://jobs.ashbyhq.com/skydio/39c4238e-4f2d-4c38-8fae-0dde7a014561>) | FI Tampere | Term unknown / internship | 2026-12-14 † | 2026-12-15 | 2026-12-17 |
@@ -107,7 +107,7 @@ ATS in this view: Workday: 508 · Greenhouse: 113 · Lever: 31 · Ashby: 23 (cou
 | Trane Technologies | Workday | [Electrical Engineering Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Minneapolis-Minnesota/Electrical-Engineering-Intern_JR-20044>) | Minneapolis MN 314 W 90th St | Summer / internship | — | 2026-11-20 | 2026-12-18 |
 | Lucid Motors | Greenhouse | [Product Security Engineering Intern, Summer 2027](<https://lucidmotors.com/careers/search/5290941007?gh_jid=5290941007>) | Newark, CA | Summer 2027 / internship | 2026-11-19 | 2026-11-19 | 2026-12-09 |
 | Lucid Motors | Greenhouse | [Intern, Simulation & Virtualization Engineer, Summer 2027](<https://lucidmotors.com/careers/search/5290915007?gh_jid=5290915007>) | Newark, CA | Summer 2027 / internship | 2026-11-19 | 2026-11-19 | 2026-12-18 |
-| Johnson Controls | Workday | [Air Handling Product Management & Engineering Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/York-Pennsylvania-United-States-of-America/Air-Handling-Application---Project-Engineering-Intern_WD30285140>) | Airside Center of Excellence | Summer / internship | — | 2026-11-19 | 2026-12-16 |
+| Johnson Controls | Workday | [Air Handling Product Management & Engineering Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/York-Pennsylvania-United-States-of-America/Air-Handling-Application---Project-Engineering-Intern_WD30285140>) | Airside Center of Excellence | Summer / internship | — | 2026-11-19 | 2026-12-18 |
 | Anduril | Greenhouse | [2027 Business Systems Engineer Intern](<https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007>) | Costa Mesa, CA | Summer 2027 / internship | 2026-11-18 | 2026-11-18 | 2026-12-18 |
 | Toyota Research Institute | Lever | [Future Product Innovation Research Intern, Computational Cognitive Science](<https://jobs.lever.co/tri/0d74ff26-05cc-4616-bda0-97d821c9452b>) | Los Altos, CA | Term unknown / internship | — | 2026-11-17 | 2026-12-18 |
 | Anduril | Greenhouse | [2027 Mission Operations Engineer Intern](<https://boards.greenhouse.io/andurilindustries/jobs/5297134007?gh_jid=5297134007>) | Honolulu, HI; Washington, DC | Summer 2027 / internship | 2026-11-16 | 2026-11-16 | 2026-12-18 |
