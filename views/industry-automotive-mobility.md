@@ -2,12 +2,13 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-18 12:44 EST** · **36** matching opportunities
+Updated **2026-12-18 17:05 EST** · **37** matching opportunities
 
-ATS in this view: Workday: 22 · Greenhouse: 4 · Lever: 10 · Ashby: 0 (counts across all pages).
+ATS in this view: Workday: 22 · Greenhouse: 5 · Lever: 10 · Ashby: 0 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Lucid Motors | Greenhouse | [AME Intern - Vehicle ExT](<https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007>) | Phoenix, AZ | Term unknown / internship | 2026-12-18 | 2026-12-18 | 2026-12-18 |
 | Lucid Motors | Greenhouse | [AME Intern - Tech Developmnent](<https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007>) | Phoenix, AZ | Term unknown / internship | 2026-12-18 | 2026-12-18 | 2026-12-18 |
 | Lucid Motors | Greenhouse | [AME Intern - Powertrain](<https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007>) | Phoenix, AZ | Term unknown / internship | 2026-12-18 | 2026-12-18 | 2026-12-18 |
 | BorgWarner | Workday | [Manufacturing Engineering Co-op](<https://borgwarner.wd5.myworkdayjobs.com/en-US/BorgWarner_Careers/job/Ithaca---New-York---USA/Manufacturing-Engineering-Co-op_R2026-4891>) | Ithaca TC - USA | Term unknown / co-op | — | 2026-12-16 | 2026-12-18 |
