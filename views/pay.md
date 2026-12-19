@@ -2,15 +2,13 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-19 07:22 EST** · **110** matching opportunities
+Updated **2026-12-19 14:08 EST** · **107** matching opportunities
 
-ATS in this view: Workday: 37 · Greenhouse: 41 · Lever: 25 · Ashby: 7 (counts across all pages).
+ATS in this view: Workday: 34 · Greenhouse: 41 · Lever: 25 · Ashby: 7 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BD | Workday | [R&D Project Management Office Intern (Biomedical or Mechanical Engineering)](<https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-NJ---Franklin-Lakes/R-D-Project-Management-Office-Intern--Biomedical-or-Mechanical-Engineering-_R-562490-1>) | USA NJ - Franklin Lakes | Summer / internship | — | 2026-12-18 | 2026-12-19 |
-| GE Vernova | Workday | [GE Vernova Steam Service Engineering Co-op - Spring 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061946-2>) | Richmond USA | Spring 2027 / co-op | — | 2026-12-17 | 2026-12-17 |
-| GE Vernova | Workday | [GE Vernova Steam Service Engineering Co-op - Spring 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061867>) | Richmond USA | Spring 2027 / co-op | — | 2026-12-17 | 2026-12-17 |
 | Johnson Controls | Workday | [Air Cooled Chiller Engineering Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Air-Cooled-Chiller-Engineering-Intern_WD30287314>) | PA New Freedom | Summer 2027 / internship | — | 2026-12-16 | 2026-12-18 |
 | Johnson Controls | Workday | [Mechanical Engineering Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Marinette-Wisconsin-United-States-of-America/Mechanical-Engineering-Intern_WD30287910>) | USA WI Marinette Industri | Summer / internship | — | 2026-12-16 | 2026-12-18 |
 | Skydio | Ashby | [Camera Systems Engineering Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52>) | San Mateo, CA | Summer 2027 / internship | 2026-12-14 † | 2026-12-15 | 2026-12-18 |
@@ -44,7 +42,6 @@ ATS in this view: Workday: 37 · Greenhouse: 41 · Lever: 25 · Ashby: 7 (counts
 | Rockwell Automation | Workday | [Intern, Mechanical Design Engineer](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671-1>) | United States of America East Setauket | Term unknown / internship | — | 2026-11-30 | 2026-12-18 |
 | Commonwealth Fusion Systems | Lever | [Intern - Electrical Engineer - Spring 2027](<https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747>) | Devens, MA | Spring 2027 / internship | — | 2026-11-20 | 2026-12-19 |
 | Commonwealth Fusion Systems | Lever | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](<https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0>) | Devens, MA | Spring 2027 / internship | — | 2026-11-20 | 2026-12-19 |
-| GE Vernova | Workday | [GE Vernova Manufacturing Engineer Intern - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Clearwater/GE-Vernova-Manufacturing-Engineer-Intern---Summer-2027_R5059246-2>) | Clearwater | Summer 2027 / internship | — | 2026-11-20 | 2026-12-17 |
 | Johnson Controls | Workday | [BEST Sales Intern - HVAC](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Irving-Texas-United-States-of-America/BEST-Sales-Intern---HVAC_WD30285253>) | Dallas TX Branch | Summer / internship | — | 2026-11-19 | 2026-12-18 |
 | Toyota Research Institute | Lever | [Robotics Intern, Program Management and Operations](<https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8>) | Cambridge, MA | Term unknown / internship | — | 2026-11-18 | 2026-12-19 |
 | SharkNinja | Greenhouse | [Summer 2027: Mechanical Engineering Intern, Ninja (May to August)](<https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4719580006>) | Needham, MA | Summer 2027 / internship | 2026-11-13 | 2026-11-13 | 2026-12-19 |

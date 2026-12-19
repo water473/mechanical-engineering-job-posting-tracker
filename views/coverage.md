@@ -6,11 +6,11 @@
 
 | ATS | Verified opportunities |
 | --- | --- |
-| [Workday](platform-workday.md) | 105 |
+| [Workday](platform-workday.md) | 104 |
 | [Greenhouse](platform-greenhouse.md) | 74 |
 | [Lever](platform-lever.md) | 29 |
 | [Ashby](platform-ashby.md) | 19 |
-| **Total** | **227** |
+| **Total** | **226** |
 
 Counts above cover verified opportunities in the full list; inventory below includes all openings before eligibility filters.
 
@@ -18,26 +18,26 @@ Counts above cover verified opportunities in the full list; inventory below incl
 | --- | --- | --- | --- | --- | --- |
 | [Anduril](<https://job-boards.greenhouse.io/andurilindustries>) | Aerospace & defense | Greenhouse | Complete | 2643 | 2026-12-19 |
 | [Apptronik](<https://job-boards.greenhouse.io/apptronik>) | Robotics, consumer & manufacturing | Greenhouse | Complete | 82 | 2026-12-19 |
-| [Aptiv](<https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers>) | Automotive & mobility | Workday | Not checked / incomplete | 804 | 2026-12-18 |
+| [Aptiv](<https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers>) | Automotive & mobility | Workday | Complete | 804 | 2026-12-19 |
 | [Astranis](<https://job-boards.greenhouse.io/astranis>) | Aerospace & defense | Greenhouse | Complete | 142 | 2026-12-19 |
 | [Base Power](<https://jobs.ashbyhq.com/base-power>) | Energy & storage | Ashby | Complete | 211 | 2026-12-19 |
 | [BD](<https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA>) | Medical devices | Workday | Complete | 565 | 2026-12-19 |
-| [Bloom Energy](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers>) | Energy & storage | Workday | Not checked / incomplete | 219 | 2026-12-18 |
-| [Boeing](<https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS>) | Aerospace & defense | Workday | Not checked / incomplete | 913 | 2026-12-18 |
-| [BorgWarner](<https://borgwarner.wd5.myworkdayjobs.com/en-US/BorgWarner_Careers>) | Automotive & mobility | Workday | Not checked / incomplete | 360 | 2026-12-18 |
+| [Bloom Energy](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers>) | Energy & storage | Workday | Complete | 219 | 2026-12-19 |
+| [Boeing](<https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS>) | Aerospace & defense | Workday | Complete | 896 | 2026-12-19 |
+| [BorgWarner](<https://borgwarner.wd5.myworkdayjobs.com/en-US/BorgWarner_Careers>) | Automotive & mobility | Workday | Complete | 358 | 2026-12-19 |
 | [Bose](<https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers>) | Robotics, consumer & manufacturing | Workday | Complete | 94 | 2026-12-19 |
 | [Boston Dynamics](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics>) | Robotics, consumer & manufacturing | Workday | Not checked / incomplete | 97 | 2026-12-18 |
 | [Carrier](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs>) | Industrial & HVAC | Workday | Not checked / incomplete | 877 | 2026-12-18 |
-| [Caterpillar](<https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers>) | Industrial & HVAC | Workday | Not checked / incomplete | 881 | 2026-12-18 |
+| [Caterpillar](<https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers>) | Industrial & HVAC | Workday | Complete | 861 | 2026-12-19 |
 | [Commonwealth Fusion Systems](<https://jobs.lever.co/cfsenergy>) | Energy & storage | Lever | Complete | 142 | 2026-12-19 |
 | [Dexcom](<https://dexcom.wd1.myworkdayjobs.com/en-US/Dexcom>) | Medical devices | Workday | Not checked / incomplete | 299 | 2026-12-17 |
-| [Edwards Lifesciences](<https://edwards.wd5.myworkdayjobs.com/en-US/edwardscareers>) | Medical devices | Workday | Not checked / incomplete | 401 | 2026-12-18 |
+| [Edwards Lifesciences](<https://edwards.wd5.myworkdayjobs.com/en-US/edwardscareers>) | Medical devices | Workday | Complete | 396 | 2026-12-19 |
 | [Figure AI](<https://job-boards.greenhouse.io/figureai>) | Robotics, consumer & manufacturing | Greenhouse | Complete | 116 | 2026-12-19 |
 | [Flowserve](<https://flowserve.wd1.myworkdayjobs.com/en-US/applied>) | Industrial & HVAC | Workday | Not checked / incomplete | 346 | 2026-12-18 |
 | [Form Energy](<https://jobs.ashbyhq.com/formenergy>) | Energy & storage | Ashby | Complete | 172 | 2026-12-19 |
 | [GE Appliances](<https://haier.wd3.myworkdayjobs.com/en-US/ge_appliances>) | Industrial & HVAC | Workday | Complete | 162 | 2026-12-19 |
 | [GE Vernova](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite>) | Energy & storage | Workday | Not checked / incomplete | 2174 | 2026-12-16 |
-| [General Motors](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM>) | Automotive & mobility | Workday | Not checked / incomplete | 568 | 2026-12-17 |
+| [General Motors](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM>) | Automotive & mobility | Workday | Complete | 565 | 2026-12-19 |
 | [Hadrian](<https://jobs.ashbyhq.com/hadrian-automation>) | Robotics, consumer & manufacturing | Ashby | Complete | 191 | 2026-12-19 |
 | [Helion Energy](<https://jobs.ashbyhq.com/helion>) | Energy & storage | Ashby | Complete | 57 | 2026-12-19 |
 | [Hermeus](<https://jobs.lever.co/hermeus>) | Aerospace & defense | Lever | Complete | 80 | 2026-12-19 |
@@ -50,7 +50,7 @@ Counts above cover verified opportunities in the full list; inventory below incl
 | [Polaris](<https://polaris.wd5.myworkdayjobs.com/en-US/PolarisJobs>) | Automotive & mobility | Workday | Not checked / incomplete | 102 | 2026-12-18 |
 | [Redwood Materials](<https://job-boards.greenhouse.io/redwoodmaterials>) | Energy & storage | Greenhouse | Complete | 85 | 2026-12-19 |
 | [Relativity Space](<https://job-boards.greenhouse.io/relativity>) | Aerospace & defense | Greenhouse | Complete | 346 | 2026-12-19 |
-| [ResMed](<https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers>) | Medical devices | Workday | Complete | 232 | 2026-12-19 |
+| [ResMed](<https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers>) | Medical devices | Workday | Complete | 227 | 2026-12-19 |
 | [Rocket Lab](<https://job-boards.greenhouse.io/rocketlab>) | Aerospace & defense | Greenhouse | Complete | 560 | 2026-12-19 |
 | [Rockwell Automation](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation>) | Industrial & HVAC | Workday | Not checked / incomplete | 453 | 2026-12-18 |
 | [RTX](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway>) | Aerospace & defense | Workday | Not checked / incomplete | 3539 | 2026-12-16 |
@@ -69,18 +69,11 @@ Counts above cover verified opportunities in the full list; inventory below incl
 
 ## Collection diagnostics
 
-- Aptiv: SourceHTTPError: HTTP 429 after 3 attempts from aptiv.wd5.myworkdayjobs.com
-- Bloom Energy: SourceHTTPError: HTTP 429 after 3 attempts from bloomenergy.wd1.myworkdayjobs.com
-- Boeing: SourceHTTPError: HTTP 429 after 3 attempts from boeing.wd1.myworkdayjobs.com
-- BorgWarner: SourceHTTPError: HTTP 429 after 3 attempts from borgwarner.wd5.myworkdayjobs.com
 - Boston Dynamics: SourceHTTPError: HTTP 429 after 3 attempts from bostondynamics.wd1.myworkdayjobs.com
 - Carrier: SourceHTTPError: HTTP 429 after 3 attempts from carrier.wd5.myworkdayjobs.com
-- Caterpillar: SourceHTTPError: HTTP 429 after 3 attempts from cat.wd5.myworkdayjobs.com
 - Dexcom: SourceHTTPError: HTTP 429 after 3 attempts from dexcom.wd1.myworkdayjobs.com
-- Edwards Lifesciences: SourceHTTPError: HTTP 429 after 3 attempts from edwards.wd5.myworkdayjobs.com
 - Flowserve: SourceHTTPError: HTTP 429 after 3 attempts from flowserve.wd1.myworkdayjobs.com
 - GE Vernova: SourceHTTPError: HTTP 429 after 3 attempts from gevernova.wd5.myworkdayjobs.com
-- General Motors: SourceHTTPError: HTTP 429 after 3 attempts from generalmotors.wd5.myworkdayjobs.com
 - Johnson Controls: SourceHTTPError: HTTP 429 after 3 attempts from jci.wd5.myworkdayjobs.com
 - Medtronic: SourceHTTPError: HTTP 429 after 3 attempts from medtronic.wd1.myworkdayjobs.com
 - Northrop Grumman: SourceHTTPError: HTTP 429 after 3 attempts from ngc.wd1.myworkdayjobs.com
