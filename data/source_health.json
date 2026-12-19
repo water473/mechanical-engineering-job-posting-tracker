@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T05:22:35.610655Z",
+  "generated_at": "2026-12-19T12:22:50.734983Z",
   "sources": [
     {
       "employer_id": "anduril",
       "source_id": "anduril-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 2643,
       "pages_fetched": 1,
       "complete": true,
@@ -19,8 +19,8 @@
     {
       "employer_id": "apptronik",
       "source_id": "apptronik-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 82,
       "pages_fetched": 1,
       "complete": true,
@@ -33,24 +33,24 @@
     {
       "employer_id": "aptiv",
       "source_id": "aptiv-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T17:44:26.643131Z",
       "last_complete_count": 804,
-      "pages_fetched": 5,
+      "pages_fetched": 4,
       "complete": false,
       "errors": [
         "SourceHTTPError: HTTP 429 after 3 attempts from aptiv.wd5.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "astranis",
       "source_id": "astranis-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 142,
       "pages_fetched": 1,
       "complete": true,
@@ -63,8 +63,8 @@
     {
       "employer_id": "base-power",
       "source_id": "base-power-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 211,
       "pages_fetched": 1,
       "complete": true,
@@ -77,77 +77,75 @@
     {
       "employer_id": "bd",
       "source_id": "bd-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-18T09:45:22.756909Z",
-      "last_complete_count": 577,
-      "pages_fetched": 0,
-      "complete": false,
-      "errors": [
-        "SourceHTTPError: HTTP 429 after 3 attempts from bdx.wd1.myworkdayjobs.com"
-      ],
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
+      "last_complete_count": 565,
+      "pages_fetched": 29,
+      "complete": true,
+      "errors": [],
       "detail_error_count": 0,
-      "consecutive_failures": 3,
+      "consecutive_failures": 0,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "bloom-energy",
       "source_id": "bloom-energy-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T22:05:59.415081Z",
       "last_complete_count": 219,
-      "pages_fetched": 0,
+      "pages_fetched": 1,
       "complete": false,
       "errors": [
         "SourceHTTPError: HTTP 429 after 3 attempts from bloomenergy.wd1.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "boeing",
       "source_id": "boeing-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T22:05:59.415081Z",
       "last_complete_count": 913,
-      "pages_fetched": 0,
+      "pages_fetched": 1,
       "complete": false,
       "errors": [
         "SourceHTTPError: HTTP 429 after 3 attempts from boeing.wd1.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "borgwarner",
       "source_id": "borgwarner-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T22:05:59.415081Z",
       "last_complete_count": 360,
-      "pages_fetched": 2,
+      "pages_fetched": 4,
       "complete": false,
       "errors": [
         "SourceHTTPError: HTTP 429 after 3 attempts from borgwarner.wd5.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "bose",
       "source_id": "bose-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 94,
       "pages_fetched": 5,
       "complete": true,
       "errors": [],
-      "detail_error_count": 3,
+      "detail_error_count": 4,
       "consecutive_failures": 0,
       "quarantined_count": null,
       "quarantined_at": null
@@ -155,7 +153,7 @@
     {
       "employer_id": "boston-dynamics",
       "source_id": "boston-dynamics-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T22:05:59.415081Z",
       "last_complete_count": 97,
       "pages_fetched": 0,
@@ -164,20 +162,36 @@
         "SourceHTTPError: HTTP 429 after 3 attempts from bostondynamics.wd1.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "carrier",
       "source_id": "carrier-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T17:44:26.643131Z",
       "last_complete_count": 877,
-      "pages_fetched": 5,
+      "pages_fetched": 0,
       "complete": false,
       "errors": [
         "SourceHTTPError: HTTP 429 after 3 attempts from carrier.wd5.myworkdayjobs.com"
+      ],
+      "detail_error_count": 0,
+      "consecutive_failures": 3,
+      "quarantined_count": null,
+      "quarantined_at": null
+    },
+    {
+      "employer_id": "caterpillar",
+      "source_id": "caterpillar-main",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-18T22:05:59.415081Z",
+      "last_complete_count": 881,
+      "pages_fetched": 0,
+      "complete": false,
+      "errors": [
+        "SourceHTTPError: HTTP 429 after 3 attempts from cat.wd5.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
       "consecutive_failures": 2,
@@ -185,26 +199,10 @@
       "quarantined_at": null
     },
     {
-      "employer_id": "caterpillar",
-      "source_id": "caterpillar-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-18T22:05:59.415081Z",
-      "last_complete_count": 881,
-      "pages_fetched": 1,
-      "complete": false,
-      "errors": [
-        "SourceHTTPError: HTTP 429 after 3 attempts from cat.wd5.myworkdayjobs.com"
-      ],
-      "detail_error_count": 0,
-      "consecutive_failures": 1,
-      "quarantined_count": null,
-      "quarantined_at": null
-    },
-    {
       "employer_id": "commonwealth-fusion-systems",
       "source_id": "commonwealth-fusion-systems-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 142,
       "pages_fetched": 2,
       "complete": true,
@@ -217,7 +215,7 @@
     {
       "employer_id": "dexcom",
       "source_id": "dexcom-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-17T13:18:32.905130Z",
       "last_complete_count": 299,
       "pages_fetched": 0,
@@ -226,31 +224,31 @@
         "SourceHTTPError: HTTP 429 after 3 attempts from dexcom.wd1.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "edwards-lifesciences",
       "source_id": "edwards-lifesciences-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T17:44:26.643131Z",
       "last_complete_count": 401,
-      "pages_fetched": 0,
+      "pages_fetched": 8,
       "complete": false,
       "errors": [
         "SourceHTTPError: HTTP 429 after 3 attempts from edwards.wd5.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "figure-ai",
       "source_id": "figure-ai-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 116,
       "pages_fetched": 1,
       "complete": true,
@@ -263,24 +261,24 @@
     {
       "employer_id": "flowserve",
       "source_id": "flowserve-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T22:05:59.415081Z",
       "last_complete_count": 346,
-      "pages_fetched": 0,
+      "pages_fetched": 4,
       "complete": false,
       "errors": [
         "SourceHTTPError: HTTP 429 after 3 attempts from flowserve.wd1.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "form-energy",
       "source_id": "form-energy-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 172,
       "pages_fetched": 1,
       "complete": true,
@@ -293,23 +291,21 @@
     {
       "employer_id": "ge-appliances",
       "source_id": "ge-appliances-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-18T22:05:59.415081Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 162,
-      "pages_fetched": 0,
-      "complete": false,
-      "errors": [
-        "SourceHTTPError: HTTP 429 after 3 attempts from haier.wd3.myworkdayjobs.com"
-      ],
+      "pages_fetched": 9,
+      "complete": true,
+      "errors": [],
       "detail_error_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "ge-vernova",
       "source_id": "ge-vernova-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-16T17:20:37.822107Z",
       "last_complete_count": 2174,
       "pages_fetched": 0,
@@ -318,14 +314,14 @@
         "SourceHTTPError: HTTP 429 after 3 attempts from gevernova.wd5.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "general-motors",
       "source_id": "general-motors-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-17T13:18:32.905130Z",
       "last_complete_count": 568,
       "pages_fetched": 0,
@@ -334,15 +330,15 @@
         "SourceHTTPError: HTTP 429 after 3 attempts from generalmotors.wd5.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "hadrian",
       "source_id": "hadrian-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 191,
       "pages_fetched": 1,
       "complete": true,
@@ -355,8 +351,8 @@
     {
       "employer_id": "helion-energy",
       "source_id": "helion-energy-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 57,
       "pages_fetched": 1,
       "complete": true,
@@ -369,8 +365,8 @@
     {
       "employer_id": "hermeus",
       "source_id": "hermeus-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 80,
       "pages_fetched": 1,
       "complete": true,
@@ -383,23 +379,21 @@
     {
       "employer_id": "insulet",
       "source_id": "insulet-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-18T22:05:59.415081Z",
-      "last_complete_count": 149,
-      "pages_fetched": 0,
-      "complete": false,
-      "errors": [
-        "SourceHTTPError: HTTP 429 after 3 attempts from insulet.wd5.myworkdayjobs.com"
-      ],
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
+      "last_complete_count": 147,
+      "pages_fetched": 8,
+      "complete": true,
+      "errors": [],
       "detail_error_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "johnson-controls",
       "source_id": "johnson-controls-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-17T13:18:32.905130Z",
       "last_complete_count": 2983,
       "pages_fetched": 0,
@@ -408,15 +402,15 @@
         "SourceHTTPError: HTTP 429 after 3 attempts from jci.wd5.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "lucid-motors",
       "source_id": "lucid-motors-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 606,
       "pages_fetched": 1,
       "complete": true,
@@ -429,7 +423,7 @@
     {
       "employer_id": "medtronic",
       "source_id": "medtronic-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T17:44:26.643131Z",
       "last_complete_count": 666,
       "pages_fetched": 0,
@@ -438,14 +432,14 @@
         "SourceHTTPError: HTTP 429 after 3 attempts from medtronic.wd1.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "northrop-grumman",
       "source_id": "northrop-grumman-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T22:05:59.415081Z",
       "last_complete_count": 3496,
       "pages_fetched": 0,
@@ -454,14 +448,14 @@
         "SourceHTTPError: HTTP 429 after 3 attempts from ngc.wd1.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "oshkosh",
       "source_id": "oshkosh-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T22:05:59.415081Z",
       "last_complete_count": 523,
       "pages_fetched": 0,
@@ -470,14 +464,14 @@
         "SourceHTTPError: HTTP 429 after 3 attempts from oshkoshcorporation.wd5.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "polaris",
       "source_id": "polaris-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T22:05:59.415081Z",
       "last_complete_count": 102,
       "pages_fetched": 0,
@@ -486,15 +480,15 @@
         "SourceHTTPError: HTTP 429 after 3 attempts from polaris.wd5.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "redwood-materials",
       "source_id": "redwood-materials-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 85,
       "pages_fetched": 1,
       "complete": true,
@@ -507,8 +501,8 @@
     {
       "employer_id": "relativity-space",
       "source_id": "relativity-space-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 346,
       "pages_fetched": 1,
       "complete": true,
@@ -521,8 +515,8 @@
     {
       "employer_id": "resmed",
       "source_id": "resmed-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 232,
       "pages_fetched": 12,
       "complete": true,
@@ -535,8 +529,8 @@
     {
       "employer_id": "rocket-lab",
       "source_id": "rocket-lab-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 560,
       "pages_fetched": 1,
       "complete": true,
@@ -549,7 +543,7 @@
     {
       "employer_id": "rockwell-automation",
       "source_id": "rockwell-automation-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T17:44:26.643131Z",
       "last_complete_count": 453,
       "pages_fetched": 0,
@@ -558,31 +552,31 @@
         "SourceHTTPError: HTTP 429 after 3 attempts from rockwellautomation.wd1.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "rtx",
       "source_id": "rtx-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-17T00:14:44.706991Z",
       "last_complete_count": 3539,
-      "pages_fetched": 0,
+      "pages_fetched": 12,
       "complete": false,
       "errors": [
         "SourceHTTPError: HTTP 429 after 3 attempts from globalhr.wd5.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 8,
+      "consecutive_failures": 9,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "serve-robotics",
       "source_id": "serve-robotics-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 17,
       "pages_fetched": 1,
       "complete": true,
@@ -595,8 +589,8 @@
     {
       "employer_id": "sharkninja",
       "source_id": "sharkninja-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 183,
       "pages_fetched": 1,
       "complete": true,
@@ -609,8 +603,8 @@
     {
       "employer_id": "skydio",
       "source_id": "skydio-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 197,
       "pages_fetched": 1,
       "complete": true,
@@ -623,9 +617,9 @@
     {
       "employer_id": "spacex",
       "source_id": "spacex-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
-      "last_complete_count": 3586,
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
+      "last_complete_count": 3584,
       "pages_fetched": 1,
       "complete": true,
       "errors": [],
@@ -637,23 +631,23 @@
     {
       "employer_id": "stanley-black-decker",
       "source_id": "stanley-black-decker-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T17:44:26.643131Z",
       "last_complete_count": 515,
-      "pages_fetched": 8,
+      "pages_fetched": 0,
       "complete": false,
       "errors": [
         "SourceHTTPError: HTTP 429 after 3 attempts from sbdinc.wd1.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "stryker",
       "source_id": "stryker-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T00:42:14.797726Z",
       "last_complete_count": 1475,
       "pages_fetched": 0,
@@ -662,14 +656,14 @@
         "SourceHTTPError: HTTP 429 after 3 attempts from stryker.wd1.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 4,
+      "consecutive_failures": 5,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "toyota",
       "source_id": "toyota-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T22:05:59.415081Z",
       "last_complete_count": 99,
       "pages_fetched": 0,
@@ -678,15 +672,15 @@
         "SourceHTTPError: HTTP 429 after 3 attempts from toyota.wd503.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "toyota-research-institute",
       "source_id": "toyota-research-institute-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 55,
       "pages_fetched": 1,
       "complete": true,
@@ -699,8 +693,8 @@
     {
       "employer_id": "trane-technologies",
       "source_id": "trane-technologies-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 1225,
       "pages_fetched": 62,
       "complete": true,
@@ -713,8 +707,8 @@
     {
       "employer_id": "varda-space",
       "source_id": "varda-space-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 116,
       "pages_fetched": 1,
       "complete": true,
@@ -727,7 +721,7 @@
     {
       "employer_id": "xylem",
       "source_id": "xylem-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
       "last_success_at": "2026-12-18T22:05:59.415081Z",
       "last_complete_count": 528,
       "pages_fetched": 0,
@@ -736,15 +730,15 @@
         "SourceHTTPError: HTTP 429 after 3 attempts from xylem.wd5.myworkdayjobs.com"
       ],
       "detail_error_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "quarantined_count": null,
       "quarantined_at": null
     },
     {
       "employer_id": "zoox",
       "source_id": "zoox-main",
-      "last_attempt_at": "2026-12-19T05:22:35.610655Z",
-      "last_success_at": "2026-12-19T05:22:35.610655Z",
+      "last_attempt_at": "2026-12-19T12:22:50.734983Z",
+      "last_success_at": "2026-12-19T12:22:50.734983Z",
       "last_complete_count": 272,
       "pages_fetched": 3,
       "complete": true,
