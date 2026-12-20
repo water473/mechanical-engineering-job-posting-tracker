@@ -2,13 +2,12 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-20 07:29 EST** · **57** matching opportunities
+Updated **2026-12-20 14:22 EST** · **56** matching opportunities
 
-ATS in this view: Workday: 1 · Greenhouse: 44 · Lever: 12 · Ashby: 0 (counts across all pages).
+ATS in this view: Workday: 0 · Greenhouse: 44 · Lever: 12 · Ashby: 0 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Northrop Grumman | Workday | [2027 Guidance Navigation Control Engineer Intern - Gilbert AZ](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Arizona-Gilbert/XMLNAME-2027-Guidance-Navigation-Control-Engineer-Intern---Gilbert-AZ_R10264104>) | AZGI04 | Summer 2027 / internship | — | 2026-12-15 | 2026-12-19 |
 | SpaceX | Greenhouse | [Summer 2027 Internship/Co-op](<https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002>) | Bastrop, TX; Bloomfield, CT; +11 more | Summer 2027 / internship, co-op | 2026-12-10 | 2026-12-11 | 2026-12-20 |
 | Hermeus | Lever | [Avionics Manufacturing Engineering Intern - Spring 2027](<https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246>) | Atlanta, GA | Spring 2027 / internship | — | 2026-12-11 | 2026-12-19 |
 | Varda Space Industries | Greenhouse | [Structures Engineering Internship - Spring 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/8227114003?gh_jid=8227114003>) | El Segundo, CA | Spring 2027 / internship | 2026-12-08 | 2026-12-09 | 2026-12-19 |
