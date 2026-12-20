@@ -2,19 +2,17 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-19 18:54 EST** · **44** matching opportunities
+Updated **2026-12-20 00:12 EST** · **42** matching opportunities
 
-ATS in this view: Workday: 14 · Greenhouse: 13 · Lever: 7 · Ashby: 10 (counts across all pages).
+ATS in this view: Workday: 12 · Greenhouse: 13 · Lever: 7 · Ashby: 10 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Carrier | Workday | [Mechanical Engineering – Co-op](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAV20-ALC---Virginia-4948-Dominion-Boulevard-Glen-Allen-VA-23060-USA/Mechanical-Engineering---Co-op_30223795>) | CAV20: ALC - Virginia, VA | Term unknown / co-op | — | 2026-12-15 | 2026-12-17 |
 | SpaceX | Greenhouse | [Summer 2027 Internship/Co-op](<https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002>) | Bastrop, TX; Bloomfield, CT; +11 more | Summer 2027 / internship, co-op | 2026-12-10 | 2026-12-11 | 2026-12-19 |
 | Hermeus | Lever | [Avionics Manufacturing Engineering Intern - Spring 2027](<https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246>) | Atlanta, GA | Spring 2027 / internship | — | 2026-12-11 | 2026-12-19 |
 | Base Power | Ashby | [Supplier Industrialization Engineering Intern](<https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9>) | Austin, TX | Term unknown / internship | 2026-12-08 † | 2026-12-08 | 2026-12-19 |
 | Bloom Energy | Workday | [Manufacturing Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788>) | Newark, DE | Term unknown / internship | — | 2026-12-04 | 2026-12-18 |
 | Flowserve | Workday | [Engineering Co-op](<https://flowserve.wd1.myworkdayjobs.com/en-US/applied/job/Corpus-Christi-Texas-US/Engineering-Co-op_R-21449>) | Corpus Christi, TX | Term unknown / co-op | — | 2026-11-27 | 2026-12-19 |
-| Carrier | Workday | [Systems Engineering Intern - Summer](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAG01-CTD-Athens-700-Olympic-Drive-Athens-GA-30601-USA/Systems-Engineering-Intern---Summer_30220566>) | CAG01: CTD-Athens, GA | Summer / internship | — | 2026-11-06 | 2026-12-17 |
 | BorgWarner | Workday | [Manufacturing Execution System Intern](<https://borgwarner.wd5.myworkdayjobs.com/en-US/BorgWarner_Careers/job/Hendersonville---North-Carolina---USA/Manufacturing-Execution-System-Intern_R2026-4400>) | Hendersonville - North Carolina - USA | Term unknown / internship | — | 2026-11-05 | 2026-12-19 |
 | Rocket Lab | Greenhouse | [Ground Systems Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/8042092003>) | Middle River, MD | Summer 2027 / internship | 2026-11-02 | 2026-11-03 | 2026-12-19 |
 | Rocket Lab | Greenhouse | [Ground Systems Engineering Intern Spring 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/8042094003>) | Middle River, MD | Spring 2027 / internship | 2026-11-02 | 2026-11-03 | 2026-12-19 |
