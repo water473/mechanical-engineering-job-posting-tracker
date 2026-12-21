@@ -2,27 +2,28 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-20 14:22 EST** · **675** matching opportunities
+Updated **2026-12-20 19:27 EST** · **676** matching opportunities
 
-ATS in this view: Workday: 508 · Greenhouse: 113 · Lever: 31 · Ashby: 23 (counts across all pages).
+ATS in this view: Workday: 509 · Greenhouse: 113 · Lever: 31 · Ashby: 23 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Astranis | Greenhouse | [Production Quality Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705675006>) | San Francisco | Summer 2027 / internship | 2026-09-18 | 2026-10-08 | 2026-10-27 |
 | Astranis | Greenhouse | [Production Quality Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705677006>) | San Francisco | Winter 2027 / internship | 2026-09-18 | 2026-10-08 | 2026-12-02 |
 | Astranis | Greenhouse | [Propulsion Manufacturing Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705648006>) | San Francisco | Summer 2027 / internship | 2026-09-18 | 2026-10-08 | 2026-12-20 |
 | Astranis | Greenhouse | [Propulsion Manufacturing Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705649006>) | San Francisco | Winter 2027 / internship | 2026-09-18 | 2026-10-08 | 2026-12-16 |
 | Astranis | Greenhouse | [Network Planning Sales Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704276006>) | San Francisco, CA | Winter 2027 / internship | 2026-09-18 | 2026-10-08 | 2026-12-20 |
 | Base Power | Ashby | [Hardware Sourcing Intern](<https://jobs.ashbyhq.com/base-power/7ba325d9-4256-4567-83a4-8dd9c72a0d10>) | Austin, TX | Term unknown / internship | 2026-09-18 † | 2026-10-08 | 2026-12-20 |
-| Rocket Lab | Greenhouse | [R&D Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7996576003>) | Albuquerque, NM | Summer 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-12-19 |
+| Rocket Lab | Greenhouse | [R&D Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7996576003>) | Albuquerque, NM | Summer 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-12-20 |
 | Rocket Lab | Greenhouse | [R&D Engineering Intern Spring 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7996578003>) | Albuquerque, NM | Spring 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-11-22 |
 | Rocket Lab | Greenhouse | [Optical Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7992102003>) | Tucson, AZ | Summer 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-11-16 |
-| Rocket Lab | Greenhouse | [Electrical Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7998598003>) | Pasadena, CA | Summer 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-12-19 |
+| Rocket Lab | Greenhouse | [Electrical Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7998598003>) | Pasadena, CA | Summer 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-12-20 |
 | Skydio | Ashby | [Electrical Engineer Intern - Winter 2027](<https://jobs.ashbyhq.com/skydio/9ac944bc-89da-44bb-bf9c-3b9922e7cbee>) | San Mateo, CA | Winter 2027 / internship | 2026-09-17 † | 2026-10-08 | 2026-10-15 |
 | Anduril | Greenhouse | [Winter 2027 Electrical Engineer Co-op](<https://boards.greenhouse.io/andurilindustries/jobs/5236565007?gh_jid=5236565007>) | Costa Mesa, CA; Quincy, MA | Winter 2027 / internship, co-op | 2026-09-15 | 2026-10-08 | 2026-12-20 |
 | Base Power | Ashby | [Deployments Engineering Intern](<https://jobs.ashbyhq.com/base-power/0f7fefdb-7218-40c6-893f-859b08fb3935>) | Austin, TX | Term unknown / internship | 2026-09-15 † | 2026-10-08 | 2026-12-20 |
 | Base Power | Ashby | [Design Intern](<https://jobs.ashbyhq.com/base-power/5edd4bd5-ed18-4bb6-bad4-ab67d95f00bd>) | Austin, TX | Spring; Summer / internship | 2026-09-15 † | 2026-10-08 | 2026-12-20 |
 | Skydio | Ashby | [Camera & Imaging Intern](<https://jobs.ashbyhq.com/skydio/aabcda71-f098-4c42-a094-46dc9d832c94>) | Tampere, Pirkanmaa | Term unknown / internship | 2026-09-14 † | 2026-10-08 | 2026-12-14 |
-| Rocket Lab | Greenhouse | [Electrical Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7990683003>) | Long Beach, CA | Summer 2027 / internship | 2026-09-10 | 2026-10-08 | 2026-12-19 |
+| Rocket Lab | Greenhouse | [Electrical Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7990683003>) | Long Beach, CA | Summer 2027 / internship | 2026-09-10 | 2026-10-08 | 2026-12-20 |
 | Rocket Lab | Greenhouse | [Systems Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7987046003>) | Long Beach, CA | Summer 2027 / internship | 2026-09-09 | 2026-10-08 | 2026-11-22 |
 | Rocket Lab | Greenhouse | [Systems Engineering Intern Spring 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7987044003>) | Long Beach, CA | Spring 2027 / internship | 2026-09-09 | 2026-10-08 | 2026-10-26 |
 | Rocket Lab | Greenhouse | [HITL Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7990268003>) | Long Beach, CA | Summer 2027 / internship | 2026-09-09 | 2026-10-08 | 2026-11-29 |
@@ -78,7 +79,7 @@ ATS in this view: Workday: 508 · Greenhouse: 113 · Lever: 31 · Ashby: 23 (cou
 | Northrop Grumman | Workday | [2027 Engineering Intern - Melbourne (FL) (Evergreen)](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Engineering-Intern---Melbourne--FL---Evergreen-_R10253720-1>) | FLME229 | Summer 2027 / internship | — | 2026-10-08 | 2026-11-09 |
 | Northrop Grumman | Workday | [2027 Technical Writer Intern - Cape Canaveral FL](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Cape-Canaveral/XMLNAME-2027-Technical-Writer-Intern---Cape-Canaveral-FL_R10251219>) | FLCC01GC | Summer 2027 / internship | — | 2026-10-08 | 2026-10-19 |
 | Northrop Grumman | Workday | [2027-Systems Engineer Intern - McClellan CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-McClellan/XMLNAME-2027-Systems-Engineer-Intern---McClellan-CA_R10255163>) | CAMC06 | Summer 2027 / internship | — | 2026-10-08 | 2026-10-12 |
-| Toyota Research Institute | Lever | [Human Interactive Driving Research Intern, World Models](<https://jobs.lever.co/tri/63d61db3-ac43-4c0d-8b9b-5006e3b92149>) | Los Altos, CA | Term unknown / internship | — | 2026-10-08 | 2026-12-19 |
+| Toyota Research Institute | Lever | [Human Interactive Driving Research Intern, World Models](<https://jobs.lever.co/tri/63d61db3-ac43-4c0d-8b9b-5006e3b92149>) | Los Altos, CA | Term unknown / internship | — | 2026-10-08 | 2026-12-20 |
 | Toyota Research Institute | Lever | [Human-Centered AI Research Intern, Causal Reasoning Models (Winter 2027)](<https://jobs.lever.co/tri/6433edb6-76be-409f-9a73-9b9d9c207f9f>) | Los Altos, CA | Winter 2027 / internship | — | 2026-10-08 | 2026-12-20 |
 | Zoox | Lever | [Contract Student Worker - Autonomy Safety Data Engineer](<https://jobs.lever.co/zoox/dafe2927-74bf-4bef-8df0-cb0874595819>) | Foster City, CA; Boston, MA; +1 more | Term unknown / internship | — | 2026-10-08 | 2026-10-20 |
 | Zoox | Lever | [Contract Student Worker - Digital Engineer](<https://jobs.lever.co/zoox/cfb9dff3-844f-443e-9be8-46133eb9e656>) | Foster City, CA | Term unknown / internship | — | 2026-10-08 | 2026-11-09 |
