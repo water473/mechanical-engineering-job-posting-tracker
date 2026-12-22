@@ -2,16 +2,18 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-22 05:23 EST** · **73** matching opportunities
+Updated **2026-12-22 14:24 EST** · **74** matching opportunities
 
-ATS in this view: Workday: 32 · Greenhouse: 20 · Lever: 15 · Ashby: 6 (counts across all pages).
+ATS in this view: Workday: 33 · Greenhouse: 20 · Lever: 15 · Ashby: 6 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Boston Dynamics | Workday | [Quality Management System Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Quality-Management-System-Intern_R3555>) | Waltham Office (POST) | Term unknown / internship | — | 2026-12-22 | 2026-12-22 |
 | General Motors | Workday | [2027 Summer Intern - Manufacturing Controls Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Arlington-Texas-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Controls-Engineer_JR-202618844>) | Arlington ASSY - Arlington ASSY; Bedford, IN | Summer 2027 / internship | — | 2026-12-21 | 2026-12-21 |
 | BD | Workday | [Global Technician - Intern](<https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Global-Technician---Intern_R-563055>) | USA NE - Columbus (East) | Term unknown / internship | — | 2026-12-21 | 2026-12-21 |
 | Lucid Motors | Greenhouse | [AME Intern - Vehicle ExT](<https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007>) | Phoenix, AZ | Term unknown / internship | 2026-12-18 | 2026-12-18 | 2026-12-21 |
 | Lucid Motors | Greenhouse | [AME Intern - Powertrain](<https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007>) | Phoenix, AZ | Term unknown / internship | 2026-12-18 | 2026-12-18 | 2026-12-21 |
+| Rockwell Automation | Workday | [Student Employee: Manufacturing Engineering](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Student-Employee--Manufacturing-Engineering_R26-9447-1>) | United States of America East Setauket | Term unknown / internship | — | 2026-12-16 | 2026-12-22 |
 | Figure AI | Greenhouse | [Systems Integration Engineer Intern \[Winter 2027\]](<https://job-boards.greenhouse.io/figureai/jobs/4736285006>) | San Jose, CA | Winter 2027 / internship | 2026-12-14 | 2026-12-15 | 2026-12-21 |
 | Oshkosh Corporation | Workday | [Digital Manufacturing Intern - Summer](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Oshkosh-Wisconsin-United-States/Digital-Manufacturing-Intern---Summer_R52493-1>) | US-WI-Oshkosh-Oshkosh Data Center | Summer / internship | — | 2026-12-12 | 2026-12-21 |
 | Hermeus | Lever | [Avionics Manufacturing Engineering Intern - Spring 2027](<https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246>) | Atlanta, GA | Spring 2027 / internship | — | 2026-12-11 | 2026-12-21 |
@@ -64,7 +66,6 @@ ATS in this view: Workday: 32 · Greenhouse: 20 · Lever: 15 · Ashby: 6 (counts
 | General Motors | Workday | [2027 Co-Op – Manufacturing Controls Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Buffalo-New-York-United-States-of-America/XMLNAME-2027-Co-Op---Manufacturing-Controls-Engineer_JR-202618863>) | Tonawanda 1&5 GPS - Tonawanda 1 GPS | Term unknown / internship, co-op | — | 2026-10-08 | 2026-12-21 |
 | Oshkosh Corporation | Workday | [Advanced Manufacturing Intern](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/McConnellsburg-Pennsylvania-United-States/Advanced-Manufacturing-Intern_R49611>) | US-PA-McConnellsburg | Term unknown / internship | — | 2026-10-08 | 2026-12-21 |
 | Oshkosh Corporation | Workday | [Advanced Manufacturing Intern](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/McConnellsburg-Pennsylvania-United-States/Advanced-Manufacturing-Intern_R49614>) | US-PA-McConnellsburg | Term unknown / internship | — | 2026-10-08 | 2026-12-21 |
-| Oshkosh Corporation | Workday | [R&D Engineering Intern](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Greencastle-Pennsylvania-United-States/R-D-Engineering-Intern_R49471>) | US-PA-Greencastle-15276 Molly Pitcher Hwy | Term unknown / internship | — | 2026-10-08 | 2026-12-21 |
 | Trane Technologies | Workday | [Engineering Co-Op](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Tyler-Texas/Engineering-Co-Op_JR-14080>) | Tyler TX 6200 Troup Hwy | Term unknown / co-op | — | 2026-10-08 | 2026-12-21 |
 | Anduril | Greenhouse | [2027 Quality & Test Engineer Intern](<https://boards.greenhouse.io/andurilindustries/jobs/5257674007?gh_jid=5257674007>) | Ashville, OH; Costa Mesa, CA; +3 more | Summer 2027 / internship | 2026-10-05 | 2026-10-08 | 2026-12-21 |
 | Anduril | Greenhouse | [Winter 2027 Quality & Test Engineer Co-op](<https://boards.greenhouse.io/andurilindustries/jobs/5257571007?gh_jid=5257571007>) | Ashville, OH; Santa Ana, CA | Winter 2027 / internship, co-op | 2026-10-05 | 2026-10-08 | 2026-12-21 |

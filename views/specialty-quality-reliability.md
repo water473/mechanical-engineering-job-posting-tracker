@@ -2,17 +2,18 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-22 05:23 EST** · **77** matching opportunities
+Updated **2026-12-22 14:24 EST** · **78** matching opportunities
 
-ATS in this view: Workday: 47 · Greenhouse: 20 · Lever: 5 · Ashby: 5 (counts across all pages).
+ATS in this view: Workday: 48 · Greenhouse: 20 · Lever: 5 · Ashby: 5 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| General Motors | Workday | [2027 Summer Intern – Manufacturing Weld Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Lake-Orion-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Weld-Engineer_JR-202619474>) | Orion ASSY - Orion ASSY | Summer 2027 / internship | — | 2026-12-22 | 2026-12-22 |
 | BD | Workday | [Global Technician - Intern](<https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Global-Technician---Intern_R-563055>) | USA NE - Columbus (East) | Term unknown / internship | — | 2026-12-21 | 2026-12-21 |
 | Lucid Motors | Greenhouse | [AME Intern - Tech Developmnent](<https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007>) | Phoenix, AZ | Term unknown / internship | 2026-12-18 | 2026-12-18 | 2026-12-21 |
 | Lucid Motors | Greenhouse | [AME Intern - Powertrain](<https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007>) | Phoenix, AZ | Term unknown / internship | 2026-12-18 | 2026-12-18 | 2026-12-21 |
 | BD | Workday | [Staked Engineering Intern](<https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Staked-Engineering-Intern_R-563057>) | USA NE - Columbus (East) | Summer / internship | — | 2026-12-18 | 2026-12-21 |
-| Oshkosh Corporation | Workday | [Mechanical Engineer Intern](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Oshkosh-Wisconsin-United-States/Mechanical-Engineer-Intern_R52016-1>) | US-WI-Oshkosh-South Plant | Term unknown / internship | — | 2026-12-16 | 2026-12-21 |
+| Rockwell Automation | Workday | [Student Employee: Manufacturing Engineering](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Student-Employee--Manufacturing-Engineering_R26-9447-1>) | United States of America East Setauket | Term unknown / internship | — | 2026-12-16 | 2026-12-22 |
 | Figure AI | Greenhouse | [Systems Integration Engineer Intern \[Winter 2027\]](<https://job-boards.greenhouse.io/figureai/jobs/4736285006>) | San Jose, CA | Winter 2027 / internship | 2026-12-14 | 2026-12-15 | 2026-12-21 |
 | Trane Technologies | Workday | [Intern - Operations](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Vidalia-Georgia/Intern---Operations_JR-21418>) | Vidalia GA 712 McNatt Rd | Term unknown / internship | — | 2026-12-11 | 2026-12-21 |
 | Trane Technologies | Workday | [Operational Excellence Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Vidalia-Georgia/Operational-Excellence-Intern_JR-21419>) | Vidalia GA 712 McNatt Rd | Term unknown / internship | — | 2026-12-11 | 2026-12-21 |
