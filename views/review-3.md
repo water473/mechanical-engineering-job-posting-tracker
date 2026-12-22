@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-21 21:42 EST** · **676** matching opportunities
+Updated **2026-12-22 05:23 EST** · **676** matching opportunities
 
 ATS in this view: Workday: 509 · Greenhouse: 113 · Lever: 31 · Ashby: 23 (counts across all pages).
 
@@ -21,7 +21,7 @@ ATS in this view: Workday: 509 · Greenhouse: 113 · Lever: 31 · Ashby: 23 (cou
 | Insulet | Workday | [Co-op, DevOps Engineer: January - June 2027 (Hybrid)](<https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/Acton-Massachusetts/Co-op--DevOps-Engineer--January---June-2027--Hybrid-_REQ-2026-18027>) | US - Massachusetts (Acton - Office) | Term unknown / co-op | — | 2026-10-08 | 2026-12-16 |
 | Insulet | Workday | [Co-op, Life Cycle Engineering - Electrical: January-June 2027 (Hybrid)](<https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/Acton-Massachusetts/Co-op--R-D-Electronics-Engineering--January-June-2027--Hybrid-_REQ-2026-18014-1>) | US - Massachusetts (Acton - Office) | Term unknown / co-op | — | 2026-10-08 | 2026-12-08 |
 | Insulet | Workday | [Co-op, Supplier Engineering - Global Technical Excellence: January - June 2027 (Onsite)](<https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/Acton-Massachusetts/Co-op--Supplier-Engineering---Global-Technical-Excellence--January---June-2027--Onsite-_REQ-2026-18213>) | US - Massachusetts (Acton - Office) | Term unknown / co-op | — | 2026-10-08 | 2026-12-15 |
-| Insulet | Workday | [Intern, DevOps Engineer: June-August 2027 (Onsite)](<https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/San-Diego-California/Intern--DevOps-Engineer--June-August-2027--Onsite-_REQ-2026-18202>) | US - California (San Diego - Office) | Term unknown / internship | — | 2026-10-08 | 2026-12-20 |
+| Insulet | Workday | [Intern, DevOps Engineer: June-August 2027 (Onsite)](<https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/San-Diego-California/Intern--DevOps-Engineer--June-August-2027--Onsite-_REQ-2026-18202>) | US - California (San Diego - Office) | Term unknown / internship | — | 2026-10-08 | 2026-12-22 |
 | Oshkosh Corporation | Workday | [Autonomy & Active Safety Engineering Intern](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Pittsburgh-Pennsylvania-United-States/Autonomy---Active-Safety-Engineering-Intern_R50266>) | US-PA-Pittsburgh; Oshkosh, WI | Summer 2027 / internship | — | 2026-10-08 | 2026-11-10 |
 | Oshkosh Corporation | Workday | [Autonomy Engineering Intern](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Frederick-Maryland-United-States/Autonomy-Engineering-Intern_R49418>) | US-MD-Frederick | Term unknown / internship | — | 2026-10-08 | 2026-11-29 |
 | Oshkosh Corporation | Workday | [Autonomy Engineering Intern](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Frederick-Maryland-United-States/Autonomy-Engineering-Intern_R49417>) | US-MD-Frederick | Term unknown / internship | — | 2026-10-08 | 2026-12-21 |
