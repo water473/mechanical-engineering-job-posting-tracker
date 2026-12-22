@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-21 16:07 EST** · **29** matching opportunities
+Updated **2026-12-21 21:42 EST** · **29** matching opportunities
 
 ATS in this view: Workday: 10 · Greenhouse: 0 · Lever: 7 · Ashby: 12 (counts across all pages).
 
@@ -10,12 +10,12 @@ ATS in this view: Workday: 10 · Greenhouse: 0 · Lever: 7 · Ashby: 12 (counts 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Base Power | Ashby | [Electrical Engineering Intern](<https://jobs.ashbyhq.com/base-power/5b89ac7c-732a-460a-bf28-ed729ee057af>) | San Carlos, CA | Term unknown / internship | 2026-12-11 † | 2026-12-11 | 2026-12-21 |
 | Base Power | Ashby | [Hardware Engineering Intern](<https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4>) | San Carlos, CA | Term unknown / internship | 2026-12-11 † | 2026-12-11 | 2026-12-21 |
-| Bloom Energy | Workday | [Manufacturing Engineer Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Manufacturing-Engineer-Intern_JR-25647>) | Office - 4353 North 1st Street | Term unknown / internship | — | 2026-12-09 | 2026-12-20 |
-| Bloom Energy | Workday | [Mechanical Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-09 | 2026-12-20 |
-| Base Power | Ashby | [Supplier Industrialization Engineering Intern](<https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9>) | Austin, TX | Term unknown / internship | 2026-12-08 † | 2026-12-08 | 2026-12-20 |
+| Bloom Energy | Workday | [Manufacturing Engineer Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Manufacturing-Engineer-Intern_JR-25647>) | Office - 4353 North 1st Street | Term unknown / internship | — | 2026-12-09 | 2026-12-21 |
+| Bloom Energy | Workday | [Mechanical Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-09 | 2026-12-21 |
+| Base Power | Ashby | [Supplier Industrialization Engineering Intern](<https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9>) | Austin, TX | Term unknown / internship | 2026-12-08 † | 2026-12-08 | 2026-12-21 |
 | Bloom Energy | Workday | [Controls Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25650>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-06 | 2026-12-21 |
-| Bloom Energy | Workday | [Fuel Cell Stack Reliability Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Fuel-Cell-Stack-Reliability-Intern_JR-25611>) | Office - 4353 North 1st Street | Term unknown / internship | — | 2026-12-06 | 2026-12-20 |
-| Bloom Energy | Workday | [Structural Analysis (FEA) Intern, Modeling](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Structural-Analysis--FEA--Intern--Modeling_JR-25463>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-06 | 2026-12-20 |
+| Bloom Energy | Workday | [Fuel Cell Stack Reliability Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Fuel-Cell-Stack-Reliability-Intern_JR-25611>) | Office - 4353 North 1st Street | Term unknown / internship | — | 2026-12-06 | 2026-12-21 |
+| Bloom Energy | Workday | [Structural Analysis (FEA) Intern, Modeling](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Structural-Analysis--FEA--Intern--Modeling_JR-25463>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-06 | 2026-12-21 |
 | Bloom Energy | Workday | [Manufacturing Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789>) | Plant 8 - 216 Interchange | Term unknown / internship | — | 2026-12-04 | 2026-12-21 |
 | Bloom Energy | Workday | [Manufacturing Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788>) | Newark, DE | Term unknown / internship | — | 2026-12-04 | 2026-12-21 |
 | Bloom Energy | Workday | [Manufacturing Industrial Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Newark-Delaware/Manufacturing-Industrial-Engineering-Intern_JR-25783>) | Plant 6 - BMCD | Term unknown / internship | — | 2026-12-01 | 2026-12-21 |

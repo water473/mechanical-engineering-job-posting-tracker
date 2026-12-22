@@ -2,9 +2,9 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-21 16:07 EST** · **712** matching opportunities
+Updated **2026-12-21 21:42 EST** · **714** matching opportunities
 
-ATS in this view: Workday: 630 · Greenhouse: 62 · Lever: 15 · Ashby: 5 (counts across all pages).
+ATS in this view: Workday: 632 · Greenhouse: 62 · Lever: 15 · Ashby: 5 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@ ATS in this view: Workday: 630 · Greenhouse: 62 · Lever: 15 · Ashby: 5 (count
 | Northrop Grumman | Workday | [2027 Mechanical or Facilities Engineering Intern- Commerce CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Commerce/XMLNAME-2027-Mechanical-or-Facilities-Engineering-Intern--Commerce-CA_R10264189>) | CALA02 | Summer 2027 / internship | — | 2026-12-16 | 2026-12-16 |
 | Trane Technologies | Workday | [Controls Engineer Co-op](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Grand-Rapids-Michigan/Controls-Engineer-Co-op_JR-21542>) | Grand Rapids MI 5030 Corpora | Term unknown / co-op | — | 2026-12-16 | 2026-12-16 |
 | RTX | Workday | [Mechanical Engineering Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-CARLSBAD-582--2752-Loker-Ave-W--LOKER/Mechanical-Engineering-Intern--Summer-2027-_01894191>) | US-CA-CARLSBAD-582 ~ 2752 Loker Ave W ~ LOKER | Summer 2027 / internship | 2026-12-10 | 2026-12-15 | 2026-12-15 |
+| Northrop Grumman | Workday | [2027 Guidance Navigation Control Engineer Intern - Gilbert AZ](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Arizona-Gilbert/XMLNAME-2027-Guidance-Navigation-Control-Engineer-Intern---Gilbert-AZ_R10264104>) | AZGI04 | Summer 2027 / internship | — | 2026-12-15 | 2026-12-19 |
 | Northrop Grumman | Workday | [2027 Facilities Industrial Engineer Intern - Baltimore MD](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Facilities-Industrial-Engineer-Intern---Baltimore-MD_R10263252>) | MDLI33 | Summer 2027 / internship | — | 2026-12-12 | 2026-12-12 |
 | Northrop Grumman | Workday | [2027 H/W Mechanical Engineering Intern – Apopka FL](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Mechanical-Engineering-Intern---Apopka-FL_R10263114>) | FLAP01 | Summer 2027 / internship | — | 2026-12-12 | 2026-12-12 |
 | Northrop Grumman | Workday | [2027 Material Process Engineer Intern- Redondo Beach CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Material-Process-Engineer-Intern--Redondo-Beach-CA_R10263434>) | CARBM3 | Summer 2027 / internship | — | 2026-12-12 | 2026-12-12 |
@@ -35,6 +36,7 @@ ATS in this view: Workday: 630 · Greenhouse: 62 · Lever: 15 · Ashby: 5 (count
 | Northrop Grumman | Workday | [2027 Industrial Safety Engineering Intern (Spring) - Magna UT](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Utah-Magna/XMLNAME-2027-Industrial-Safety-Engineering-Intern--Spring----Magna-UT_R10262501>) | UTMA02 | Winter 2027; Spring 2027 / internship | — | 2026-12-01 | 2026-12-01 |
 | Northrop Grumman | Workday | [2027 Manufacturing Engineer Intern- Goleta CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Goleta/XMLNAME-2027-Manufacturing-Engineer-Intern--Goleta-CA_R10262414>) | CAGO02 | Summer 2027 / internship | — | 2026-12-01 | 2026-12-02 |
 | Stryker | Workday | [Intern, Mechanical Engineering](<https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Portage-Michigan/Intern--Mechanical-Engineering_R572896>) | Michigan, MI | Term unknown / internship | — | 2026-11-27 | 2026-11-29 |
+| Bloom Energy | Workday | [Equipment Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/Equipment-Engineering-Intern_JR-25645-1>) | BMCC - 44408 Pacific Commons | Term unknown / internship | — | 2026-11-26 | 2026-12-20 |
 | Bloom Energy | Workday | [Manufacturing Engineer Interns – Tool Installation & Equipment Ramp](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25381>) | BMCC - 44408 Pacific Commons | Term unknown / internship | — | 2026-11-26 | 2026-12-13 |
 | Bloom Energy | Workday | [Manufacturing Engineer Interns – Tool Installation & Equipment Ramp](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25379>) | BMCC - 44408 Pacific Commons | Term unknown / internship | — | 2026-11-26 | 2026-12-17 |
 | Bloom Energy | Workday | [Manufacturing Engineer Interns – Tool Installation & Equipment Ramp](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25382>) | BMCC - 44408 Pacific Commons | Term unknown / internship | — | 2026-11-26 | 2026-12-13 |
@@ -206,8 +208,6 @@ ATS in this view: Workday: 630 · Greenhouse: 62 · Lever: 15 · Ashby: 5 (count
 | Northrop Grumman | Workday | [2027 Thermal Mechanical Engineer Internship - Hanover MD](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Hanover/XMLNAME-2027-Thermal-Mechanical-Engineer-Internship---Hanover-MD_R10258425>) | MDHA101 | Summer 2027 / internship | — | 2026-10-29 | 2026-11-02 |
 | Bose | Workday | [Acoustic Systems Engineering Co-op](<https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MI---Bloomfield-Hills/Acoustic-Systems-Engineering-Co-op_R29347>) | US, MI | Spring / co-op | — | 2026-10-29 | 2026-11-24 |
 | Carrier | Workday | [Mechanical Engineering Intern - Summer](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CANHQ-CCS-HQ---Syracuse-6304-Carrier-Parkway-East-Syracuse-NY-13057-USA/Mechanical-Engineering-Intern---Summer_30220771>) | CANHQ: CCS HQ - Syracuse, NY | Summer / internship | — | 2026-10-29 | 2026-11-15 |
-| RTX | Workday | [Mechanical Engineer Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Mechanical-Engineer-Intern--Summer-2027-_01885537>) | US-CA-EL SEGUNDO-E01 ~ 2000 E El Segundo Blvd ~ BLDG E01 | Summer 2027 / internship | 2026-11-10 | 2026-10-28 | 2026-11-11 |
-| RTX | Workday | [Industrial Engineering Co-Op (Spring/Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CORALVILLE-155--2855-Heartland-Dr--HEARTLAND-BLDG-155/Industrial-Engineering-Co-Op--Spring-Summer-2027-_01885605>) | US-IA-CORALVILLE-155 ~ 2855 Heartland Dr ~ HEARTLAND BLDG 155 | Spring 2027; Summer 2027 / internship, co-op | 2026-10-28 | 2026-10-28 | 2026-11-23 |
 
 Pages: 1 · [2](closed-2.md) · [3](closed-3.md) · [4](closed-4.md)
 
