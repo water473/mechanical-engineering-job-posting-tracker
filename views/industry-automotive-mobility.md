@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-22 20:27 EST** · **43** matching opportunities
+Updated **2026-12-23 05:16 EST** · **43** matching opportunities
 
 ATS in this view: Workday: 27 · Greenhouse: 6 · Lever: 10 · Ashby: 0 (counts across all pages).
 
@@ -11,7 +11,7 @@ ATS in this view: Workday: 27 · Greenhouse: 6 · Lever: 10 · Ashby: 0 (counts 
 | General Motors | Workday | [2027 Summer Intern – Manufacturing Metallurgist](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Toledo-Ohio-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Metallurgist_JR-202619481>) | Toledo GPS - Toledo GPS | Summer 2027 / internship | — | 2026-12-22 | 2026-12-22 |
 | General Motors | Workday | [2027 Summer Intern – Manufacturing Tool and Die](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Kansas-City-Kansas-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Tool-and-Die_JR-202619470>) | Fairfax ASSY, STPG - Fairfax ASSY, STPG | Summer 2027 / internship | — | 2026-12-22 | 2026-12-22 |
 | General Motors | Workday | [2027 Summer Intern – Manufacturing Weld Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Lake-Orion-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Weld-Engineer_JR-202619474>) | Orion ASSY - Orion ASSY | Summer 2027 / internship | — | 2026-12-22 | 2026-12-22 |
-| Lucid Motors | Greenhouse | [AME Intern - Logistics Engineering](<https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007>) | Phoenix, AZ | Term unknown / internship | 2026-12-21 | 2026-12-21 | 2026-12-21 |
+| Lucid Motors | Greenhouse | [AME Intern - Logistics Engineering](<https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007>) | Phoenix, AZ | Term unknown / internship | 2026-12-21 | 2026-12-21 | 2026-12-23 |
 | General Motors | Workday | [2027 Summer Intern - Manufacturing Controls Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Arlington-Texas-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Controls-Engineer_JR-202618844>) | Arlington ASSY - Arlington ASSY; Bedford, IN | Summer 2027 / internship | — | 2026-12-21 | 2026-12-21 |
 | Lucid Motors | Greenhouse | [AME Intern - Vehicle ExT](<https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007>) | Phoenix, AZ | Term unknown / internship | 2026-12-18 | 2026-12-18 | 2026-12-22 |
 | Lucid Motors | Greenhouse | [AME Intern - Tech Developmnent](<https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007>) | Phoenix, AZ | Term unknown / internship | 2026-12-18 | 2026-12-18 | 2026-12-22 |
