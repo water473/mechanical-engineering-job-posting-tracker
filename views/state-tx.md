@@ -2,16 +2,15 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-23 20:31 EST** · **15** matching opportunities
+Updated **2026-12-24 05:32 EST** · **13** matching opportunities
 
-ATS in this view: Workday: 2 · Greenhouse: 3 · Lever: 0 · Ashby: 10 (counts across all pages).
+ATS in this view: Workday: 0 · Greenhouse: 3 · Lever: 0 · Ashby: 10 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | SpaceX | Greenhouse | [Summer 2027 Internship/Co-op](<https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002>) | Bastrop, TX; Bloomfield, CT; +11 more | Summer 2027 / internship, co-op | 2026-12-10 | 2026-12-11 | 2026-12-23 |
-| Base Power | Ashby | [Supplier Industrialization Engineering Intern](<https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9>) | Austin, TX | Term unknown / internship | 2026-12-08 † | 2026-12-08 | 2026-12-23 |
+| Base Power | Ashby | [Supplier Industrialization Engineering Intern](<https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9>) | Austin, TX | Term unknown / internship | 2026-12-08 † | 2026-12-08 | 2026-12-24 |
 | Base Power | Ashby | [Manufacturing Test Engineering Intern](<https://jobs.ashbyhq.com/base-power/0594dd17-1291-4802-90fb-14e0d775d2d6>) | Austin, TX | Term unknown / internship | 2026-10-30 † | 2026-10-30 | 2026-12-23 |
-| Caterpillar | Workday | [2027 Summer Corporate Intern- Manufacturing](<https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Decatur-Illinois/XMLNAME-2027-Summer-Corporate-Intern--Manufacturing_R0000380454>) | Decatur, IL; Sanford, NC; +8 more | Summer 2027 / internship | — | 2026-10-08 | 2026-12-21 |
 | Base Power | Ashby | [Hardware Reliability & Test Engineering Intern](<https://jobs.ashbyhq.com/base-power/fbb553e1-5fb8-49a1-b5a5-9c7dde6b4406>) | Austin, TX | Term unknown / internship | 2026-09-30 † | 2026-10-08 | 2026-12-23 |
 | Base Power | Ashby | [Electrical Engineering Intern](<https://jobs.ashbyhq.com/base-power/7284737d-7e04-43e0-af1f-858103f64e97>) | Austin, TX | Term unknown / internship | 2026-09-30 † | 2026-10-08 | 2026-12-23 |
 | Base Power | Ashby | [Mechanical Engineering Intern](<https://jobs.ashbyhq.com/base-power/717274d7-09dc-4176-b307-07301074b87f>) | Austin, TX | Term unknown / internship | 2026-09-30 † | 2026-10-08 | 2026-12-23 |
@@ -22,6 +21,5 @@ ATS in this view: Workday: 2 · Greenhouse: 3 · Lever: 0 · Ashby: 10 (counts a
 | Base Power | Ashby | [Hardware Engineering Intern](<https://jobs.ashbyhq.com/base-power/f22cee0e-55d9-42cd-806e-1c1fc7217770>) | Austin, TX | Term unknown / internship | 2026-05-21 † | 2026-10-08 | 2026-12-23 |
 | Base Power | Ashby | [Manufacturing Engineering Intern](<https://jobs.ashbyhq.com/base-power/a92c9d93-eac0-4da5-b3f2-edf1eeef146b>) | Austin, TX | Term unknown / internship | 2026-05-18 † | 2026-10-08 | 2026-12-23 |
 | Base Power | Ashby | [Manufacturing Controls Engineering Intern](<https://jobs.ashbyhq.com/base-power/6c56e236-888e-423d-9f68-764bd9a4742d>) | Austin, TX | Term unknown / internship | 2026-05-18 † | 2026-10-08 | 2026-12-23 |
-| Flowserve | Workday | [Undergraduate Summer Internship \| May–August](<https://flowserve.wd1.myworkdayjobs.com/en-US/applied/job/Irving-Texas-US/Undergraduate-Summer-Internship---May-August_R-20893>) | Irving, TX; Bethlehem, PA; +7 more | Summer / internship | — | 2026-10-08 | 2026-12-21 |
 
 Posted = employer date; † = latest publication, potentially a repost. Found = first discovery. Checked = last successful verification. Dates shown in Eastern Time where timestamps are available.
