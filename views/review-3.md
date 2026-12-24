@@ -2,12 +2,13 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-23 14:04 EST** · **677** matching opportunities
+Updated **2026-12-23 20:31 EST** · **678** matching opportunities
 
-ATS in this view: Workday: 509 · Greenhouse: 114 · Lever: 31 · Ashby: 23 (counts across all pages).
+ATS in this view: Workday: 509 · Greenhouse: 115 · Lever: 31 · Ashby: 23 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Caterpillar | Workday | [2027 Summer Corporate Intern – Product Support Engineering](<https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Peoria-Illinois/XMLNAME-2027-Summer-Corporate-Intern---Product-Support-Engineering_R0000391403>) | Peoria, IL; Tucson, AZ; +5 more | Summer 2027 / internship | — | 2026-10-08 | 2026-11-29 |
 | General Motors | Workday | [2027 Summer Intern - AI/ML Engineer, Autonomous Vehicle: Simulation](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicle--Simulation_JR-202621508>) | GM Automation - Sunnyvale - GM Automation - Sunnyvale | Summer 2027 / internship | — | 2026-10-08 | 2026-12-21 |
 | General Motors | Workday | [2027 Summer Intern - Creative Design (Interior/Exterior)](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Creative-Design--Interior-Exterior-_JR-202619314>) | GM Global Technical Center - Design Ctr; Pasadena, CA | Summer 2027 / internship | — | 2026-10-08 | 2026-12-16 |
 | General Motors | Workday | [2027 Summer Intern - Environmental Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Environmental-Engineer_JR-202619204>) | Arlington ASSY - Arlington ASSY | Summer 2027 / internship | — | 2026-10-08 | 2026-12-21 |
@@ -156,33 +157,33 @@ ATS in this view: Workday: 509 · Greenhouse: 114 · Lever: 31 · Ashby: 23 (cou
 | Trane Technologies | Workday | [Systems Engineer Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/St-Paul-Minnesota/Systems-Engineer-Intern_JR-16745>) | St Paul MN 4833 White Bear | Term unknown / internship | — | 2026-10-08 | 2026-10-26 |
 | SharkNinja | Greenhouse | [Spring 2027: Electrical Engineering Co-op (January to June)](<https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4718702006>) | Needham, MA | Spring 2027 / co-op | 2026-10-08 | 2026-10-08 | 2026-11-09 |
 | Figure AI | Greenhouse | [Security Engineer Intern \[Winter 2027\]](<https://job-boards.greenhouse.io/figureai/jobs/4719593006>) | San Jose, CA | Winter 2027 / internship | 2026-10-06 | 2026-10-08 | 2026-10-11 |
-| Anduril | Greenhouse | [2027 Systems Engineer Intern](<https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007>) | Boston, MA; Costa Mesa, CA; +3 more | Summer 2027 / internship | 2026-10-05 | 2026-10-08 | 2026-12-22 |
+| Anduril | Greenhouse | [2027 Systems Engineer Intern](<https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007>) | Boston, MA; Costa Mesa, CA; +3 more | Summer 2027 / internship | 2026-10-05 | 2026-10-08 | 2026-12-23 |
 | Rocket Lab | Greenhouse | [RF Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/8013277003>) | Long Beach, CA | Summer 2027 / internship | 2026-10-05 | 2026-10-08 | 2026-10-29 |
-| Varda Space Industries | Greenhouse | [Avionics Engineering Internship - Summer 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/8010158003?gh_jid=8010158003>) | El Segundo, CA | Summer 2027 / internship | 2026-10-01 | 2026-10-08 | 2026-12-22 |
+| Varda Space Industries | Greenhouse | [Avionics Engineering Internship - Summer 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/8010158003?gh_jid=8010158003>) | El Segundo, CA | Summer 2027 / internship | 2026-10-01 | 2026-10-08 | 2026-12-23 |
 | Varda Space Industries | Greenhouse | [Guidance, Navigation & Controls (GNC) Internship - Summer 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/7865601003>) | El Segundo, CA | Summer 2027 / internship | 2026-10-01 | 2026-10-08 | 2026-12-01 |
-| Astranis | Greenhouse | [Radiation Effects Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704335006>) | San Francisco | Winter 2027 / internship | 2026-09-30 | 2026-10-08 | 2026-12-22 |
+| Astranis | Greenhouse | [Radiation Effects Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704335006>) | San Francisco | Winter 2027 / internship | 2026-09-30 | 2026-10-08 | 2026-12-23 |
 | Helion Energy | Ashby | [Computational Plasma Research Summer 2027 Intern](<https://jobs.ashbyhq.com/helion/d2a1f8af-a310-44af-a5bc-c68816ebb7f6>) | Everett, WA | Summer 2027 / internship | 2026-09-30 † | 2026-10-08 | 2026-12-22 |
-| Helion Energy | Ashby | [Plasma Diagnostics Summer 2027 Intern](<https://jobs.ashbyhq.com/helion/fdf8229e-34e4-45f2-b97e-57d056f46a31>) | Everett, WA | Summer 2027 / internship | 2026-09-30 † | 2026-10-08 | 2026-12-22 |
-| Astranis | Greenhouse | [Automation & Controls Engineering Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4718206006>) | San Francisco | Summer 2027 / internship | 2026-09-30 | 2026-10-08 | 2026-12-22 |
-| Astranis | Greenhouse | [Automation & Controls Engineering Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4718203006>) | San Francisco | Winter 2027 / internship | 2026-09-30 | 2026-10-08 | 2026-12-22 |
+| Helion Energy | Ashby | [Plasma Diagnostics Summer 2027 Intern](<https://jobs.ashbyhq.com/helion/fdf8229e-34e4-45f2-b97e-57d056f46a31>) | Everett, WA | Summer 2027 / internship | 2026-09-30 † | 2026-10-08 | 2026-12-23 |
+| Astranis | Greenhouse | [Automation & Controls Engineering Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4718206006>) | San Francisco | Summer 2027 / internship | 2026-09-30 | 2026-10-08 | 2026-12-23 |
+| Astranis | Greenhouse | [Automation & Controls Engineering Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4718203006>) | San Francisco | Winter 2027 / internship | 2026-09-30 | 2026-10-08 | 2026-12-23 |
 | Astranis | Greenhouse | [RF Hardware Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4708417006>) | San Francisco | Winter 2027 / internship | 2026-09-30 | 2026-10-08 | 2026-12-17 |
 | Astranis | Greenhouse | [RF Hardware Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4708436006>) | San Francisco | Summer 2027 / internship | 2026-09-30 | 2026-10-08 | 2026-11-11 |
 | Astranis | Greenhouse | [Electrical Integration Intern - Avionics (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704826006>) | San Francisco | Winter 2027 / internship | 2026-09-25 | 2026-10-08 | 2026-11-09 |
 | Helion Energy | Ashby | [Electrical Engineering Summer 2027 Intern](<https://jobs.ashbyhq.com/helion/045d97eb-5efd-4e35-90f5-65eebe3363f4>) | Everett, WA | Summer 2027 / internship | 2026-09-25 † | 2026-10-08 | 2026-12-14 |
 | Astranis | Greenhouse | [Thermal Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704818006>) | San Francisco | Winter 2027 / internship | 2026-09-24 | 2026-10-08 | 2026-12-16 |
 | Astranis | Greenhouse | [Thermal Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704820006>) | San Francisco | Summer 2027 / internship | 2026-09-24 | 2026-10-08 | 2026-12-16 |
-| Astranis | Greenhouse | [Harness Design Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704778006>) | San Francisco | Winter 2027 / internship | 2026-09-24 | 2026-10-08 | 2026-12-22 |
-| Astranis | Greenhouse | [Harness Design Engineer Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704779006>) | San Francisco | Summer 2027 / internship | 2026-09-24 | 2026-10-08 | 2026-12-22 |
+| Astranis | Greenhouse | [Harness Design Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704778006>) | San Francisco | Winter 2027 / internship | 2026-09-24 | 2026-10-08 | 2026-12-23 |
+| Astranis | Greenhouse | [Harness Design Engineer Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704779006>) | San Francisco | Summer 2027 / internship | 2026-09-24 | 2026-10-08 | 2026-12-23 |
 | Astranis | Greenhouse | [RF Validation Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4716184006>) | San Francisco | Winter 2027 / internship | 2026-09-24 | 2026-10-08 | 2026-11-17 |
 | Astranis | Greenhouse | [RF Validation Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4716499006>) | San Francisco | Summer 2027 / internship | 2026-09-24 | 2026-10-08 | 2026-11-17 |
 | Astranis | Greenhouse | [Mission Applications Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705597006>) | San Francisco | Summer 2027 / internship | 2026-09-24 | 2026-10-08 | 2026-11-08 |
-| Astranis | Greenhouse | [Mission Applications Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705599006>) | San Francisco | Winter 2027 / internship | 2026-09-24 | 2026-10-08 | 2026-12-22 |
-| Astranis | Greenhouse | [Electrical Integration Intern - RF (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4715788006>) | San Francisco | Summer 2027 / internship | 2026-09-24 | 2026-10-08 | 2026-12-22 |
+| Astranis | Greenhouse | [Mission Applications Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705599006>) | San Francisco | Winter 2027 / internship | 2026-09-24 | 2026-10-08 | 2026-12-23 |
+| Astranis | Greenhouse | [Electrical Integration Intern - RF (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4715788006>) | San Francisco | Summer 2027 / internship | 2026-09-24 | 2026-10-08 | 2026-12-23 |
 | Astranis | Greenhouse | [Supplier Quality Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4715989006>) | San Francisco | Winter 2027 / internship | 2026-09-24 | 2026-10-08 | 2026-12-17 |
 | Astranis | Greenhouse | [Technical Project Management Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4708369006>) | San Francisco | Summer 2027 / internship | 2026-09-23 | 2026-10-08 | 2026-11-20 |
 | Astranis | Greenhouse | [Technical Project Management Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4708364006>) | San Francisco | Winter 2027 / internship | 2026-09-23 | 2026-10-08 | 2026-11-20 |
-| Astranis | Greenhouse | [FPGA Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704805006>) | San Francisco | Summer 2027 / internship | 2026-09-23 | 2026-10-08 | 2026-12-22 |
-| Astranis | Greenhouse | [FPGA Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704803006>) | San Francisco | Winter 2027 / internship | 2026-09-23 | 2026-10-08 | 2026-12-22 |
+| Astranis | Greenhouse | [FPGA Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704805006>) | San Francisco | Summer 2027 / internship | 2026-09-23 | 2026-10-08 | 2026-12-23 |
+| Astranis | Greenhouse | [FPGA Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704803006>) | San Francisco | Winter 2027 / internship | 2026-09-23 | 2026-10-08 | 2026-12-23 |
 | Astranis | Greenhouse | [Software Defined Radio Hardware Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4716088006>) | San Francisco | Summer 2027 / internship | 2026-09-23 | 2026-10-08 | 2026-11-10 |
 | Astranis | Greenhouse | [Software Defined Radio Hardware Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4716087006>) | San Francisco | Winter 2027 / internship | 2026-09-23 | 2026-10-08 | 2026-12-09 |
 | Astranis | Greenhouse | [Propulsion Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4713183006>) | San Francisco | Winter 2027 / internship | 2026-09-23 | 2026-10-08 | 2026-11-25 |
@@ -192,22 +193,21 @@ ATS in this view: Workday: 509 · Greenhouse: 114 · Lever: 31 · Ashby: 23 (cou
 | Astranis | Greenhouse | [Reliability Test Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705626006>) | San Francisco | Winter 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-10-13 |
 | Astranis | Greenhouse | [Reliability Test Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705629006>) | San Francisco | Summer 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-10-13 |
 | Astranis | Greenhouse | [Electrical Reliability Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704782006>) | San Francisco | Winter 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-11-11 |
-| Astranis | Greenhouse | [Electrical Reliability Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704784006>) | San Francisco | Summer 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-22 |
-| Astranis | Greenhouse | [Power Electronics Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4706427006>) | San Francisco | Winter 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-22 |
+| Astranis | Greenhouse | [Electrical Reliability Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704784006>) | San Francisco | Summer 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-23 |
+| Astranis | Greenhouse | [Power Electronics Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4706427006>) | San Francisco | Winter 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-23 |
 | Astranis | Greenhouse | [Power Electronics Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4706425006>) | San Francisco | Summer 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-11-10 |
-| Astranis | Greenhouse | [Avionics Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4706025006>) | San Francisco | Winter 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-22 |
+| Astranis | Greenhouse | [Avionics Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4706025006>) | San Francisco | Winter 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-23 |
 | Astranis | Greenhouse | [Avionics Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4706024006>) | San Francisco | Summer 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-16 |
 | Astranis | Greenhouse | [Propulsion Test Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705640006>) | San Francisco | Summer 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-21 |
-| Astranis | Greenhouse | [Flight Software Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704595006>) | San Francisco | Winter 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-22 |
-| Astranis | Greenhouse | [Flight Software Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704598006>) | San Francisco | Summer 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-22 |
-| Astranis | Greenhouse | [Flight Software Associate (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704714006>) | San Francisco | Winter 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-22 |
-| Astranis | Greenhouse | [Flight Software Associate (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704716006>) | San Francisco | Summer 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-22 |
+| Astranis | Greenhouse | [Flight Software Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704595006>) | San Francisco | Winter 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-23 |
+| Astranis | Greenhouse | [Flight Software Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704598006>) | San Francisco | Summer 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-23 |
+| Astranis | Greenhouse | [Flight Software Associate (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704714006>) | San Francisco | Winter 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-23 |
+| Astranis | Greenhouse | [Flight Software Associate (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704716006>) | San Francisco | Summer 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-23 |
 | Astranis | Greenhouse | [Guidance, Navigation, and Control Associate (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704765006>) | San Francisco | Summer 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-11-04 |
 | Astranis | Greenhouse | [Guidance, Navigation, and Control Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705172006>) | San Francisco | Summer 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-11-04 |
-| Astranis | Greenhouse | [Hardware Test Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4707012006>) | San Francisco | Winter 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-22 |
-| Astranis | Greenhouse | [Assembly, Integration, and Test Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704759006>) | San Francisco | Winter 2027 / internship | 2026-09-21 | 2026-10-08 | 2026-12-22 |
-| Astranis | Greenhouse | [Assembly, Integration, and Test Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704761006>) | San Francisco | Summer 2027 / internship | 2026-09-21 | 2026-10-08 | 2026-12-22 |
-| Astranis | Greenhouse | [Harness Manufacturing Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705255006>) | San Francisco | Summer 2027 / internship | 2026-09-18 | 2026-10-08 | 2026-12-22 |
+| Astranis | Greenhouse | [Hardware Test Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4707012006>) | San Francisco | Winter 2027 / internship | 2026-09-22 | 2026-10-08 | 2026-12-23 |
+| Astranis | Greenhouse | [Assembly, Integration, and Test Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704759006>) | San Francisco | Winter 2027 / internship | 2026-09-21 | 2026-10-08 | 2026-12-23 |
+| Astranis | Greenhouse | [Assembly, Integration, and Test Intern (Summer 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704761006>) | San Francisco | Summer 2027 / internship | 2026-09-21 | 2026-10-08 | 2026-12-23 |
 
 Pages: [1](review.md) · [2](review-2.md) · 3 · [4](review-4.md)
 
