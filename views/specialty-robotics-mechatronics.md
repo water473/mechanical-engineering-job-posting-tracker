@@ -2,9 +2,9 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-25 05:42 EST** · **76** matching opportunities
+Updated **2026-12-25 13:46 EST** · **80** matching opportunities
 
-ATS in this view: Workday: 35 · Greenhouse: 20 · Lever: 15 · Ashby: 6 (counts across all pages).
+ATS in this view: Workday: 39 · Greenhouse: 20 · Lever: 15 · Ashby: 6 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ ATS in this view: Workday: 35 · Greenhouse: 20 · Lever: 15 · Ashby: 6 (counts
 | Johnson Controls | Workday | [Air Cooled Chiller Engineering Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Air-Cooled-Chiller-Engineering-Intern_WD30287314>) | PA New Freedom | Summer 2027 / internship | — | 2026-12-16 | 2026-12-24 |
 | Rockwell Automation | Workday | [Student Employee: Manufacturing Engineering](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Student-Employee--Manufacturing-Engineering_R26-9447-1>) | United States of America East Setauket | Term unknown / internship | — | 2026-12-16 | 2026-12-24 |
 | Figure AI | Greenhouse | [Systems Integration Engineer Intern \[Winter 2027\]](<https://job-boards.greenhouse.io/figureai/jobs/4736285006>) | San Jose, CA | Winter 2027 / internship | 2026-12-14 | 2026-12-15 | 2026-12-25 |
+| Oshkosh Corporation | Workday | [Digital Manufacturing Intern - Summer](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Oshkosh-Wisconsin-United-States/Digital-Manufacturing-Intern---Summer_R52493-1>) | US-WI-Oshkosh-Oshkosh Data Center | Summer / internship | — | 2026-12-12 | 2026-12-25 |
 | Hermeus | Lever | [Avionics Manufacturing Engineering Intern - Spring 2027](<https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246>) | Atlanta, GA | Spring 2027 / internship | — | 2026-12-11 | 2026-12-25 |
 | Boston Dynamics | Workday | [Platform Mechanical Engineer Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Platform-Mechanical-Engineer-Intern_R3497>) | Waltham Office (POST) | Term unknown / internship | — | 2026-12-09 | 2026-12-24 |
 | Boston Dynamics | Workday | [Supplier Development Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Co-Op_R3496>) | Waltham Office (POST) | Term unknown / internship, co-op | — | 2026-12-09 | 2026-12-24 |
@@ -24,7 +25,7 @@ ATS in this view: Workday: 35 · Greenhouse: 20 · Lever: 15 · Ashby: 6 (counts
 | Boston Dynamics | Workday | [Compute Electrical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2026-12-24 |
 | Boston Dynamics | Workday | [Mechanical Engineer Co-op, Atlas Hardware- Head](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Mechanical-Engineer-Co-op--Atlas-Hardware--Head_R3489>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2026-12-24 |
 | Boston Dynamics | Workday | [Platform Electrical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2026-12-24 |
-| Bloom Energy | Workday | [Controls Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25650>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-06 | 2026-12-23 |
+| Bloom Energy | Workday | [Controls Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25650>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-06 | 2026-12-25 |
 | Johnson Controls | Workday | [Controls Tech Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Charlotte-North-Carolina-United-States-of-America/Controls-Tech-Intern_WD30285952-1>) | USA NC Charlotte Southern | Summer 2027 / internship | — | 2026-12-05 | 2026-12-24 |
 | Aptiv | Workday | [Engineering Intern](<https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/Warren-OH---USA/Engineering-Intern_J000705726>) | USA Warren CSE Tech Ctr | Term unknown / internship | — | 2026-12-04 | 2026-12-24 |
 | Boston Dynamics | Workday | [Actuation Mechanical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Co-Op_R3452>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-04 | 2026-12-24 |
@@ -69,6 +70,8 @@ ATS in this view: Workday: 35 · Greenhouse: 20 · Lever: 15 · Ashby: 6 (counts
 | Aptiv | Workday | [Mechanical Engineering Intern - Tooling](<https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/Warren-OH---USA/Mechanical-Engineering-Intern---Tooling_J000704864>) | USA Warren CSE Tech Ctr | Term unknown / internship | — | 2026-10-08 | 2026-12-24 |
 | Caterpillar | Workday | [2027 Summer Corporate Intern- Manufacturing](<https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Decatur-Illinois/XMLNAME-2027-Summer-Corporate-Intern--Manufacturing_R0000380454>) | Decatur, IL; Sanford, NC; +8 more | Summer 2027 / internship | — | 2026-10-08 | 2026-12-24 |
 | General Motors | Workday | [2027 Co-Op – Manufacturing Controls Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Buffalo-New-York-United-States-of-America/XMLNAME-2027-Co-Op---Manufacturing-Controls-Engineer_JR-202618863>) | Tonawanda 1&5 GPS - Tonawanda 1 GPS | Term unknown / internship, co-op | — | 2026-10-08 | 2026-12-25 |
+| Oshkosh Corporation | Workday | [Advanced Manufacturing Intern](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/McConnellsburg-Pennsylvania-United-States/Advanced-Manufacturing-Intern_R49611>) | US-PA-McConnellsburg | Term unknown / internship | — | 2026-10-08 | 2026-12-25 |
+| Oshkosh Corporation | Workday | [Advanced Manufacturing Intern](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/McConnellsburg-Pennsylvania-United-States/Advanced-Manufacturing-Intern_R49614>) | US-PA-McConnellsburg | Term unknown / internship | — | 2026-10-08 | 2026-12-25 |
 | Anduril | Greenhouse | [2027 Quality & Test Engineer Intern](<https://boards.greenhouse.io/andurilindustries/jobs/5257674007?gh_jid=5257674007>) | Ashville, OH; Costa Mesa, CA; +3 more | Summer 2027 / internship | 2026-10-05 | 2026-10-08 | 2026-12-25 |
 | Anduril | Greenhouse | [Winter 2027 Quality & Test Engineer Co-op](<https://boards.greenhouse.io/andurilindustries/jobs/5257571007?gh_jid=5257571007>) | Ashville, OH; Santa Ana, CA | Winter 2027 / internship, co-op | 2026-10-05 | 2026-10-08 | 2026-12-25 |
 | Anduril | Greenhouse | [2027 Industrial Engineer Intern](<https://boards.greenhouse.io/andurilindustries/jobs/5255593007?gh_jid=5255593007>) | Ashville, OH; Costa Mesa, CA | Summer 2027 / internship | 2026-10-02 | 2026-10-08 | 2026-12-25 |
@@ -82,6 +85,7 @@ ATS in this view: Workday: 35 · Greenhouse: 20 · Lever: 15 · Ashby: 6 (counts
 | Base Power | Ashby | [Manufacturing Controls Engineering Intern](<https://jobs.ashbyhq.com/base-power/6c56e236-888e-423d-9f68-764bd9a4742d>) | Austin, TX | Term unknown / internship | 2026-05-18 † | 2026-10-08 | 2026-12-25 |
 | Figure AI | Greenhouse | [Mechanical Engineer Intern \[Winter 2027\]](<https://job-boards.greenhouse.io/figureai/jobs/4303098006>) | San Jose, CA | Winter 2027 / internship | 2023-11-09 | 2026-10-08 | 2026-12-25 |
 | Flowserve | Workday | [Undergraduate Summer Internship \| May–August](<https://flowserve.wd1.myworkdayjobs.com/en-US/applied/job/Irving-Texas-US/Undergraduate-Summer-Internship---May-August_R-20893>) | Irving, TX; Bethlehem, PA; +7 more | Summer / internship | — | 2026-10-08 | 2026-12-24 |
+| GE Vernova | Workday | [GE Vernova - Schenectady Manufacturing Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Internship---Summer-2027_R5052674-2>) | Schenectady | Summer 2027 / internship | — | 2026-10-08 | 2026-12-25 |
 | Hermeus | Lever | [Mission Systems Engineering Intern - Spring/Summer 2027](<https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d>) | Atlanta, GA; Los Angeles, CA | Spring 2027; Summer 2027 / internship | — | 2026-10-08 | 2026-12-25 |
 | Hermeus | Lever | [Structures/Mechanical Engineering Intern - Spring/Fall 2027](<https://jobs.lever.co/hermeus/60b5d40a-1065-4bd2-8c72-6b2fb69d4761>) | Atlanta, GA | Spring 2027; Fall 2027 / internship | — | 2026-10-08 | 2026-12-25 |
 
