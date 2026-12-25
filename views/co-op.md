@@ -2,9 +2,9 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-24 13:50 EST** · **50** matching opportunities
+Updated **2026-12-24 20:24 EST** · **51** matching opportunities
 
-ATS in this view: Workday: 25 · Greenhouse: 21 · Lever: 4 · Ashby: 0 (counts across all pages).
+ATS in this view: Workday: 26 · Greenhouse: 21 · Lever: 4 · Ashby: 0 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ ATS in this view: Workday: 25 · Greenhouse: 21 · Lever: 4 · Ashby: 0 (counts 
 | SpaceX | Greenhouse | [Summer 2027 Internship/Co-op](<https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002>) | Bastrop, TX; Bloomfield, CT; +11 more | Summer 2027 / internship, co-op | 2026-12-10 | 2026-12-11 | 2026-12-23 |
 | Boston Dynamics | Workday | [Supplier Development Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Co-Op_R3496>) | Waltham Office (POST) | Term unknown / internship, co-op | — | 2026-12-09 | 2026-12-24 |
 | Boston Dynamics | Workday | [Compute Electrical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2026-12-24 |
+| Boston Dynamics | Workday | [Mechanical Engineer Co-op, Atlas Hardware- Head](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Mechanical-Engineer-Co-op--Atlas-Hardware--Head_R3489>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2026-12-24 |
 | Boston Dynamics | Workday | [Platform Electrical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2026-12-24 |
 | Boston Dynamics | Workday | [Actuation Mechanical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Co-Op_R3452>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-04 | 2026-12-24 |
 | Boston Dynamics | Workday | [Electrical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-04 | 2026-12-24 |

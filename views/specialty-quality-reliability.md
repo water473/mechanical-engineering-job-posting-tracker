@@ -2,9 +2,9 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-24 13:50 EST** · **82** matching opportunities
+Updated **2026-12-24 20:24 EST** · **83** matching opportunities
 
-ATS in this view: Workday: 52 · Greenhouse: 20 · Lever: 5 · Ashby: 5 (counts across all pages).
+ATS in this view: Workday: 53 · Greenhouse: 20 · Lever: 5 · Ashby: 5 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ ATS in this view: Workday: 52 · Greenhouse: 20 · Lever: 5 · Ashby: 5 (counts 
 | Bloom Energy | Workday | [Mechanical Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-09 | 2026-12-23 |
 | Boston Dynamics | Workday | [Platform Mechanical Engineer Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Platform-Mechanical-Engineer-Intern_R3497>) | Waltham Office (POST) | Term unknown / internship | — | 2026-12-09 | 2026-12-24 |
 | Boston Dynamics | Workday | [Compute Electrical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2026-12-24 |
+| Boston Dynamics | Workday | [Mechanical Engineer Co-op, Atlas Hardware- Head](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Mechanical-Engineer-Co-op--Atlas-Hardware--Head_R3489>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2026-12-24 |
 | Boston Dynamics | Workday | [Platform Electrical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2026-12-24 |
 | Bloom Energy | Workday | [Controls Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25650>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-06 | 2026-12-23 |
 | Bloom Energy | Workday | [Fuel Cell Stack Reliability Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Fuel-Cell-Stack-Reliability-Intern_JR-25611>) | Office - 4353 North 1st Street | Term unknown / internship | — | 2026-12-06 | 2026-12-23 |

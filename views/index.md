@@ -21,15 +21,15 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [ATS: Greenhouse](platform-greenhouse.md) — 73
 - [ATS: Lever](platform-lever.md) — 26
 - [ATS: Ashby](platform-ashby.md) — 19
-- [Internship](internship.md) — 212
-- [Co-Op](co-op.md) — 50
+- [Internship](internship.md) — 211
+- [Co-Op](co-op.md) — 51
 - [Design / Product](specialty-design-product.md) — 219
-- [Manufacturing / Process](specialty-manufacturing-process.md) — 171
-- [Test / Validation](specialty-test-validation.md) — 67
+- [Manufacturing / Process](specialty-manufacturing-process.md) — 170
+- [Test / Validation](specialty-test-validation.md) — 66
 - [Thermal / Fluids](specialty-thermal-fluids.md) — 42
-- [Structures / Materials](specialty-structures-materials.md) — 143
-- [Robotics / Mechatronics](specialty-robotics-mechatronics.md) — 73
-- [Quality / Reliability](specialty-quality-reliability.md) — 82
+- [Structures / Materials](specialty-structures-materials.md) — 142
+- [Robotics / Mechatronics](specialty-robotics-mechatronics.md) — 74
+- [Quality / Reliability](specialty-quality-reliability.md) — 83
 - [Hvac / Building](specialty-hvac-building.md) — 9
 - [Northeast](region-northeast.md) — 50
 - [Midwest](region-midwest.md) — 34
@@ -68,7 +68,7 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Summer 2027](term-summer-2027.md) — 92
 - [Winter 2027](term-winter-2027.md) — 5
 - [Degree: bachelors](degree-bachelors.md) — 192
-- [Degree: masters](degree-masters.md) — 103
+- [Degree: masters](degree-masters.md) — 104
 - [Degree: phd](degree-phd.md) — 56
 - [Degree: unspecified](degree-unspecified.md) — 48
 - [Anduril](employer-anduril.md) — 16
@@ -76,7 +76,7 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Base Power](employer-base-power.md) — 12
 - [Bloom Energy](employer-bloom-energy.md) — 11
 - [BorgWarner](employer-borgwarner.md) — 7
-- [Boston Dynamics](employer-boston-dynamics.md) — 9
+- [Boston Dynamics](employer-boston-dynamics.md) — 10
 - [Carrier](employer-carrier.md) — 5
 - [Caterpillar](employer-caterpillar.md) — 1
 - [Commonwealth Fusion Systems](employer-commonwealth-fusion-systems.md) — 4
@@ -92,7 +92,7 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Oshkosh Corporation](employer-oshkosh.md) — 22
 - [Polaris](employer-polaris.md) — 1
 - [Rocket Lab](employer-rocket-lab.md) — 17
-- [Rockwell Automation](employer-rockwell-automation.md) — 3
+- [Rockwell Automation](employer-rockwell-automation.md) — 2
 - [RTX](employer-rtx.md) — 12
 - [SharkNinja](employer-sharkninja.md) — 22
 - [Skydio](employer-skydio.md) — 7
@@ -105,14 +105,14 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Aerospace & defense](industry-aerospace-defense.md) — 68
 - [Automotive & mobility](industry-automotive-mobility.md) — 43
 - [Energy & storage](industry-energy-storage.md) — 39
-- [Industrial & HVAC](industry-industrial-hvac.md) — 51
-- [Robotics, consumer & manufacturing](industry-robotics-consumer-manufacturing.md) — 41
+- [Industrial & HVAC](industry-industrial-hvac.md) — 50
+- [Robotics, consumer & manufacturing](industry-robotics-consumer-manufacturing.md) — 42
 - [Explicitly stated housing](housing.md) — 8
 - [Explicitly stated relocation](relocation.md) — 18
 - [Explicitly stated sponsorship](sponsorship.md) — 6
 - [Published compensation](pay.md) — 114
 - [Onsite](workplace-onsite.md) — 50
-- [Hybrid](workplace-hybrid.md) — 19
+- [Hybrid](workplace-hybrid.md) — 18
 - [Graduate-only opportunities](graduate.md) — 19
 - [Early interest and talent pools](early-interest.md) — 0
 - [Unverified and suspected closed](unverified.md) — 25
