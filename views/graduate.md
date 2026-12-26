@@ -2,14 +2,14 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-25 20:15 EST** · **21** matching opportunities
+Updated **2026-12-26 05:11 EST** · **21** matching opportunities
 
 ATS in this view: Workday: 11 · Greenhouse: 2 · Lever: 8 · Ashby: 0 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| General Motors | Workday | [2027 Summer Intern - Research and Development - Connected Experience and Agentic Systems Research](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575>) | GM Global Technical Center - RAB - Research Administration Building | Summer 2027 / internship | — | 2026-12-13 | 2026-12-24 |
-| General Motors | Workday | [2027 Summer Intern - AI Acceleration Engineering](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048>) | GM Global Technical Center - Estes Engineering Center | Summer 2027 / internship | — | 2026-12-05 | 2026-12-24 |
+| General Motors | Workday | [2027 Summer Intern - Research and Development - Connected Experience and Agentic Systems Research](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575>) | GM Global Technical Center - RAB - Research Administration Building | Summer 2027 / internship | — | 2026-12-13 | 2026-12-26 |
+| General Motors | Workday | [2027 Summer Intern - AI Acceleration Engineering](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048>) | GM Global Technical Center - Estes Engineering Center | Summer 2027 / internship | — | 2026-12-05 | 2026-12-26 |
 | Toyota Research Institute | Lever | [Robotics Intern, Tactile Sensing](<https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149>) | Cambridge, MA | Term unknown / internship | — | 2026-12-03 | 2026-12-25 |
 | GE Vernova | Workday | [GE Vernova Advanced Research Fellow Intern - Materials Coating & Modeling - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Materials-Coating---Modeling---Summer-2027_R5059861-2>) | Niskayuna | Summer 2027 / internship | — | 2026-12-02 | 2026-12-25 |
 | Toyota Research Institute | Lever | [Seedling Foundry Intern, Human-Scale Mobility](<https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704>) | Los Altos, CA | Term unknown / internship | — | 2026-12-01 | 2026-12-25 |
