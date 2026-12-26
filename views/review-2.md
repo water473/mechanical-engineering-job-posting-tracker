@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-26 12:42 EST** · **679** matching opportunities
+Updated **2026-12-26 16:57 EST** · **679** matching opportunities
 
 ATS in this view: Workday: 510 · Greenhouse: 115 · Lever: 31 · Ashby: 23 (counts across all pages).
 
@@ -76,7 +76,7 @@ ATS in this view: Workday: 510 · Greenhouse: 115 · Lever: 31 · Ashby: 23 (cou
 | General Motors | Workday | [2027 Summer Intern - Human Interface Design](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Human-Interface-Design_JR-202619285>) | GM Global Technical Center - Design Ctr | Summer 2027 / internship | — | 2026-10-16 | 2026-10-22 |
 | Northrop Grumman | Workday | [2027 Systems Engineering Intern - Aurora CO](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Colorado-Aurora/XMLNAME-2027-Systems-Engineering-Intern---Aurora-CO_R10256237>) | COAU07UNK | Summer 2027 / internship | — | 2026-10-16 | 2026-10-22 |
 | Northrop Grumman | Workday | [2027 Systems Engineering Intern - Colorado Springs CO](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Colorado-Colorado-Springs/XMLNAME-2027-Systems-Engineering-Intern---Colorado-Springs-CO_R10256088>) | COCO05 | Summer 2027 / internship | — | 2026-10-16 | 2026-10-22 |
-| Polaris | Workday | [Transportation Industrial Design Intern](<https://polaris.wd5.myworkdayjobs.com/en-US/PolarisJobs/job/Medina-MN-USA/Transportation-Industrial-Design-Intern_R31551>) | Medina Headquarters | Term unknown / internship | — | 2026-10-16 | 2026-12-25 |
+| Polaris | Workday | [Transportation Industrial Design Intern](<https://polaris.wd5.myworkdayjobs.com/en-US/PolarisJobs/job/Medina-MN-USA/Transportation-Industrial-Design-Intern_R31551>) | Medina Headquarters | Term unknown / internship | — | 2026-10-16 | 2026-12-26 |
 | GE Vernova | Workday | [GE Vernova - Project Engineer Intern - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050023-2>) | Bellevue WA US | Summer 2027 / internship | — | 2026-10-16 | 2026-12-25 |
 | RTX | Workday | [Electrical Engineering Intern (Summer 2027)(Onsite)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/Electrical-Engineering-Intern--Summer-2027--Onsite-_01882705>) | US-MA-MARLBOROUGH-MA1 ~ 1001 Boston Post Rd ~ BLDG 1 | Summer 2027 / internship | 2026-10-23 | 2026-10-16 | 2026-10-28 |
 | RTX | Workday | [Metrology Engineering Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-123--350-Collins-Rd-NE--BLDG-123/Metrology-Engineering-Intern--Summer-2027-_01882625>) | US-IA-CEDAR RAPIDS-123 ~ 350 Collins Rd NE ~ BLDG 123 | Summer 2027 / internship | 2026-10-15 | 2026-10-16 | 2026-10-20 |

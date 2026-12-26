@@ -2,17 +2,13 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-26 12:42 EST** · **16** matching opportunities
+Updated **2026-12-26 16:57 EST** · **12** matching opportunities
 
-ATS in this view: Workday: 15 · Greenhouse: 1 · Lever: 0 · Ashby: 0 (counts across all pages).
+ATS in this view: Workday: 11 · Greenhouse: 1 · Lever: 0 · Ashby: 0 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | GE Vernova | Workday | [GE Vernova Lean Manufacturing Engineering Intern - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Chamblee/GE-Vernova-Lean-Manufacturing-Engineering-Intern---Summer-2027_R5062180-2>) | Chamblee | Summer 2027 / internship | — | 2026-12-25 | 2026-12-25 |
-| Carrier | Workday | [Quality Engineer Intern - Summer](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAT02-Carrier--Collierville-97-South-Byhalia-Road-Collierville-TN-38017-USA/Quality-Engineer-Intern---Summer_30224385>) | CAT02: Carrier -Collierville, TN | Summer / internship | — | 2026-12-24 | 2026-12-24 |
-| GE Vernova | Workday | [GE Vernova - Schenectady Manufacturing Engineering Summer/Fall Co-Op (6-12 months)](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Engineering-Summer-Fall-Co-Op--6-12-months-_R5062511-2>) | Schenectady | Summer; Fall / internship, co-op | — | 2026-12-24 | 2026-12-24 |
-| GE Vernova | Workday | [GE Vernova, Gas Power Field Engineering Intern Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Schenectady/GE-Vernova--Gas-Power-Field-Engineering-Intern-Summer-2027_R5062024-2>) | Schenectady | Summer 2027 / internship | — | 2026-12-24 | 2026-12-24 |
-| Johnson Controls | Workday | [Controls Systems Engineer Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Controls-Systems-Engineer-Intern_WD30288488>) | JCI Advanced Dev & Eng Center | Summer / internship | — | 2026-12-24 | 2026-12-24 |
 | Northrop Grumman | Workday | [2027 Quality Engineering Intern - Rolling Meadows IL](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Quality-Engineering-Intern---Rolling-Meadows-IL_R10264939>) | ILRM03 | Summer 2027 / internship | — | 2026-12-24 | 2026-12-25 |
 | Northrop Grumman | Workday | [2027 Systems Engineering Intern – Charlottesville VA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Systems-Engineering-Intern---Charlottesville-VA_R10265172-1>) | VACV01 | Summer 2027 / internship | — | 2026-12-24 | 2026-12-25 |
 | Bloom Energy | Workday | [Stack Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-23 | 2026-12-25 |
@@ -23,6 +19,6 @@ ATS in this view: Workday: 15 · Greenhouse: 1 · Lever: 0 · Ashby: 0 (counts a
 | General Motors | Workday | [2027 Summer Intern – Manufacturing Weld Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Lake-Orion-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Weld-Engineer_JR-202619474>) | Orion ASSY - Orion ASSY | Summer 2027 / internship | — | 2026-12-22 | 2026-12-26 |
 | Lucid Motors | Greenhouse | [AME Intern - Logistics Engineering](<https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007>) | Phoenix, AZ | Term unknown / internship | 2026-12-21 | 2026-12-21 | 2026-12-26 |
 | General Motors | Workday | [2027 Summer Intern - Manufacturing Controls Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Arlington-Texas-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Controls-Engineer_JR-202618844>) | Arlington ASSY - Arlington ASSY; Bedford, IN | Summer 2027 / internship | — | 2026-12-21 | 2026-12-25 |
-| BD | Workday | [Global Technician - Intern](<https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Global-Technician---Intern_R-563055>) | USA NE - Columbus (East) | Term unknown / internship | — | 2026-12-21 | 2026-12-25 |
+| BD | Workday | [Global Technician - Intern](<https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Global-Technician---Intern_R-563055>) | USA NE - Columbus (East) | Term unknown / internship | — | 2026-12-21 | 2026-12-26 |
 
 Posted = employer date; † = latest publication, potentially a repost. Found = first discovery. Checked = last successful verification. Dates shown in Eastern Time where timestamps are available.
