@@ -16,7 +16,7 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 
 - [All verified opportunities](all.md) — 261
 - [Newest employer posting dates](posted.md) — 261
-- [Discovered in the last seven days](new.md) — 17
+- [Discovered in the last seven days](new.md) — 16
 - [ATS: Workday](platform-workday.md) — 143
 - [ATS: Greenhouse](platform-greenhouse.md) — 73
 - [ATS: Lever](platform-lever.md) — 26
