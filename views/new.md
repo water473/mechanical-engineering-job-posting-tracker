@@ -2,17 +2,19 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-26 16:57 EST** · **12** matching opportunities
+Updated **2026-12-27 00:54 EST** · **14** matching opportunities
 
-ATS in this view: Workday: 11 · Greenhouse: 1 · Lever: 0 · Ashby: 0 (counts across all pages).
+ATS in this view: Workday: 13 · Greenhouse: 1 · Lever: 0 · Ashby: 0 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | GE Vernova | Workday | [GE Vernova Lean Manufacturing Engineering Intern - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Chamblee/GE-Vernova-Lean-Manufacturing-Engineering-Intern---Summer-2027_R5062180-2>) | Chamblee | Summer 2027 / internship | — | 2026-12-25 | 2026-12-25 |
+| Carrier | Workday | [Quality Engineer Intern - Summer](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAT02-Carrier--Collierville-97-South-Byhalia-Road-Collierville-TN-38017-USA/Quality-Engineer-Intern---Summer_30224385>) | CAT02: Carrier -Collierville, TN | Summer / internship | — | 2026-12-24 | 2026-12-27 |
+| Johnson Controls | Workday | [Controls Systems Engineer Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Controls-Systems-Engineer-Intern_WD30288488>) | JCI Advanced Dev & Eng Center | Summer / internship | — | 2026-12-24 | 2026-12-27 |
 | Northrop Grumman | Workday | [2027 Quality Engineering Intern - Rolling Meadows IL](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Quality-Engineering-Intern---Rolling-Meadows-IL_R10264939>) | ILRM03 | Summer 2027 / internship | — | 2026-12-24 | 2026-12-25 |
 | Northrop Grumman | Workday | [2027 Systems Engineering Intern – Charlottesville VA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Systems-Engineering-Intern---Charlottesville-VA_R10265172-1>) | VACV01 | Summer 2027 / internship | — | 2026-12-24 | 2026-12-25 |
-| Bloom Energy | Workday | [Stack Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-23 | 2026-12-25 |
-| Bloom Energy | Workday | [System Test Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945>) | Christy - 44370 Christy Street | Summer / internship | — | 2026-12-22 | 2026-12-25 |
+| Bloom Energy | Workday | [Stack Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-23 | 2026-12-27 |
+| Bloom Energy | Workday | [System Test Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945>) | Christy - 44370 Christy Street | Summer / internship | — | 2026-12-22 | 2026-12-27 |
 | Boston Dynamics | Workday | [Quality Management System Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Quality-Management-System-Intern_R3555>) | Waltham Office (POST) | Term unknown / internship | — | 2026-12-22 | 2026-12-25 |
 | General Motors | Workday | [2027 Summer Intern – Manufacturing Metallurgist](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Toledo-Ohio-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Metallurgist_JR-202619481>) | Toledo GPS - Toledo GPS | Summer 2027 / internship | — | 2026-12-22 | 2026-12-25 |
 | General Motors | Workday | [2027 Summer Intern – Manufacturing Tool and Die](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Kansas-City-Kansas-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Tool-and-Die_JR-202619470>) | Fairfax ASSY, STPG - Fairfax ASSY, STPG | Summer 2027 / internship | — | 2026-12-22 | 2026-12-26 |
