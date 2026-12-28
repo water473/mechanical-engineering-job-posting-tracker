@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-27 14:50 EST** · **679** matching opportunities
+Updated **2026-12-27 20:16 EST** · **679** matching opportunities
 
 ATS in this view: Workday: 510 · Greenhouse: 115 · Lever: 31 · Ashby: 23 (counts across all pages).
 
@@ -55,7 +55,7 @@ ATS in this view: Workday: 510 · Greenhouse: 115 · Lever: 31 · Ashby: 23 (cou
 | Trane Technologies | Workday | [Trane Technical Co-op Student](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Carrollton-Texas/Trane-Technical-Co-op-Student_JR-19877>) | Carrollton TX 1617 Hutton Dr | Term unknown / co-op | — | 2026-12-05 | 2026-12-06 |
 | RTX | Workday | [Electrical Engineering Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Electrical-Engineering-Intern--Summer-2027-_01892756>) | US-CA-EL SEGUNDO-E01 ~ 2000 E El Segundo Blvd ~ BLDG E01 | Summer 2027 / internship | 2026-12-02 | 2026-12-04 | 2026-12-04 |
 | RTX | Workday | [Systems Engineering Summer 2027 Intern (Onsite)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-905--2551-Riva-Rd--BLDG-905/Systems-Engineering-Summer-2027-Intern--Onsite-_01892451>) | US-MD-ANNAPOLIS-905 ~ 2551 Riva Rd ~ BLDG 905 | Summer 2027 / internship | 2026-12-02 | 2026-12-04 | 2026-12-04 |
-| Stryker | Workday | [R&D Engineering Intern](<https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Tempe-Arizona/R-D-Engineering-Intern_R572842>) | Arizona, AZ | Term unknown / internship | — | 2026-12-04 | 2026-12-26 |
+| Stryker | Workday | [R&D Engineering Intern](<https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Tempe-Arizona/R-D-Engineering-Intern_R572842>) | Arizona, AZ | Term unknown / internship | — | 2026-12-04 | 2026-12-27 |
 | Toyota Research Institute | Lever | [Automated Driving Advanced Development Intern, ML Research](<https://jobs.lever.co/tri/9c48b236-e6ad-4b97-9380-c675e5432415>) | Los Altos, CA | Term unknown / internship | — | 2026-12-03 | 2026-12-27 |
 | Toyota Research Institute | Lever | [Robotics Intern, Research Transfer and Operations](<https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3>) | Los Altos, CA | Summer / internship | — | 2026-12-03 | 2026-12-27 |
 | GE Vernova | Workday | [GE Vernova Advanced Research Fellow Intern - Power Electronics - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Power-Electronics---Summer-2027_R5059984-2>) | Niskayuna | Summer 2027 / internship | — | 2026-12-02 | 2026-12-16 |
