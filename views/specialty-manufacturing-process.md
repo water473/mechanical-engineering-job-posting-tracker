@@ -2,9 +2,9 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-27 20:16 EST** · **163** matching opportunities
+Updated **2026-12-28 06:43 EST** · **158** matching opportunities
 
-ATS in this view: Workday: 79 · Greenhouse: 53 · Lever: 14 · Ashby: 17 (counts across all pages).
+ATS in this view: Workday: 74 · Greenhouse: 53 · Lever: 14 · Ashby: 17 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -35,9 +35,6 @@ ATS in this view: Workday: 79 · Greenhouse: 53 · Lever: 14 · Ashby: 17 (count
 | Trane Technologies | Workday | [Operational Excellence Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Vidalia-Georgia/Operational-Excellence-Intern_JR-21419>) | Vidalia GA 712 McNatt Rd | Term unknown / internship | — | 2026-12-11 | 2026-12-27 |
 | Bloom Energy | Workday | [Manufacturing Engineer Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Manufacturing-Engineer-Intern_JR-25647>) | Office - 4353 North 1st Street | Term unknown / internship | — | 2026-12-09 | 2026-12-27 |
 | Bloom Energy | Workday | [Mechanical Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-09 | 2026-12-27 |
-| Boston Dynamics | Workday | [Platform Mechanical Engineer Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Platform-Mechanical-Engineer-Intern_R3497>) | Waltham Office (POST) | Term unknown / internship | — | 2026-12-09 | 2026-12-26 |
-| Boston Dynamics | Workday | [Supplier Development Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Co-Op_R3496>) | Waltham Office (POST) | Term unknown / internship, co-op | — | 2026-12-09 | 2026-12-26 |
-| Boston Dynamics | Workday | [Supplier Development Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Intern_R3495>) | Waltham Office (POST) | Term unknown / internship | — | 2026-12-09 | 2026-12-26 |
 | Varda Space Industries | Greenhouse | [Structures Engineering Internship - Spring 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/8227114003?gh_jid=8227114003>) | El Segundo, CA | Spring 2027 / internship | 2026-12-08 | 2026-12-09 | 2026-12-27 |
 | Lucid Motors | Greenhouse | [Intern, Supplier Industrialization Engineer, Summer 2027](<https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007>) | Southfield, MI | Summer 2027 / internship | 2026-12-08 | 2026-12-09 | 2026-12-27 |
 | Base Power | Ashby | [Supplier Industrialization Engineering Intern](<https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9>) | Austin, TX | Term unknown / internship | 2026-12-08 † | 2026-12-08 | 2026-12-27 |
@@ -49,8 +46,6 @@ ATS in this view: Workday: 79 · Greenhouse: 53 · Lever: 14 · Ashby: 17 (count
 | Aptiv | Workday | [Engineering Intern](<https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/Warren-OH---USA/Engineering-Intern_J000705726>) | USA Warren CSE Tech Ctr | Term unknown / internship | — | 2026-12-04 | 2026-12-27 |
 | Bloom Energy | Workday | [Manufacturing Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789>) | Plant 8 - 216 Interchange | Term unknown / internship | — | 2026-12-04 | 2026-12-27 |
 | Bloom Energy | Workday | [Manufacturing Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788>) | Newark, DE | Term unknown / internship | — | 2026-12-04 | 2026-12-27 |
-| Boston Dynamics | Workday | [Actuation Mechanical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Co-Op_R3452>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-04 | 2026-12-26 |
-| Boston Dynamics | Workday | [Manipulation Mechanical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Manipulation-Mechanical-Engineer-Co-Op_R3412>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-04 | 2026-12-26 |
 | Oshkosh Corporation | Workday | [Autonomy Intern - Summer 2027](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/New-Hudson-Michigan-United-States/Autonomy-Intern---Summer-2027_R50320>) | US-MI-New Hudson-Grand River | Summer 2027 / internship | — | 2026-12-04 | 2026-12-27 |
 | Xylem | Workday | [Manufacturing Engineering Intern](<https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Cheektowaga-New-York/Manufacturing-Engineering-Intern_R51809>) | Cheektowaga; Buffalo, NY | Summer / internship | — | 2026-12-04 | 2026-12-26 |
 | Lucid Motors | Greenhouse | [Intern, IT Infrastructure, Summer 2027](<https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007>) | Newark, CA | Summer 2027 / internship | 2026-12-01 | 2026-12-01 | 2026-12-27 |

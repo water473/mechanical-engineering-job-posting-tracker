@@ -2,9 +2,9 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-27 20:16 EST** · **102** matching opportunities
+Updated **2026-12-28 06:43 EST** · **95** matching opportunities
 
-ATS in this view: Workday: 33 · Greenhouse: 40 · Lever: 22 · Ashby: 7 (counts across all pages).
+ATS in this view: Workday: 26 · Greenhouse: 40 · Lever: 22 · Ashby: 7 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19,12 +19,7 @@ ATS in this view: Workday: 33 · Greenhouse: 40 · Lever: 22 · Ashby: 7 (counts
 | Carrier | Workday | [Mechanical Engineering – Co-op](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAV20-ALC---Virginia-4948-Dominion-Boulevard-Glen-Allen-VA-23060-USA/Mechanical-Engineering---Co-op_30223795>) | CAV20: ALC - Virginia, VA | Term unknown / co-op | — | 2026-12-15 | 2026-12-27 |
 | SpaceX | Greenhouse | [Summer 2027 Internship/Co-op](<https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002>) | Bastrop, TX; Bloomfield, CT; +11 more | Summer 2027 / internship, co-op | 2026-12-10 | 2026-12-11 | 2026-12-27 |
 | Hermeus | Lever | [Avionics Manufacturing Engineering Intern - Spring 2027](<https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246>) | Atlanta, GA | Spring 2027 / internship | — | 2026-12-11 | 2026-12-27 |
-| Boston Dynamics | Workday | [Supplier Development Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Co-Op_R3496>) | Waltham Office (POST) | Term unknown / internship, co-op | — | 2026-12-09 | 2026-12-26 |
-| Boston Dynamics | Workday | [Supplier Development Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Intern_R3495>) | Waltham Office (POST) | Term unknown / internship | — | 2026-12-09 | 2026-12-26 |
 | Varda Space Industries | Greenhouse | [Structures Engineering Internship - Spring 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/8227114003?gh_jid=8227114003>) | El Segundo, CA | Spring 2027 / internship | 2026-12-08 | 2026-12-09 | 2026-12-27 |
-| Boston Dynamics | Workday | [Compute Electrical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2026-12-26 |
-| Boston Dynamics | Workday | [Mechanical Engineer Co-op, Atlas Hardware- Head](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Mechanical-Engineer-Co-op--Atlas-Hardware--Head_R3489>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2026-12-26 |
-| Boston Dynamics | Workday | [Platform Electrical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2026-12-26 |
 | Varda Space Industries | Greenhouse | [Supply Chain Internship - Summer 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/8222826003?gh_jid=8222826003>) | El Segundo, CA | Summer 2027 / internship | 2026-12-07 | 2026-12-07 | 2026-12-27 |
 | Bloom Energy | Workday | [Controls Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25650>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-06 | 2026-12-27 |
 | Bloom Energy | Workday | [Fuel Cell Stack Reliability Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Fuel-Cell-Stack-Reliability-Intern_JR-25611>) | Office - 4353 North 1st Street | Term unknown / internship | — | 2026-12-06 | 2026-12-27 |
@@ -33,8 +28,6 @@ ATS in this view: Workday: 33 · Greenhouse: 40 · Lever: 22 · Ashby: 7 (counts
 | Johnson Controls | Workday | [Controls Tech Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Charlotte-North-Carolina-United-States-of-America/Controls-Tech-Intern_WD30285952-1>) | USA NC Charlotte Southern | Summer 2027 / internship | — | 2026-12-05 | 2026-12-27 |
 | Bloom Energy | Workday | [Manufacturing Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789>) | Plant 8 - 216 Interchange | Term unknown / internship | — | 2026-12-04 | 2026-12-27 |
 | Bloom Energy | Workday | [Manufacturing Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788>) | Newark, DE | Term unknown / internship | — | 2026-12-04 | 2026-12-27 |
-| Boston Dynamics | Workday | [Actuation Mechanical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Co-Op_R3452>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-04 | 2026-12-26 |
-| Boston Dynamics | Workday | [Electrical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-04 | 2026-12-26 |
 | Xylem | Workday | [Manufacturing Engineering Intern](<https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Cheektowaga-New-York/Manufacturing-Engineering-Intern_R51809>) | Cheektowaga; Buffalo, NY | Summer / internship | — | 2026-12-04 | 2026-12-26 |
 | Bloom Energy | Workday | [Manufacturing Industrial Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Newark-Delaware/Manufacturing-Industrial-Engineering-Intern_JR-25783>) | Plant 6 - BMCD | Term unknown / internship | — | 2026-12-01 | 2026-12-27 |
 | Toyota Research Institute | Lever | [Robotics Intern, Mobile Manipulation](<https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72>) | Los Altos, CA | Term unknown / internship | — | 2026-12-01 | 2026-12-27 |

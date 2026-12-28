@@ -2,9 +2,9 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-27 20:16 EST** · **50** matching opportunities
+Updated **2026-12-28 06:43 EST** · **48** matching opportunities
 
-ATS in this view: Workday: 28 · Greenhouse: 12 · Lever: 2 · Ashby: 8 (counts across all pages).
+ATS in this view: Workday: 26 · Greenhouse: 12 · Lever: 2 · Ashby: 8 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19,8 +19,6 @@ ATS in this view: Workday: 28 · Greenhouse: 12 · Lever: 2 · Ashby: 8 (counts 
 | Base Power | Ashby | [Supplier Industrialization Engineering Intern](<https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9>) | Austin, TX | Term unknown / internship | 2026-12-08 † | 2026-12-08 | 2026-12-27 |
 | Stanley Black & Decker | Workday | [Engineering Intern, Materials – Summer 2027](<https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Engineering-Intern--CAE-and-Materials---Summer-2027_REQ-1000052586>) | Towson MD USA - 701 E Joppa Rd Bg 100-300 | Summer 2027 / internship | — | 2026-12-06 | 2026-12-27 |
 | Johnson Controls | Workday | [Controls Tech Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Charlotte-North-Carolina-United-States-of-America/Controls-Tech-Intern_WD30285952-1>) | USA NC Charlotte Southern | Summer 2027 / internship | — | 2026-12-05 | 2026-12-27 |
-| Boston Dynamics | Workday | [Actuation Mechanical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Co-Op_R3452>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-04 | 2026-12-26 |
-| Boston Dynamics | Workday | [Manipulation Mechanical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Manipulation-Mechanical-Engineer-Co-Op_R3412>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-04 | 2026-12-26 |
 | Trane Technologies | Workday | [Manufacturing Engineering Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529>) | Grand Rapids MI 5784 Kraft Av | Term unknown / internship | — | 2026-11-27 | 2026-12-27 |
 | Oshkosh Corporation | Workday | [Motorsports Internship (Summer 2027)](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/New-Hudson-Michigan-United-States/Intern_R52308>) | US-MI-New Hudson-Smith | Summer 2027 / internship | — | 2026-11-25 | 2026-12-27 |
 | Trane Technologies | Workday | [Acoustic Engineer (Intern)](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/La-Crosse-Wisconsin/Acoustic-Engineer--Intern-_JR-19717>) | La Crosse WI 2213 S 20th 12 | Term unknown / internship | — | 2026-11-20 | 2026-12-27 |

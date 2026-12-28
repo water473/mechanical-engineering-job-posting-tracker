@@ -6,45 +6,45 @@ These are preset views. Combine arbitrary filters with the local CLI. Unknown fi
 
 | ATS | Verified opportunities |
 | --- | --- |
-| [Workday](platform-workday.md) | 113 |
+| [Workday](platform-workday.md) | 92 |
 | [Greenhouse](platform-greenhouse.md) | 73 |
 | [Lever](platform-lever.md) | 26 |
 | [Ashby](platform-ashby.md) | 19 |
-| **Total** | **231** |
+| **Total** | **210** |
 
 ATS = applicant tracking system. Select a platform above to browse its verified opportunities. Counts cover the full list.
 
-- [All verified opportunities](all.md) — 231
-- [Newest employer posting dates](posted.md) — 231
+- [All verified opportunities](all.md) — 210
+- [Newest employer posting dates](posted.md) — 210
 - [Discovered in the last seven days](new.md) — 10
-- [ATS: Workday](platform-workday.md) — 113
+- [ATS: Workday](platform-workday.md) — 92
 - [ATS: Greenhouse](platform-greenhouse.md) — 73
 - [ATS: Lever](platform-lever.md) — 26
 - [ATS: Ashby](platform-ashby.md) — 19
-- [Internship](internship.md) — 203
-- [Co-Op](co-op.md) — 47
-- [Design / Product](specialty-design-product.md) — 209
-- [Manufacturing / Process](specialty-manufacturing-process.md) — 163
-- [Test / Validation](specialty-test-validation.md) — 65
-- [Thermal / Fluids](specialty-thermal-fluids.md) — 42
-- [Structures / Materials](specialty-structures-materials.md) — 135
-- [Robotics / Mechatronics](specialty-robotics-mechatronics.md) — 71
-- [Quality / Reliability](specialty-quality-reliability.md) — 78
+- [Internship](internship.md) — 188
+- [Co-Op](co-op.md) — 33
+- [Design / Product](specialty-design-product.md) — 188
+- [Manufacturing / Process](specialty-manufacturing-process.md) — 158
+- [Test / Validation](specialty-test-validation.md) — 52
+- [Thermal / Fluids](specialty-thermal-fluids.md) — 38
+- [Structures / Materials](specialty-structures-materials.md) — 118
+- [Robotics / Mechatronics](specialty-robotics-mechatronics.md) — 62
+- [Quality / Reliability](specialty-quality-reliability.md) — 71
 - [Hvac / Building](specialty-hvac-building.md) — 9
-- [Northeast](region-northeast.md) — 50
-- [Midwest](region-midwest.md) — 34
-- [South](region-south.md) — 46
-- [West](region-west.md) — 67
+- [Northeast](region-northeast.md) — 49
+- [Midwest](region-midwest.md) — 27
+- [South](region-south.md) — 43
+- [West](region-west.md) — 66
 - [State: AZ](state-az.md) — 5
 - [State: CA](state-ca.md) — 58
-- [State: CO](state-co.md) — 4
-- [State: CT](state-ct.md) — 4
+- [State: CO](state-co.md) — 3
+- [State: CT](state-ct.md) — 3
 - [State: DE](state-de.md) — 1
-- [State: FL](state-fl.md) — 7
+- [State: FL](state-fl.md) — 5
 - [State: GA](state-ga.md) — 8
-- [State: IA](state-ia.md) — 9
+- [State: IA](state-ia.md) — 2
 - [State: IL](state-il.md) — 2
-- [State: IN](state-in.md) — 8
+- [State: IN](state-in.md) — 6
 - [State: MA](state-ma.md) — 34
 - [State: MD](state-md.md) — 6
 - [State: MI](state-mi.md) — 6
@@ -58,26 +58,25 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [State: RI](state-ri.md) — 1
 - [State: SC](state-sc.md) — 4
 - [State: TN](state-tn.md) — 3
-- [State: TX](state-tx.md) — 16
+- [State: TX](state-tx.md) — 15
 - [State: UT](state-ut.md) — 2
 - [State: VA](state-va.md) — 5
 - [State: WA](state-wa.md) — 5
 - [State: WI](state-wi.md) — 4
-- [Fall 2027](term-fall-2027.md) — 13
-- [Spring 2027](term-spring-2027.md) — 27
-- [Summer 2027](term-summer-2027.md) — 85
+- [Fall 2027](term-fall-2027.md) — 8
+- [Spring 2027](term-spring-2027.md) — 26
+- [Summer 2027](term-summer-2027.md) — 79
 - [Winter 2027](term-winter-2027.md) — 5
-- [Degree: bachelors](degree-bachelors.md) — 179
-- [Degree: masters](degree-masters.md) — 100
+- [Degree: bachelors](degree-bachelors.md) — 160
+- [Degree: masters](degree-masters.md) — 92
 - [Degree: phd](degree-phd.md) — 56
-- [Degree: unspecified](degree-unspecified.md) — 50
+- [Degree: unspecified](degree-unspecified.md) — 48
 - [Anduril](employer-anduril.md) — 16
 - [Aptiv](employer-aptiv.md) — 2
 - [Base Power](employer-base-power.md) — 12
 - [BD](employer-bd.md) — 2
 - [Bloom Energy](employer-bloom-energy.md) — 11
 - [BorgWarner](employer-borgwarner.md) — 7
-- [Boston Dynamics](employer-boston-dynamics.md) — 9
 - [Carrier](employer-carrier.md) — 5
 - [Caterpillar](employer-caterpillar.md) — 1
 - [Commonwealth Fusion Systems](employer-commonwealth-fusion-systems.md) — 4
@@ -92,7 +91,6 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Polaris](employer-polaris.md) — 1
 - [Rocket Lab](employer-rocket-lab.md) — 17
 - [Rockwell Automation](employer-rockwell-automation.md) — 5
-- [RTX](employer-rtx.md) — 12
 - [SharkNinja](employer-sharkninja.md) — 22
 - [Skydio](employer-skydio.md) — 7
 - [SpaceX](employer-spacex.md) — 3
@@ -102,20 +100,20 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Varda Space Industries](employer-varda-space.md) — 6
 - [Xylem](employer-xylem.md) — 1
 - [Zoox](employer-zoox.md) — 4
-- [Aerospace & defense](industry-aerospace-defense.md) — 66
+- [Aerospace & defense](industry-aerospace-defense.md) — 54
 - [Automotive & mobility](industry-automotive-mobility.md) — 41
 - [Energy & storage](industry-energy-storage.md) — 27
 - [Industrial & HVAC](industry-industrial-hvac.md) — 54
 - [Medical devices](industry-medical-devices.md) — 2
-- [Robotics, consumer & manufacturing](industry-robotics-consumer-manufacturing.md) — 41
+- [Robotics, consumer & manufacturing](industry-robotics-consumer-manufacturing.md) — 32
 - [Explicitly stated housing](housing.md) — 8
 - [Explicitly stated relocation](relocation.md) — 5
 - [Explicitly stated sponsorship](sponsorship.md) — 6
-- [Published compensation](pay.md) — 102
+- [Published compensation](pay.md) — 95
 - [Onsite](workplace-onsite.md) — 54
 - [Hybrid](workplace-hybrid.md) — 19
 - [Graduate-only opportunities](graduate.md) — 17
 - [Early interest and talent pools](early-interest.md) — 0
-- [Unverified and suspected closed](unverified.md) — 34
+- [Unverified and suspected closed](unverified.md) — 55
 - [Closed opportunities](closed.md) — 736
 - [Candidates requiring review](review.md) — 679
