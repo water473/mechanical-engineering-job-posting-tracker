@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-28 17:35 EST** · **679** matching opportunities
+Updated **2026-12-29 02:17 EST** · **679** matching opportunities
 
 ATS in this view: Workday: 510 · Greenhouse: 115 · Lever: 31 · Ashby: 23 (counts across all pages).
 
@@ -17,7 +17,7 @@ ATS in this view: Workday: 510 · Greenhouse: 115 · Lever: 31 · Ashby: 23 (cou
 | Astranis | Greenhouse | [Propulsion Manufacturing Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4705649006>) | San Francisco | Winter 2027 / internship | 2026-09-18 | 2026-10-08 | 2026-12-16 |
 | Astranis | Greenhouse | [Network Planning Sales Engineer Intern (Winter 2027)](<https://job-boards.greenhouse.io/astranis/jobs/4704276006>) | San Francisco, CA | Winter 2027 / internship | 2026-09-18 | 2026-10-08 | 2026-12-28 |
 | Base Power | Ashby | [Hardware Sourcing Intern](<https://jobs.ashbyhq.com/base-power/7ba325d9-4256-4567-83a4-8dd9c72a0d10>) | Austin, TX | Term unknown / internship | 2026-09-18 † | 2026-10-08 | 2026-12-28 |
-| Rocket Lab | Greenhouse | [R&D Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7996576003>) | Albuquerque, NM | Summer 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-12-28 |
+| Rocket Lab | Greenhouse | [R&D Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7996576003>) | Albuquerque, NM | Summer 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-12-29 |
 | Rocket Lab | Greenhouse | [R&D Engineering Intern Spring 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7996578003>) | Albuquerque, NM | Spring 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-11-22 |
 | Rocket Lab | Greenhouse | [Optical Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7992102003>) | Tucson, AZ | Summer 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-11-16 |
 | Rocket Lab | Greenhouse | [Electrical Engineering Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/7998598003>) | Pasadena, CA | Summer 2027 / internship | 2026-09-17 | 2026-10-08 | 2026-12-28 |
