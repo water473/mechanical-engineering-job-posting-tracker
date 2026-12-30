@@ -2,9 +2,9 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-29 18:44 EST** · **741** matching opportunities
+Updated **2026-12-30 01:41 EST** · **744** matching opportunities
 
-ATS in this view: Workday: 651 · Greenhouse: 66 · Lever: 19 · Ashby: 5 (counts across all pages).
+ATS in this view: Workday: 653 · Greenhouse: 67 · Lever: 19 · Ashby: 5 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -28,6 +28,7 @@ ATS in this view: Workday: 651 · Greenhouse: 66 · Lever: 19 · Ashby: 5 (count
 | Northrop Grumman | Workday | [2027 Supplier Quality Engineering Intern - San Diego CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Supplier-Quality-Engineering-Intern---San-Diego-CA_R10263613>) | CASD02GC | Summer 2027 / internship | — | 2026-12-12 | 2026-12-12 |
 | Insulet | Workday | [Co-op, Supplier Quality Engineering](<https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/Acton-Massachusetts/Co-op--Supplier-Quality-Engineering_REQ-2026-19298>) | US - Massachusetts (Acton - Office) | Term unknown / co-op | — | 2026-12-11 | 2026-12-14 |
 | Trane Technologies | Workday | [Quality Engineering Co-op Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Pueblo-Colorado/Quality-Engineering-Co-op-Intern_JR-21442>) | Pueblo CO 101 William White | Term unknown / internship, co-op | — | 2026-12-11 | 2026-12-15 |
+| Boston Dynamics | Workday | [Platform Mechanical Engineer Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Platform-Mechanical-Engineer-Intern_R3497>) | Waltham Office (POST) | Term unknown / internship | — | 2026-12-09 | 2026-12-26 |
 | Boston Dynamics | Workday | [Supplier Quality Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Quality-Intern_R3494>) | Waltham Office (POST) | Term unknown / internship | — | 2026-12-09 | 2026-12-19 |
 | BD | Workday | [Electrical Mechanical Technician Intern](<https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Broken-Bow/Electrical-Mechanical-Technician-Intern_R-562242>) | USA NE - Broken Bow | Term unknown / internship | — | 2026-12-08 | 2026-12-10 |
 | Johnson Controls | Workday | [Digital Engineering Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512>) | JCI Advanced Dev & Eng Center | Summer / internship | — | 2026-12-05 | 2026-12-19 |
@@ -37,6 +38,7 @@ ATS in this view: Workday: 651 · Greenhouse: 66 · Lever: 19 · Ashby: 5 (count
 | RTX | Workday | [Mechanical Engineering Intern (Summer 2027) (Onsite)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS3--1847-W-Main-Rd--NIMITZ-WEST-BLDG/Mechanical-Engineering-Intern--Summer-2027---Onsite-_01892549>) | US-RI-PORTSMOUTH-PS3 ~ 1847 W Main Rd ~ NIMITZ WEST BLDG | Summer 2027 / internship | 2026-12-02 | 2026-12-04 | 2026-12-15 |
 | RTX | Workday | [Manufacturing Electrical Engineering Co-Op (Spring/Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-109--400-Collins-Rd-NE--BLDG-109/Manufacturing-Electrical-Engineering-Co-Op--Spring-Summer-2027-_01871448>) | US-IA-CEDAR RAPIDS-109 ~ 400 Collins Rd NE ~ BLDG 109 | Spring 2027; Summer 2027 / co-op | 2026-12-01 | 2026-12-04 | 2026-12-08 |
 | Boston Dynamics | Workday | [Actuation Mechanical Engineer Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Intern_R3446>) | Waltham Office (POST) | Term unknown / internship | — | 2026-12-04 | 2026-12-08 |
+| Boston Dynamics | Workday | [Manipulation Mechanical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Manipulation-Mechanical-Engineer-Co-Op_R3412>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-04 | 2026-12-26 |
 | Northrop Grumman | Workday | [2027 Spring Mechanical Design Engineer Co-op - Sunnyvale CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Spring-Mechanical-Design-Engineer-Co-op---Sunnyvale-CA_R10262255-1>) | CASU21 | Spring 2027 / internship, co-op | — | 2026-12-04 | 2026-12-05 |
 | Northrop Grumman | Workday | [2027 Test Engineering Intern - Promontory UT](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Utah-Corinne/XMLNAME-2027-Test-Engineering-Intern---Promontory-UT_R10263029>) | UTCO11 | Summer 2027 / internship | — | 2026-12-04 | 2026-12-05 |
 | GE Vernova | Workday | [GE Vernova Nuclear - Manufacturing Intern (Summer 2027)](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Wilmington-NC-USA/GE-Vernova-Nuclear---Manufacturing-Intern--Summer-2027-_R5060062-2>) | Wilmington NC USA | Summer 2027 / internship | — | 2026-12-02 | 2026-12-04 |
@@ -206,8 +208,6 @@ ATS in this view: Workday: 651 · Greenhouse: 66 · Lever: 19 · Ashby: 5 (count
 | Commonwealth Fusion Systems | Lever | [Intern - R&D Test Engineer - Spring or Summer 2027](<https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05>) | Devens, MA | Spring; Summer 2027 / internship | — | 2026-10-30 | 2026-12-22 |
 | General Motors | Workday | [2027 Summer Intern - Research & Development - Energy and Propulsion Controls](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research---Development---Energy-and-Propulsion-Controls_JR-202622207>) | GM Global Technical Center - RAB - Research Administration Building | Summer 2027 / internship | — | 2026-10-30 | 2026-11-28 |
 | General Motors | Workday | [2027 Summer Intern - Research and Development - Aftertreatment Catalysis](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Aftertreatment-Catalysis_JR-202622721>) | GM Global Technical Center - RAB - Research Administration Building | Summer 2027 / internship | — | 2026-10-30 | 2026-11-28 |
-| General Motors | Workday | [2027 Summer Intern - Research and Development - Energy and Propulsion Systems Architecture](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Energy-and-Propulsion-Systems-Architecture_JR-202622231>) | GM Global Technical Center - RAB - Research Administration Building | Summer 2027 / internship | — | 2026-10-30 | 2026-11-28 |
-| RTX | Workday | [Electrical Engineering for Manufacturing Co-Op (Summer/Fall 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-BELLEVUE-186--1500-State-St--STATE/Electrical-Engineering-for-Manufacturing-Co-Op--Summer-Fall-2027-_01876821>) | US-IA-BELLEVUE-186 ~ 1500 State St ~ STATE | Summer 2027; Fall 2027 / internship, co-op | 2026-10-29 | 2026-10-30 | 2026-10-30 |
 
 Pages: 1 · [2](closed-2.md) · [3](closed-3.md) · [4](closed-4.md)
 

@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-29 18:44 EST** · **679** matching opportunities
+Updated **2026-12-30 01:41 EST** · **679** matching opportunities
 
 ATS in this view: Workday: 510 · Greenhouse: 115 · Lever: 31 · Ashby: 23 (counts across all pages).
 
@@ -111,7 +111,7 @@ ATS in this view: Workday: 510 · Greenhouse: 115 · Lever: 31 · Ashby: 23 (cou
 | Bose | Workday | [Embedded Audio ML Engineer Co-op](<https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Engineer-Co-op_R28719>) | US, MA | Term unknown / co-op | — | 2026-10-13 | 2026-11-16 |
 | Northrop Grumman | Workday | [2027 Intern Vehicle Engineering](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Utah-Clearfield/XMLNAME-2027-Intern-Vehicle-Engineering_R10255699>) | UTCL01 | Summer 2027 / internship | — | 2026-10-13 | 2026-10-15 |
 | Northrop Grumman | Workday | [2027 Systems Engineer Intern - Chantilly VA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027-Software-Engineer-Intern---Chantilly-VA_R10255633>) | VACH06 | Summer 2027 / internship | — | 2026-10-13 | 2026-11-26 |
-| Oshkosh Corporation | Workday | [Welder - Technical Student - Tuition Reimbursement Program](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/McConnellsburg-Pennsylvania-United-States/Welder---Technical-Student---Tuition-Reimbursement-Program_R51097>) | US-PA-McConnellsburg | Term unknown / internship | — | 2026-10-13 | 2026-12-27 |
+| Oshkosh Corporation | Workday | [Welder - Technical Student - Tuition Reimbursement Program](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/McConnellsburg-Pennsylvania-United-States/Welder---Technical-Student---Tuition-Reimbursement-Program_R51097>) | US-PA-McConnellsburg | Term unknown / internship | — | 2026-10-13 | 2026-12-30 |
 | Figure AI | Greenhouse | [Deployment Engineering Intern](<https://job-boards.greenhouse.io/figureai/jobs/4721113006>) | San Jose, CA | Winter 2027 / internship | 2026-10-12 | 2026-10-12 | 2026-11-26 |
 | Caterpillar | Workday | [2027 Part-Time Intern - Engineering](<https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Pontiac-Illinois/XMLNAME-2027-Part-Time-Intern---Engineering_R0000399906>) | Pontiac, IL | Spring; Summer 2027 / internship | — | 2026-10-12 | 2026-11-15 |
 | General Motors | Workday | [2027 Summer Intern - Research and Development - Connected Vehicle Systems](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Vehicle-Systems_JR-202621747>) | GM Global Technical Center - RAB - Research Administration Building | Summer 2027 / internship | — | 2026-10-12 | 2026-11-28 |
