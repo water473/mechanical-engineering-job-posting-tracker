@@ -2,14 +2,14 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-30 01:41 EST** · **36** matching opportunities
+Updated **2026-12-30 14:56 EST** · **36** matching opportunities
 
 ATS in this view: Workday: 5 · Greenhouse: 0 · Lever: 16 · Ashby: 15 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Commonwealth Fusion Systems | Lever | [Intern - Microwave Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77>) | Devens, MA | Summer 2027 / internship | — | 2026-12-29 | 2026-12-29 |
-| BD | Workday | [Global Technician - Intern](<https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Global-Technician---Intern_R-563055>) | USA NE - Columbus (East) | Term unknown / internship | — | 2026-12-21 | 2026-12-29 |
+| Commonwealth Fusion Systems | Lever | [Intern - Microwave Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77>) | Devens, MA | Summer 2027 / internship | — | 2026-12-29 | 2026-12-30 |
+| BD | Workday | [Global Technician - Intern](<https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Global-Technician---Intern_R-563055>) | USA NE - Columbus (East) | Term unknown / internship | — | 2026-12-21 | 2026-12-30 |
 | Rockwell Automation | Workday | [Student Employee: Manufacturing Engineering](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Student-Employee--Manufacturing-Engineering_R26-9447-1>) | United States of America East Setauket | Term unknown / internship | — | 2026-12-16 | 2026-12-29 |
 | Base Power | Ashby | [Electrical Engineering Intern](<https://jobs.ashbyhq.com/base-power/5b89ac7c-732a-460a-bf28-ed729ee057af>) | San Carlos, CA | Term unknown / internship | 2026-12-11 † | 2026-12-11 | 2026-12-29 |
 | Base Power | Ashby | [Hardware Engineering Intern](<https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4>) | San Carlos, CA | Term unknown / internship | 2026-12-11 † | 2026-12-11 | 2026-12-29 |

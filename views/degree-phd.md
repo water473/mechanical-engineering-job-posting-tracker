@@ -2,13 +2,14 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-30 01:41 EST** · **51** matching opportunities
+Updated **2026-12-30 14:56 EST** · **52** matching opportunities
 
-ATS in this view: Workday: 7 · Greenhouse: 21 · Lever: 22 · Ashby: 1 (counts across all pages).
+ATS in this view: Workday: 7 · Greenhouse: 22 · Lever: 22 · Ashby: 1 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Commonwealth Fusion Systems | Lever | [Intern - Microwave Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77>) | Devens, MA | Summer 2027 / internship | — | 2026-12-29 | 2026-12-29 |
+| Rocket Lab | Greenhouse | [Spacecraft Operations Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/8246878003>) | Littleton, CO | Summer 2027 / internship | 2026-12-30 | 2026-12-30 | 2026-12-30 |
+| Commonwealth Fusion Systems | Lever | [Intern - Microwave Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77>) | Devens, MA | Summer 2027 / internship | — | 2026-12-29 | 2026-12-30 |
 | Bloom Energy | Workday | [Stack Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-23 | 2026-12-29 |
 | Skydio | Ashby | [Camera Systems Engineering Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52>) | San Mateo, CA | Summer 2027 / internship | 2026-12-14 † | 2026-12-15 | 2026-12-29 |
 | Hermeus | Lever | [Avionics Manufacturing Engineering Intern - Summer 2027](<https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246>) | Atlanta, GA | Summer 2027 / internship | — | 2026-12-11 | 2026-12-30 |
@@ -24,7 +25,7 @@ ATS in this view: Workday: 7 · Greenhouse: 21 · Lever: 22 · Ashby: 1 (counts 
 | Commonwealth Fusion Systems | Lever | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](<https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0>) | Devens, MA | Spring 2027 / internship | — | 2026-11-20 | 2026-12-29 |
 | Zoox | Lever | [Systems & Safety Engineering Intern \[Summer 2027\]](<https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f>) | Foster City, CA | Summer 2027 / internship, co-op | — | 2026-11-12 | 2026-12-29 |
 | SharkNinja | Greenhouse | [Spring 2027: Control Systems & Algorithms Co-op (January to June)](<https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721611006>) | Needham, MA | Spring 2027 / co-op | 2026-11-11 | 2026-11-11 | 2026-12-29 |
-| Bose | Workday | [Agentic AI Engineering Co-op – Active Noise Cancellation \| Fall 2027](<https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Agentic-AI-Engineering-Co-op---Active-Noise-Cancellation---Fall-2027_R29391>) | US, MA | Fall 2027 / co-op | — | 2026-11-11 | 2026-12-29 |
+| Bose | Workday | [Agentic AI Engineering Co-op – Active Noise Cancellation \| Fall 2027](<https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Agentic-AI-Engineering-Co-op---Active-Noise-Cancellation---Fall-2027_R29391>) | US, MA | Fall 2027 / co-op | — | 2026-11-11 | 2026-12-30 |
 | Toyota Research Institute | Lever | [Future Product Innovation Research Intern, Human-AI Computational Design](<https://jobs.lever.co/tri/ad346610-e4a6-4cd2-a357-11d731b136a2>) | Los Altos, CA | Term unknown / internship | — | 2026-11-11 | 2026-12-29 |
 | Zoox | Lever | [Hardware Engineer Intern, Vehicle Development \[Summer 2027\]](<https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62>) | Foster City, CA | Summer 2027 / internship, co-op | — | 2026-11-05 | 2026-12-29 |
 | Toyota Research Institute | Lever | [Robotics Intern, Manipulation](<https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd>) | Los Altos, CA | Term unknown / internship | — | 2026-11-04 | 2026-12-29 |

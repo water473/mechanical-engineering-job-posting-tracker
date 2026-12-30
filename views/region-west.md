@@ -2,12 +2,13 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-30 01:41 EST** · **66** matching opportunities
+Updated **2026-12-30 14:56 EST** · **68** matching opportunities
 
-ATS in this view: Workday: 2 · Greenhouse: 42 · Lever: 13 · Ashby: 9 (counts across all pages).
+ATS in this view: Workday: 3 · Greenhouse: 43 · Lever: 13 · Ashby: 9 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Rocket Lab | Greenhouse | [Spacecraft Operations Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/8246878003>) | Littleton, CO | Summer 2027 / internship | 2026-12-30 | 2026-12-30 | 2026-12-30 |
 | Lucid Motors | Greenhouse | [AME Intern - Logistics Engineering](<https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007>) | Phoenix, AZ | Term unknown / internship | 2026-12-21 | 2026-12-21 | 2026-12-29 |
 | Lucid Motors | Greenhouse | [AME Intern - Vehicle ExT](<https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007>) | Phoenix, AZ | Term unknown / internship | 2026-12-18 | 2026-12-18 | 2026-12-29 |
 | Lucid Motors | Greenhouse | [AME Intern - Tech Developmnent](<https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007>) | Phoenix, AZ | Term unknown / internship | 2026-12-18 | 2026-12-18 | 2026-12-29 |
@@ -42,6 +43,7 @@ ATS in this view: Workday: 2 · Greenhouse: 42 · Lever: 13 · Ashby: 9 (counts 
 | Skydio | Ashby | [Process Engineering Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b>) | Hayward, CA | Summer 2027 / internship | 2026-10-14 † | 2026-10-14 | 2026-12-29 |
 | Anduril | Greenhouse | [2027 Flight Test Engineer Intern](<https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007>) | Costa Mesa, CA | Summer 2027 / internship | 2026-10-14 | 2026-10-14 | 2026-12-29 |
 | Anduril | Greenhouse | [2027 Product Designer Intern](<https://boards.greenhouse.io/andurilindustries/jobs/5265097007?gh_jid=5265097007>) | Costa Mesa, CA | Summer 2027 / internship | 2026-10-13 | 2026-10-13 | 2026-12-29 |
+| RTX | Workday | [2027 Network Engineering Intern](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CO-COLORADO-SPRINGS-9970-CUST--9970-Federal-Dr--FEDERAL-External-Site/XMLNAME-2027-Network-Engineering-Intern_01877666>) | US-CO-COLORADO SPRINGS-9970-CUST ~ 9970 Federal Dr ~ FEDERAL (Exter… | Summer / internship | 2026-09-25 | 2026-10-08 | 2026-12-30 |
 | Oshkosh Corporation | Workday | [Engineer Intern - Controls (Summer 2027)](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Roy-Utah-United-States/Engineer-Intern---Controls--Summer-2027-_R49914>) | US-UT-Roy-APS/Jetway Office | Summer 2027 / internship | — | 2026-10-08 | 2026-12-30 |
 | Anduril | Greenhouse | [2027 Reliability Engineer Intern](<https://boards.greenhouse.io/andurilindustries/jobs/5257682007?gh_jid=5257682007>) | Costa Mesa, CA | Summer 2027 / internship | 2026-10-05 | 2026-10-08 | 2026-12-29 |
 | Anduril | Greenhouse | [2027 Quality & Test Engineer Intern](<https://boards.greenhouse.io/andurilindustries/jobs/5257674007?gh_jid=5257674007>) | Ashville, OH; Costa Mesa, CA; +3 more | Summer 2027 / internship | 2026-10-05 | 2026-10-08 | 2026-12-29 |
