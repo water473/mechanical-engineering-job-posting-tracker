@@ -2,19 +2,20 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-30 14:56 EST** · **69** matching opportunities
+Updated **2026-12-30 18:41 EST** · **71** matching opportunities
 
-ATS in this view: Workday: 39 · Greenhouse: 20 · Lever: 5 · Ashby: 5 (counts across all pages).
+ATS in this view: Workday: 41 · Greenhouse: 20 · Lever: 5 · Ashby: 5 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Boston Dynamics | Workday | [Manufacturing Test Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Manufacturing-Test-Engineer-Co-Op_R3562>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-30 | 2026-12-30 |
+| Carrier | Workday | [Quality Engineer Intern - Summer](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAT02-Carrier--Collierville-97-South-Byhalia-Road-Collierville-TN-38017-USA/Quality-Engineer-Intern---Summer_30224385>) | CAT02: Carrier -Collierville, TN | Summer / internship | — | 2026-12-24 | 2026-12-30 |
 | Bloom Energy | Workday | [Stack Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866>) | Office - 4353 North 1st Street | Summer / internship | — | 2026-12-23 | 2026-12-29 |
 | Bloom Energy | Workday | [System Test Engineering Intern](<https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945>) | Christy - 44370 Christy Street | Summer / internship | — | 2026-12-22 | 2026-12-29 |
 | BD | Workday | [Global Technician - Intern](<https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Global-Technician---Intern_R-563055>) | USA NE - Columbus (East) | Term unknown / internship | — | 2026-12-21 | 2026-12-30 |
 | Lucid Motors | Greenhouse | [AME Intern - Tech Developmnent](<https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007>) | Phoenix, AZ | Term unknown / internship | 2026-12-18 | 2026-12-18 | 2026-12-29 |
 | Lucid Motors | Greenhouse | [AME Intern - Powertrain](<https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007>) | Phoenix, AZ | Term unknown / internship | 2026-12-18 | 2026-12-18 | 2026-12-29 |
-| Rockwell Automation | Workday | [Student Employee: Manufacturing Engineering](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Student-Employee--Manufacturing-Engineering_R26-9447-1>) | United States of America East Setauket | Term unknown / internship | — | 2026-12-16 | 2026-12-29 |
+| Rockwell Automation | Workday | [Student Employee: Manufacturing Engineering](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Student-Employee--Manufacturing-Engineering_R26-9447-1>) | United States of America East Setauket | Term unknown / internship | — | 2026-12-16 | 2026-12-30 |
 | Figure AI | Greenhouse | [Systems Integration Engineer Intern \[Winter 2027\]](<https://job-boards.greenhouse.io/figureai/jobs/4736285006>) | San Jose, CA | Winter 2027 / internship | 2026-12-14 | 2026-12-15 | 2026-12-29 |
 | Trane Technologies | Workday | [Intern - Operations](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Vidalia-Georgia/Intern---Operations_JR-21418>) | Vidalia GA 712 McNatt Rd | Term unknown / internship | — | 2026-12-11 | 2026-12-29 |
 | Trane Technologies | Workday | [Operational Excellence Intern](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Vidalia-Georgia/Operational-Excellence-Intern_JR-21419>) | Vidalia GA 712 McNatt Rd | Term unknown / internship | — | 2026-12-11 | 2026-12-29 |
@@ -50,6 +51,7 @@ ATS in this view: Workday: 39 · Greenhouse: 20 · Lever: 5 · Ashby: 5 (counts 
 | Oshkosh Corporation | Workday | [Digital Manufacturing Intern](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Spartanburg-South-Carolina-United-States/Digital-Manufacturing-Intern_R51065>) | US-SC-Spartanburg | Winter; Summer / internship | — | 2026-10-22 | 2026-12-30 |
 | Oshkosh Corporation | Workday | [Manufacturing Engineering Intern](<https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Spartanburg-South-Carolina-United-States/Manufacturing-Engineering-Intern_R51334>) | US-SC-Spartanburg | Term unknown / internship | — | 2026-10-22 | 2026-12-30 |
 | Trane Technologies | Workday | [Quality Engineering Co-op](<https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/La-Crosse-Wisconsin/Quality-Engineering-Co-op_JR-9382>) | La Crosse WI 2411 East 04 | Term unknown / co-op | — | 2026-10-20 | 2026-12-29 |
+| Carrier | Workday | [Quality Engineering Intern - Summer](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAN01-Carrier-Syracuse-6304-Carrier-Parkway-East-Syracuse-NY-13057-USA/Quality-Engineering-Intern---Summer_30220256-1>) | CAN01: Carrier-Syracuse, NY | Summer / internship | — | 2026-10-19 | 2026-12-30 |
 | Skydio | Ashby | [Process Engineering Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b>) | Hayward, CA | Summer 2027 / internship | 2026-10-14 † | 2026-10-14 | 2026-12-29 |
 | RTX | Workday | [Intern: Quality Engineering (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern--Quality-Engineering--Summer-2027-_01868898>) | US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC | Summer 2027 / internship | 2026-12-10 | 2026-10-14 | 2026-12-30 |
 | Aptiv | Workday | [Quality Engineering Intern](<https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/Troy-MI---USA/Quality-Engineering-Intern_J000702994>) | USA Troy Offices | Term unknown / internship | — | 2026-10-08 | 2026-12-30 |

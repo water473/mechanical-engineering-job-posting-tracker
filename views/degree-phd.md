@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-30 14:56 EST** · **52** matching opportunities
+Updated **2026-12-30 18:41 EST** · **52** matching opportunities
 
 ATS in this view: Workday: 7 · Greenhouse: 22 · Lever: 22 · Ashby: 1 (counts across all pages).
 
@@ -20,7 +20,7 @@ ATS in this view: Workday: 7 · Greenhouse: 22 · Lever: 22 · Ashby: 1 (counts 
 | Toyota Research Institute | Lever | [Robotics Intern, Tactile Sensing](<https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149>) | Cambridge, MA | Term unknown / internship | — | 2026-12-03 | 2026-12-29 |
 | Lucid Motors | Greenhouse | [Intern, IT Infrastructure, Summer 2027](<https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007>) | Newark, CA | Summer 2027 / internship | 2026-12-01 | 2026-12-01 | 2026-12-29 |
 | Toyota Research Institute | Lever | [Seedling Foundry Intern, Human-Scale Mobility](<https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704>) | Los Altos, CA | Term unknown / internship | — | 2026-12-01 | 2026-12-29 |
-| Rockwell Automation | Workday | [Intern, Mechatronics & Electromagnetics](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Intern--Mechatronics---Electromagnetics_R26-8372-2>) | United States of America Mequon | Term unknown / internship | — | 2026-11-24 | 2026-12-29 |
+| Rockwell Automation | Workday | [Intern, Mechatronics & Electromagnetics](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Intern--Mechatronics---Electromagnetics_R26-8372-2>) | United States of America Mequon | Term unknown / internship | — | 2026-11-24 | 2026-12-30 |
 | Commonwealth Fusion Systems | Lever | [Intern - Electrical Engineer - Spring 2027](<https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747>) | Devens, MA | Spring 2027 / internship | — | 2026-11-20 | 2026-12-29 |
 | Commonwealth Fusion Systems | Lever | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](<https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0>) | Devens, MA | Spring 2027 / internship | — | 2026-11-20 | 2026-12-29 |
 | Zoox | Lever | [Systems & Safety Engineering Intern \[Summer 2027\]](<https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f>) | Foster City, CA | Summer 2027 / internship, co-op | — | 2026-11-12 | 2026-12-29 |

@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-30 14:56 EST** · **679** matching opportunities
+Updated **2026-12-30 18:41 EST** · **679** matching opportunities
 
 ATS in this view: Workday: 510 · Greenhouse: 115 · Lever: 31 · Ashby: 23 (counts across all pages).
 
@@ -202,7 +202,7 @@ ATS in this view: Workday: 510 · Greenhouse: 115 · Lever: 31 · Ashby: 23 (cou
 | Toyota Research Institute | Lever | [Robotics Intern, Human-Machine Interaction Research](<https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047>) | Los Altos, CA | Summer / internship | — | 2026-10-29 | 2026-12-29 |
 | Toyota Research Institute | Lever | [Robotics Intern, Human-Machine Interaction Research](<https://jobs.lever.co/tri/dcc68e06-e6a6-4cb5-b0a9-282ab9c16dc8>) | Los Altos, CA | Term unknown / internship | — | 2026-10-29 | 2026-12-29 |
 | Base Power | Ashby | [Power Systems Engineering Intern](<https://jobs.ashbyhq.com/base-power/8397f115-7806-4911-a12b-6231852c3443>) | Austin, TX | Term unknown / internship | 2026-10-29 † | 2026-10-29 | 2026-12-29 |
-| Carrier | Workday | [Lab Assistant Engineering - Co-Op](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAI19-UTEC-Huntington-111-East-Wayne-Street-Fort-Wayne-IN-46802-USA/Lab-Assistant-Engineering---Co-Op_30220677>) | CAI19: UTEC-Huntington, IN | Term unknown / co-op | — | 2026-10-29 | 2026-12-27 |
+| Carrier | Workday | [Lab Assistant Engineering - Co-Op](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAI19-UTEC-Huntington-111-East-Wayne-Street-Fort-Wayne-IN-46802-USA/Lab-Assistant-Engineering---Co-Op_30220677>) | CAI19: UTEC-Huntington, IN | Term unknown / co-op | — | 2026-10-29 | 2026-12-30 |
 | Johnson Controls | Workday | [Controls Tech Intern](<https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Columbia-South-Carolina-United-States-of-America/Controls-Tech-Intern_WD30283265-1>) | Columbia SC Branch | Term unknown / internship | — | 2026-10-29 | 2026-12-05 |
 | Toyota Research Institute | Lever | [Human Interactive Driving Research Intern, Learning-Based Control for Safe Autonomous Driving](<https://jobs.lever.co/tri/e67d9f3e-f731-4f66-ab87-bdc45fe45d88>) | Los Altos, CA | Term unknown / internship | — | 2026-10-29 | 2026-12-29 |
 | RTX | Workday | [Electrical Engineering Intern (Summer 2027)](<https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Electrical-Engineering-Intern--Summer-2027-_01883292>) | US-CA-EL SEGUNDO-E01 ~ 2000 E El Segundo Blvd ~ BLDG E01 | Summer 2027 / internship | 2026-12-01 | 2026-10-28 | 2026-12-04 |
