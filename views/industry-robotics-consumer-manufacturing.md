@@ -2,13 +2,13 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-31 01:37 EST** · **39** matching opportunities
+Updated **2026-12-31 12:16 EST** · **39** matching opportunities
 
 ATS in this view: Workday: 9 · Greenhouse: 23 · Lever: 0 · Ashby: 7 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Boston Dynamics | Workday | [Manufacturing Test Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Manufacturing-Test-Engineer-Co-Op_R3562>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-30 | 2026-12-30 |
+| Boston Dynamics | Workday | [Manufacturing Test Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Manufacturing-Test-Engineer-Co-Op_R3562>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-30 | 2026-12-31 |
 | Boston Dynamics | Workday | [Quality Management System Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Quality-Management-System-Intern_R3555>) | Waltham Office (POST) | Term unknown / internship | — | 2026-12-22 | 2026-12-30 |
 | Skydio | Ashby | [Camera Systems Engineering Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52>) | San Mateo, CA | Summer 2027 / internship | 2026-12-14 † | 2026-12-15 | 2026-12-31 |
 | Figure AI | Greenhouse | [Systems Integration Engineer Intern \[Winter 2027\]](<https://job-boards.greenhouse.io/figureai/jobs/4736285006>) | San Jose, CA | Winter 2027 / internship | 2026-12-14 | 2026-12-15 | 2026-12-31 |
