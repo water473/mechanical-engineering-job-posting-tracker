@@ -2,13 +2,13 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-31 12:16 EST** · **53** matching opportunities
+Updated **2026-12-31 18:40 EST** · **53** matching opportunities
 
 ATS in this view: Workday: 22 · Greenhouse: 0 · Lever: 16 · Ashby: 15 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Commonwealth Fusion Systems | Lever | [Intern - Microwave Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77>) | Devens, MA | Summer 2027 / internship | — | 2026-12-29 | 2026-12-30 |
+| Commonwealth Fusion Systems | Lever | [Intern - Microwave Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77>) | Devens, MA | Summer 2027 / internship | — | 2026-12-29 | 2026-12-31 |
 | Carrier | Workday | [Quality Engineer Intern - Summer](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAT02-Carrier--Collierville-97-South-Byhalia-Road-Collierville-TN-38017-USA/Quality-Engineer-Intern---Summer_30224385>) | CAT02: Carrier -Collierville, TN | Summer / internship | — | 2026-12-24 | 2026-12-30 |
 | General Motors | Workday | [2027 Summer Intern – Manufacturing Metallurgist](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Toledo-Ohio-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Metallurgist_JR-202619481>) | Toledo GPS - Toledo GPS | Summer 2027 / internship | — | 2026-12-22 | 2026-12-31 |
 | General Motors | Workday | [2027 Summer Intern – Manufacturing Tool and Die](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Kansas-City-Kansas-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Tool-and-Die_JR-202619470>) | Fairfax ASSY, STPG - Fairfax ASSY, STPG | Summer 2027 / internship | — | 2026-12-22 | 2026-12-31 |

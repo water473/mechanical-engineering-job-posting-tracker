@@ -2,9 +2,9 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-31 12:16 EST** · **246** matching opportunities
+Updated **2026-12-31 18:40 EST** · **244** matching opportunities
 
-ATS in this view: Workday: 129 · Greenhouse: 72 · Lever: 26 · Ashby: 19 (counts across all pages).
+ATS in this view: Workday: 129 · Greenhouse: 70 · Lever: 26 · Ashby: 19 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12,9 +12,9 @@ ATS in this view: Workday: 129 · Greenhouse: 72 · Lever: 26 · Ashby: 19 (coun
 | GE Vernova | Workday | [GE Vernova Steam Service Engineering Co-Op - Summer/Fall 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-Op---Summer-Fall-2027_R5063056-1>) | Richmond USA | Summer 2027; Fall 2027 / co-op | — | 2026-12-31 | 2026-12-31 |
 | GE Vernova | Workday | [GE Vernova Steam Service Engineering Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Internship---Summer-2027_R5063058-2>) | Richmond USA | Summer 2027 / internship | — | 2026-12-31 | 2026-12-31 |
 | Rocket Lab | Greenhouse | [Spacecraft Operations Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/8246867003>) | Long Beach, CA | Summer 2027 / internship | 2026-12-30 | 2026-12-31 | 2026-12-31 |
-| Rocket Lab | Greenhouse | [Spacecraft Operations Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/8246878003>) | Littleton, CO | Summer 2027 / internship | 2026-12-30 | 2026-12-30 | 2026-12-30 |
+| Rocket Lab | Greenhouse | [Spacecraft Operations Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/8246878003>) | Littleton, CO | Summer 2027 / internship | 2026-12-30 | 2026-12-30 | 2026-12-31 |
 | Boston Dynamics | Workday | [Manufacturing Test Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Manufacturing-Test-Engineer-Co-Op_R3562>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-30 | 2026-12-31 |
-| Commonwealth Fusion Systems | Lever | [Intern - Microwave Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77>) | Devens, MA | Summer 2027 / internship | — | 2026-12-29 | 2026-12-30 |
+| Commonwealth Fusion Systems | Lever | [Intern - Microwave Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77>) | Devens, MA | Summer 2027 / internship | — | 2026-12-29 | 2026-12-31 |
 | Flowserve | Workday | [Manufacturing Engineering Intern](<https://flowserve.wd1.myworkdayjobs.com/en-US/applied/job/Hastings-Nebraska-US/Manufacturing-Engineering-Intern_R-22590>) | Hastings, NE | Term unknown / internship | — | 2026-12-29 | 2026-12-31 |
 | GE Vernova | Workday | [GE Vernova Lean Manufacturing Engineering Intern - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Chamblee/GE-Vernova-Lean-Manufacturing-Engineering-Intern---Summer-2027_R5062180-2>) | Chamblee | Summer 2027 / internship | — | 2026-12-25 | 2026-12-31 |
 | Carrier | Workday | [Quality Engineer Intern - Summer](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAT02-Carrier--Collierville-97-South-Byhalia-Road-Collierville-TN-38017-USA/Quality-Engineer-Intern---Summer_30224385>) | CAT02: Carrier -Collierville, TN | Summer / internship | — | 2026-12-24 | 2026-12-30 |

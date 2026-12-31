@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2026-12-31 12:16 EST** · **38** matching opportunities
+Updated **2026-12-31 18:40 EST** · **38** matching opportunities
 
 ATS in this view: Workday: 22 · Greenhouse: 0 · Lever: 4 · Ashby: 12 (counts across all pages).
 
@@ -11,7 +11,7 @@ ATS in this view: Workday: 22 · Greenhouse: 0 · Lever: 4 · Ashby: 12 (counts 
 | GE Vernova | Workday | [Field Engineering Intern 2027-2](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Remote/Field-Engineering-Intern-2027-2_R5061109-2>) | Remote | Term unknown / internship | — | 2026-12-31 | 2026-12-31 |
 | GE Vernova | Workday | [GE Vernova Steam Service Engineering Co-Op - Summer/Fall 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-Op---Summer-Fall-2027_R5063056-1>) | Richmond USA | Summer 2027; Fall 2027 / co-op | — | 2026-12-31 | 2026-12-31 |
 | GE Vernova | Workday | [GE Vernova Steam Service Engineering Internship - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Internship---Summer-2027_R5063058-2>) | Richmond USA | Summer 2027 / internship | — | 2026-12-31 | 2026-12-31 |
-| Commonwealth Fusion Systems | Lever | [Intern - Microwave Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77>) | Devens, MA | Summer 2027 / internship | — | 2026-12-29 | 2026-12-30 |
+| Commonwealth Fusion Systems | Lever | [Intern - Microwave Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77>) | Devens, MA | Summer 2027 / internship | — | 2026-12-29 | 2026-12-31 |
 | GE Vernova | Workday | [GE Vernova Lean Manufacturing Engineering Intern - Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Chamblee/GE-Vernova-Lean-Manufacturing-Engineering-Intern---Summer-2027_R5062180-2>) | Chamblee | Summer 2027 / internship | — | 2026-12-25 | 2026-12-31 |
 | GE Vernova | Workday | [GE Vernova - Schenectady Manufacturing Engineering Summer/Fall Co-Op (6-12 months)](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Engineering-Summer-Fall-Co-Op--6-12-months-_R5062511-2>) | Schenectady | Summer; Fall / internship, co-op | — | 2026-12-24 | 2026-12-31 |
 | GE Vernova | Workday | [GE Vernova, Gas Power Field Engineering Intern Summer 2027](<https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Schenectady/GE-Vernova--Gas-Power-Field-Engineering-Intern-Summer-2027_R5062024-2>) | Schenectady | Summer 2027 / internship | — | 2026-12-24 | 2026-12-31 |

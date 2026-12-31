@@ -7,36 +7,36 @@ These are preset views. Combine arbitrary filters with the local CLI. Unknown fi
 | ATS | Verified opportunities |
 | --- | --- |
 | [Workday](platform-workday.md) | 129 |
-| [Greenhouse](platform-greenhouse.md) | 72 |
+| [Greenhouse](platform-greenhouse.md) | 70 |
 | [Lever](platform-lever.md) | 26 |
 | [Ashby](platform-ashby.md) | 19 |
-| **Total** | **246** |
+| **Total** | **244** |
 
 ATS = applicant tracking system. Select a platform above to browse its verified opportunities. Counts cover the full list.
 
-- [All verified opportunities](all.md) — 246
-- [Newest employer posting dates](posted.md) — 246
-- [Discovered in the last seven days](new.md) — 12
+- [All verified opportunities](all.md) — 244
+- [Newest employer posting dates](posted.md) — 244
+- [Discovered in the last seven days](new.md) — 9
 - [ATS: Workday](platform-workday.md) — 129
-- [ATS: Greenhouse](platform-greenhouse.md) — 72
+- [ATS: Greenhouse](platform-greenhouse.md) — 70
 - [ATS: Lever](platform-lever.md) — 26
 - [ATS: Ashby](platform-ashby.md) — 19
-- [Internship](internship.md) — 217
+- [Internship](internship.md) — 215
 - [Co-Op](co-op.md) — 49
-- [Design / Product](specialty-design-product.md) — 224
-- [Manufacturing / Process](specialty-manufacturing-process.md) — 172
+- [Design / Product](specialty-design-product.md) — 222
+- [Manufacturing / Process](specialty-manufacturing-process.md) — 170
 - [Test / Validation](specialty-test-validation.md) — 65
-- [Thermal / Fluids](specialty-thermal-fluids.md) — 37
-- [Structures / Materials](specialty-structures-materials.md) — 146
+- [Thermal / Fluids](specialty-thermal-fluids.md) — 36
+- [Structures / Materials](specialty-structures-materials.md) — 145
 - [Robotics / Mechatronics](specialty-robotics-mechatronics.md) — 74
 - [Quality / Reliability](specialty-quality-reliability.md) — 74
 - [Hvac / Building](specialty-hvac-building.md) — 7
 - [Northeast](region-northeast.md) — 49
 - [Midwest](region-midwest.md) — 37
 - [South](region-south.md) — 44
-- [West](region-west.md) — 69
+- [West](region-west.md) — 67
 - [State: AZ](state-az.md) — 5
-- [State: CA](state-ca.md) — 59
+- [State: CA](state-ca.md) — 57
 - [State: CO](state-co.md) — 5
 - [State: CT](state-ct.md) — 6
 - [State: FL](state-fl.md) — 8
@@ -64,12 +64,12 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [State: WA](state-wa.md) — 5
 - [State: WI](state-wi.md) — 4
 - [Fall 2027](term-fall-2027.md) — 15
-- [Spring 2027](term-spring-2027.md) — 20
-- [Summer 2027](term-summer-2027.md) — 105
+- [Spring 2027](term-spring-2027.md) — 19
+- [Summer 2027](term-summer-2027.md) — 104
 - [Winter 2027](term-winter-2027.md) — 5
-- [Degree: bachelors](degree-bachelors.md) — 200
-- [Degree: masters](degree-masters.md) — 104
-- [Degree: phd](degree-phd.md) — 56
+- [Degree: bachelors](degree-bachelors.md) — 198
+- [Degree: masters](degree-masters.md) — 103
+- [Degree: phd](degree-phd.md) — 55
 - [Degree: unspecified](degree-unspecified.md) — 47
 - [Anduril](employer-anduril.md) — 16
 - [Aptiv](employer-aptiv.md) — 4
@@ -91,7 +91,7 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Lucid Motors](employer-lucid-motors.md) — 6
 - [Oshkosh Corporation](employer-oshkosh.md) — 21
 - [Polaris](employer-polaris.md) — 1
-- [Rocket Lab](employer-rocket-lab.md) — 18
+- [Rocket Lab](employer-rocket-lab.md) — 16
 - [Rockwell Automation](employer-rockwell-automation.md) — 5
 - [RTX](employer-rtx.md) — 16
 - [SharkNinja](employer-sharkninja.md) — 20
@@ -103,7 +103,7 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Varda Space Industries](employer-varda-space.md) — 6
 - [Xylem](employer-xylem.md) — 1
 - [Zoox](employer-zoox.md) — 4
-- [Aerospace & defense](industry-aerospace-defense.md) — 71
+- [Aerospace & defense](industry-aerospace-defense.md) — 69
 - [Automotive & mobility](industry-automotive-mobility.md) — 43
 - [Energy & storage](industry-energy-storage.md) — 38
 - [Industrial & HVAC](industry-industrial-hvac.md) — 54
@@ -112,11 +112,11 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Explicitly stated housing](housing.md) — 8
 - [Explicitly stated relocation](relocation.md) — 26
 - [Explicitly stated sponsorship](sponsorship.md) — 6
-- [Published compensation](pay.md) — 112
+- [Published compensation](pay.md) — 110
 - [Onsite](workplace-onsite.md) — 53
 - [Hybrid](workplace-hybrid.md) — 19
 - [Graduate-only opportunities](graduate.md) — 21
 - [Early interest and talent pools](early-interest.md) — 0
-- [Unverified and suspected closed](unverified.md) — 13
+- [Unverified and suspected closed](unverified.md) — 15
 - [Closed opportunities](closed.md) — 746
 - [Candidates requiring review](review.md) — 679
