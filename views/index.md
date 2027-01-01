@@ -117,6 +117,6 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Hybrid](workplace-hybrid.md) — 19
 - [Graduate-only opportunities](graduate.md) — 21
 - [Early interest and talent pools](early-interest.md) — 0
-- [Unverified and suspected closed](unverified.md) — 15
-- [Closed opportunities](closed.md) — 746
+- [Unverified and suspected closed](unverified.md) — 13
+- [Closed opportunities](closed.md) — 748
 - [Candidates requiring review](review.md) — 679
