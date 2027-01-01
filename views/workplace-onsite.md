@@ -2,13 +2,13 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2027-01-01 12:31 EST** · **51** matching opportunities
+Updated **2027-01-01 18:47 EST** · **49** matching opportunities
 
-ATS in this view: Workday: 20 · Greenhouse: 0 · Lever: 16 · Ashby: 15 (counts across all pages).
+ATS in this view: Workday: 18 · Greenhouse: 0 · Lever: 16 · Ashby: 15 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Commonwealth Fusion Systems | Lever | [Intern - Microwave Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77>) | Devens, MA | Summer 2027 / internship | — | 2026-12-29 | 2026-12-31 |
+| Commonwealth Fusion Systems | Lever | [Intern - Microwave Engineer - Summer 2027](<https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77>) | Devens, MA | Summer 2027 / internship | — | 2026-12-29 | 2027-01-01 |
 | Carrier | Workday | [Quality Engineer Intern - Summer](<https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAT02-Carrier--Collierville-97-South-Byhalia-Road-Collierville-TN-38017-USA/Quality-Engineer-Intern---Summer_30224385>) | CAT02: Carrier -Collierville, TN | Summer / internship | — | 2026-12-24 | 2027-01-01 |
 | General Motors | Workday | [2027 Summer Intern – Manufacturing Metallurgist](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Toledo-Ohio-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Metallurgist_JR-202619481>) | Toledo GPS - Toledo GPS | Summer 2027 / internship | — | 2026-12-22 | 2027-01-01 |
 | General Motors | Workday | [2027 Summer Intern – Manufacturing Tool and Die](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Kansas-City-Kansas-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Tool-and-Die_JR-202619470>) | Fairfax ASSY, STPG - Fairfax ASSY, STPG | Summer 2027 / internship | — | 2026-12-22 | 2027-01-01 |
@@ -23,7 +23,6 @@ ATS in this view: Workday: 20 · Greenhouse: 0 · Lever: 16 · Ashby: 15 (counts
 | Hermeus | Lever | [Avionics Manufacturing Engineering Intern - Summer 2027](<https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246>) | Atlanta, GA | Summer 2027 / internship | — | 2026-12-11 | 2027-01-01 |
 | Base Power | Ashby | [Supplier Industrialization Engineering Intern](<https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9>) | Austin, TX | Term unknown / internship | 2026-12-08 † | 2026-12-08 | 2027-01-01 |
 | Xylem | Workday | [Manufacturing Engineering Intern](<https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Cheektowaga-New-York/Manufacturing-Engineering-Intern_R51809>) | Cheektowaga; Buffalo, NY | Summer / internship | — | 2026-12-04 | 2027-01-01 |
-| Rockwell Automation | Workday | [Intern, Mechanical Design Engineer](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671-1>) | United States of America East Setauket | Term unknown / internship | — | 2026-11-30 | 2026-12-30 |
 | Commonwealth Fusion Systems | Lever | [Intern - Electrical Engineer - Spring 2027](<https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747>) | Devens, MA | Spring 2027 / internship | — | 2026-11-20 | 2027-01-01 |
 | Commonwealth Fusion Systems | Lever | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](<https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0>) | Devens, MA | Spring 2027 / internship | — | 2026-11-20 | 2027-01-01 |
 | General Motors | Workday | [2027 Manufacturing Intern - University of Buffalo](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Lockport-New-York-United-States-of-America/XMLNAME-2027-Manufacturing-Intern---University-of-Buffalo_JR-202623880-1>) | Lockport COMP - Lockport COMP | Term unknown / internship | — | 2026-11-20 | 2027-01-01 |
@@ -31,7 +30,6 @@ ATS in this view: Workday: 20 · Greenhouse: 0 · Lever: 16 · Ashby: 15 (counts
 | Base Power | Ashby | [Manufacturing Test Engineering Intern](<https://jobs.ashbyhq.com/base-power/0594dd17-1291-4802-90fb-14e0d775d2d6>) | Austin, TX | Term unknown / internship | 2026-10-30 † | 2026-10-30 | 2027-01-01 |
 | Skydio | Ashby | [Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)](<https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb>) | San Mateo, CA | Term unknown / internship | 2026-12-01 † | 2026-10-26 | 2027-01-01 |
 | Skydio | Ashby | [Manufacturing Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c>) | Hayward, CA | Summer 2027 / internship | 2026-10-26 † | 2026-10-26 | 2027-01-01 |
-| Rockwell Automation | Workday | [Development Technician Student Intern](<https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Development-Technician-Student-Intern_R26-8420>) | United States of America Milwaukee (South 2nd Street) | Term unknown / internship | — | 2026-10-20 | 2026-12-30 |
 | Skydio | Ashby | [Process Engineering Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b>) | Hayward, CA | Summer 2027 / internship | 2026-10-14 † | 2026-10-14 | 2027-01-01 |
 | General Motors | Workday | [2027 Summer Intern - Warehouse Operations Intern](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/GM-Global-Technical-Center---Cole-Engineering-Center-Podium/XMLNAME-2027-Summer-Intern---Warehouse-Operations-Intern_JR-202619684>) | Memphis CCA PDC - CCA - Plant 92 - Memphis Parts Distribution Center | Summer 2027 / internship | — | 2026-10-08 | 2027-01-01 |
 | General Motors | Workday | [2027 Co-Op Student – Manufacturing Quality Engineer](<https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Rochester-New-York-United-States-of-America/XMLNAME-2027-Co-Op-Student---Manufacturing-Quality-Engineer_JR-202619309>) | Rochester COMP - Rochester COMP | Term unknown / co-op | — | 2026-10-08 | 2027-01-01 |

@@ -2,9 +2,9 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2027-01-01 12:31 EST** · **39** matching opportunities
+Updated **2027-01-01 18:47 EST** · **37** matching opportunities
 
-ATS in this view: Workday: 9 · Greenhouse: 23 · Lever: 0 · Ashby: 7 (counts across all pages).
+ATS in this view: Workday: 7 · Greenhouse: 23 · Lever: 0 · Ashby: 7 (counts across all pages).
 
 | Company | ATS | Role | Location | Term / type | Posted | Found | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13,10 +13,8 @@ ATS in this view: Workday: 9 · Greenhouse: 23 · Lever: 0 · Ashby: 7 (counts a
 | Skydio | Ashby | [Camera Systems Engineering Intern - Summer 2027](<https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52>) | San Mateo, CA | Summer 2027 / internship | 2026-12-14 † | 2026-12-15 | 2027-01-01 |
 | Figure AI | Greenhouse | [Systems Integration Engineer Intern \[Winter 2027\]](<https://job-boards.greenhouse.io/figureai/jobs/4736285006>) | San Jose, CA | Winter 2027 / internship | 2026-12-14 | 2026-12-15 | 2027-01-01 |
 | Boston Dynamics | Workday | [Supplier Development Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Co-Op_R3496>) | Waltham Office (POST) | Term unknown / internship, co-op | — | 2026-12-09 | 2027-01-01 |
-| Boston Dynamics | Workday | [Supplier Development Intern](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Intern_R3495>) | Waltham Office (POST) | Term unknown / internship | — | 2026-12-09 | 2026-12-30 |
 | Boston Dynamics | Workday | [Compute Electrical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2027-01-01 |
 | Boston Dynamics | Workday | [Mechanical Engineer Co-op, Atlas Hardware- Head](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Mechanical-Engineer-Co-op--Atlas-Hardware--Head_R3489>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2027-01-01 |
-| Boston Dynamics | Workday | [Platform Electrical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-08 | 2026-12-30 |
 | Boston Dynamics | Workday | [Actuation Mechanical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Co-Op_R3452>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-04 | 2027-01-01 |
 | Boston Dynamics | Workday | [Electrical Engineer Co-Op](<https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432>) | Waltham Office (POST) | Term unknown / co-op | — | 2026-12-04 | 2027-01-01 |
 | SharkNinja | Greenhouse | [Summer 2027: Mechanical Engineering Intern, Ninja (May to August)](<https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4719580006>) | Needham, MA | Summer 2027 / internship | 2026-11-13 | 2026-11-13 | 2027-01-01 |

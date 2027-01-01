@@ -2,7 +2,7 @@
 
 [Browse views](index.md) · [Main list](../README.md)
 
-Updated **2027-01-01 12:31 EST** · **70** matching opportunities
+Updated **2027-01-01 18:47 EST** · **70** matching opportunities
 
 ATS in this view: Workday: 17 · Greenhouse: 41 · Lever: 12 · Ashby: 0 (counts across all pages).
 
@@ -10,7 +10,7 @@ ATS in this view: Workday: 17 · Greenhouse: 41 · Lever: 12 · Ashby: 0 (counts
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Northrop Grumman | Workday | [2027 Quality Engineering Intern - Sunnyvale CA](<https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071>) | CASU21 | Summer 2027 / internship | — | 2027-01-01 | 2027-01-01 |
 | Rocket Lab | Greenhouse | [Spacecraft Operations Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/8246867003>) | Long Beach, CA | Summer 2027 / internship | 2026-12-30 | 2026-12-31 | 2027-01-01 |
-| Rocket Lab | Greenhouse | [Spacecraft Operations Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/8246878003>) | Littleton, CO | Summer 2027 / internship | 2026-12-30 | 2026-12-30 | 2026-12-31 |
+| Rocket Lab | Greenhouse | [Spacecraft Operations Intern Summer 2027](<https://job-boards.greenhouse.io/rocketlab/jobs/8246878003>) | Littleton, CO | Summer 2027 / internship | 2026-12-30 | 2026-12-30 | 2027-01-01 |
 | SpaceX | Greenhouse | [Summer 2027 Internship/Co-op](<https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002>) | Bastrop, TX; Bloomfield, CT; +11 more | Summer 2027 / internship, co-op | 2026-12-10 | 2026-12-11 | 2027-01-01 |
 | Hermeus | Lever | [Avionics Manufacturing Engineering Intern - Summer 2027](<https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246>) | Atlanta, GA | Summer 2027 / internship | — | 2026-12-11 | 2027-01-01 |
 | Varda Space Industries | Greenhouse | [Structures Engineering Internship - Spring 2027](<https://job-boards.greenhouse.io/vardaspace/jobs/8227114003?gh_jid=8227114003>) | El Segundo, CA | Spring 2027 / internship | 2026-12-08 | 2026-12-09 | 2027-01-01 |
