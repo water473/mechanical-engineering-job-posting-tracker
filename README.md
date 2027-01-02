@@ -2,7 +2,7 @@
 
 U.S. opportunities for undergraduate mechanical engineering students, collected from employer career boards.
 
-Updated **2027-01-01 18:47 EST** · **242** verified opportunities · **23/50** sources complete on their last check
+Updated **2027-01-02 01:36 EST** · **242** verified opportunities · **24/50** sources complete on their last check
 
 [Browse filters](views/index.md) · [All opportunities](views/all.md) · [Newest postings](views/posted.md) · [New this week](views/new.md) · [Source coverage](views/coverage.md)
 
