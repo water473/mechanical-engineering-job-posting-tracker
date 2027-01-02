@@ -6,28 +6,28 @@ These are preset views. Combine arbitrary filters with the local CLI. Unknown fi
 
 | ATS | Verified opportunities |
 | --- | --- |
-| [Workday](platform-workday.md) | 127 |
+| [Workday](platform-workday.md) | 126 |
 | [Greenhouse](platform-greenhouse.md) | 70 |
 | [Lever](platform-lever.md) | 26 |
 | [Ashby](platform-ashby.md) | 19 |
-| **Total** | **242** |
+| **Total** | **241** |
 
 ATS = applicant tracking system. Select a platform above to browse its verified opportunities. Counts cover the full list.
 
-- [All verified opportunities](all.md) — 242
-- [Newest employer posting dates](posted.md) — 242
+- [All verified opportunities](all.md) — 241
+- [Newest employer posting dates](posted.md) — 241
 - [Discovered in the last seven days](new.md) — 9
-- [ATS: Workday](platform-workday.md) — 127
+- [ATS: Workday](platform-workday.md) — 126
 - [ATS: Greenhouse](platform-greenhouse.md) — 70
 - [ATS: Lever](platform-lever.md) — 26
 - [ATS: Ashby](platform-ashby.md) — 19
-- [Internship](internship.md) — 215
+- [Internship](internship.md) — 214
 - [Co-Op](co-op.md) — 47
-- [Design / Product](specialty-design-product.md) — 220
-- [Manufacturing / Process](specialty-manufacturing-process.md) — 170
+- [Design / Product](specialty-design-product.md) — 219
+- [Manufacturing / Process](specialty-manufacturing-process.md) — 169
 - [Test / Validation](specialty-test-validation.md) — 65
 - [Thermal / Fluids](specialty-thermal-fluids.md) — 38
-- [Structures / Materials](specialty-structures-materials.md) — 144
+- [Structures / Materials](specialty-structures-materials.md) — 143
 - [Robotics / Mechatronics](specialty-robotics-mechatronics.md) — 71
 - [Quality / Reliability](specialty-quality-reliability.md) — 80
 - [Hvac / Building](specialty-hvac-building.md) — 7
@@ -66,9 +66,9 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [State: WI](state-wi.md) — 4
 - [Fall 2027](term-fall-2027.md) — 14
 - [Spring 2027](term-spring-2027.md) — 19
-- [Summer 2027](term-summer-2027.md) — 100
+- [Summer 2027](term-summer-2027.md) — 99
 - [Winter 2027](term-winter-2027.md) — 5
-- [Degree: bachelors](degree-bachelors.md) — 196
+- [Degree: bachelors](degree-bachelors.md) — 195
 - [Degree: masters](degree-masters.md) — 104
 - [Degree: phd](degree-phd.md) — 58
 - [Degree: unspecified](degree-unspecified.md) — 44
@@ -85,7 +85,7 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Figure AI](employer-figure-ai.md) — 3
 - [Flowserve](employer-flowserve.md) — 3
 - [GE Appliances](employer-ge-appliances.md) — 1
-- [GE Vernova](employer-ge-vernova.md) — 20
+- [GE Vernova](employer-ge-vernova.md) — 19
 - [General Motors](employer-general-motors.md) — 15
 - [Hermeus](employer-hermeus.md) — 12
 - [Johnson Controls](employer-johnson-controls.md) — 3
@@ -106,18 +106,18 @@ ATS = applicant tracking system. Select a platform above to browse its verified 
 - [Zoox](employer-zoox.md) — 4
 - [Aerospace & defense](industry-aerospace-defense.md) — 70
 - [Automotive & mobility](industry-automotive-mobility.md) — 43
-- [Energy & storage](industry-energy-storage.md) — 46
+- [Energy & storage](industry-energy-storage.md) — 45
 - [Industrial & HVAC](industry-industrial-hvac.md) — 45
 - [Medical devices](industry-medical-devices.md) — 1
 - [Robotics, consumer & manufacturing](industry-robotics-consumer-manufacturing.md) — 37
 - [Explicitly stated housing](housing.md) — 8
-- [Explicitly stated relocation](relocation.md) — 26
+- [Explicitly stated relocation](relocation.md) — 25
 - [Explicitly stated sponsorship](sponsorship.md) — 6
-- [Published compensation](pay.md) — 112
+- [Published compensation](pay.md) — 111
 - [Onsite](workplace-onsite.md) — 49
 - [Hybrid](workplace-hybrid.md) — 19
 - [Graduate-only opportunities](graduate.md) — 20
 - [Early interest and talent pools](early-interest.md) — 0
-- [Unverified and suspected closed](unverified.md) — 13
-- [Closed opportunities](closed.md) — 752
+- [Unverified and suspected closed](unverified.md) — 11
+- [Closed opportunities](closed.md) — 755
 - [Candidates requiring review](review.md) — 681
